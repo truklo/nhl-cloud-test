@@ -1,6 +1,6 @@
 {
   "gameId": "2026020598",
-  "fetchedAt": "2026-12-21T14:17:51.740633+00:00",
+  "fetchedAt": "2026-12-21T15:29:15.858336+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020598,
@@ -802,30 +802,6 @@
             "powerPlayGoals": 1,
             "blockedShots": 4,
             "hits": 12
-          },
-          {
-            "playerId": 8479580,
-            "teamId": 30,
-            "sweaterNumber": 23,
-            "name": {
-              "default": "D. Gambrell"
-            },
-            "position": "C",
-            "gamesPlayed": 4,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plusMinus": -1,
-            "pim": 0,
-            "avgPoints": 0.0,
-            "avgTimeOnIce": "9:12",
-            "gameWinningGoals": 0,
-            "shots": 1,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 0.6,
-            "powerPlayGoals": 0,
-            "blockedShots": 2,
-            "hits": 3
           },
           {
             "playerId": 8474567,

@@ -1,6 +1,6 @@
 {
   "gameId": "2026020586",
-  "fetchedAt": "2026-12-21T14:17:49.053304+00:00",
+  "fetchedAt": "2026-12-21T15:29:13.666742+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020586,
@@ -1035,17 +1035,6 @@
             "powerPlayGoals": 0,
             "blockedShots": 36,
             "hits": 27
-          },
-          {
-            "playerId": 8480157,
-            "teamId": 19,
-            "sweaterNumber": 43,
-            "name": {
-              "default": "C. Rosen",
-              "cs": "C. Rosén",
-              "sk": "C. Rosén"
-            },
-            "position": "D"
           },
           {
             "playerId": 8477527,
