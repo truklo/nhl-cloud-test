@@ -1,0 +1,109 @@
+name: NHL schedule cache v2 (read only)
+
+on:
+  workflow_dispatch:
+  # Enable the schedule only after disabling the v1 scheduled workflow.
+  # schedule:
+  #   - cron: '37 5,17 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Fetch NHL schedule (14 days, two weekly requests)
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import datetime as dt
+          import json
+          import pathlib
+          import time
+          import urllib.error
+          import urllib.request
+
+          today = dt.datetime.now(dt.timezone.utc).date()
+          end = today + dt.timedelta(days=14)  # exclusive
+          games = {}
+
+          for offset in (0, 7):
+              date = (today + dt.timedelta(days=offset)).isoformat()
+              url = f'https://api-web.nhle.com/v1/schedule/{date}'
+              print(f'Fetching NHL week starting {date}', flush=True)
+              req = urllib.request.Request(url, headers={
+                  'User-Agent': 'nhl-cloud-test-schedule-cache-v2/1.0',
+                  'Accept': 'application/json',
+              })
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(req, timeout=25) as response:
+                          data = json.load(response)
+                      break
+                  except (urllib.error.URLError, TimeoutError) as exc:
+                      if attempt == 2:
+                          raise RuntimeError(f'NHL API request failed for {date}') from exc
+                      time.sleep(2 ** attempt)
+
+              weeks = data.get('gameWeek')
+              if not isinstance(weeks, list):
+                  raise RuntimeError(f'Unexpected NHL API response for {date}: gameWeek missing')
+              for week in weeks:
+                  for game in week.get('games', []):
+                      gid = str(game.get('id', ''))
+                      game_date = game.get('gameDate')
+                      home = game.get('homeTeam') or {}
+                      away = game.get('awayTeam') or {}
+                      if not (len(gid) == 10 and gid.isdigit()
+                              and isinstance(game_date, str)
+                              and today.isoformat() <= game_date < end.isoformat()
+                              and home.get('abbrev') and away.get('abbrev')):
+                          continue
+                      games[gid] = {
+                          'gameId': gid,
+                          'date': game_date,
+                          'startTimeUTC': game.get('startTimeUTC'),
+                          'home': home['abbrev'],
+                          'away': away['abbrev'],
+                          'gameState': game.get('gameState'),
+                          'homeScore': home.get('score'),
+                          'awayScore': away.get('score'),
+                      }
+
+          if not games:
+              raise RuntimeError('NHL API returned zero valid games; refusing to overwrite cache')
+
+          payload = {
+              'format': 'NHL_SCHEDULE_CACHE_V1',
+              'fetchedAt': dt.datetime.now(dt.timezone.utc).isoformat(),
+              'rangeStart': today.isoformat(),
+              'rangeEnd': (end - dt.timedelta(days=1)).isoformat(),
+              'games': sorted(games.values(), key=lambda x: (x['date'], x['gameId'])),
+          }
+          path = pathlib.Path('nhl-schedule/upcoming.json')
+          path.parent.mkdir(parents=True, exist_ok=True)
+          path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          print(f'Validated {len(games)} unique NHL games; wrote {path}', flush=True)
+          PY
+
+      - name: Commit schedule cache only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- nhl-schedule/upcoming.json
+          if git diff --cached --quiet; then
+            echo 'No schedule changes to commit.'
+            exit 0
+          fi
+          git commit -m 'Update read-only NHL schedule cache (v2)'
+          git pull --rebase origin main
+          git push origin HEAD:main
