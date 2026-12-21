@@ -1,6 +1,6 @@
 {
   "gameId": "2026020593",
-  "fetchedAt": "2026-12-21T19:28:37.162113+00:00",
+  "fetchedAt": "2026-12-21T20:20:36.698876+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020593,
@@ -933,6 +933,15 @@
             "powerPlayGoals": 0,
             "blockedShots": 25,
             "hits": 125
+          },
+          {
+            "playerId": 8484255,
+            "teamId": 7,
+            "sweaterNumber": 41,
+            "name": {
+              "default": "J. Polin"
+            },
+            "position": "R"
           },
           {
             "playerId": 8482758,

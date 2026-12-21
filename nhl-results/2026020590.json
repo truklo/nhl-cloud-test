@@ -1,6 +1,6 @@
 {
   "gameId": "2026020590",
-  "fetchedAt": "2026-12-21T19:28:36.550536+00:00",
+  "fetchedAt": "2026-12-21T20:20:36.602120+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020590,
@@ -218,31 +218,6 @@
           },
           "leaders": [
             {
-              "playerId": 8481544,
-              "name": {
-                "default": "M. Sogaard",
-                "fi": "M. Søgaard",
-                "sv": "M. Søgaard"
-              },
-              "firstName": {
-                "default": "Mads"
-              },
-              "lastName": {
-                "default": "Sogaard",
-                "fi": "Søgaard",
-                "sv": "Søgaard"
-              },
-              "sweaterNumber": 30,
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481544.png",
-              "positionCode": "G",
-              "gamesPlayed": 1,
-              "seasonPoints": 0,
-              "record": "0-1-0",
-              "gaa": 3.1,
-              "savePctg": 0.889,
-              "shutouts": 0
-            },
-            {
               "playerId": 8483710,
               "name": {
                 "default": "D. Hildeby"
@@ -261,6 +236,35 @@
               "record": "7-3-1",
               "gaa": 2.98,
               "savePctg": 0.883,
+              "shutouts": 0
+            },
+            {
+              "playerId": 8476883,
+              "name": {
+                "default": "A. Vasilevskiy",
+                "cs": "A. Vasilevskij",
+                "fi": "A. Vasilevski",
+                "sk": "A. Vasilevskij"
+              },
+              "firstName": {
+                "default": "Andrei",
+                "cs": "Andrej",
+                "sk": "Andrej"
+              },
+              "lastName": {
+                "default": "Vasilevskiy",
+                "cs": "Vasilevskij",
+                "fi": "Vasilevski",
+                "sk": "Vasilevskij"
+              },
+              "sweaterNumber": 88,
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8476883.png",
+              "positionCode": "G",
+              "gamesPlayed": 25,
+              "seasonPoints": 29,
+              "record": "13-8-3",
+              "gaa": 2.46,
+              "savePctg": 0.897,
               "shutouts": 0
             }
           ]
@@ -1432,27 +1436,6 @@
         "contextLabel": "regular_season",
         "contextSeason": 20262027,
         "goalies": [
-          {
-            "playerId": 8481544,
-            "teamId": 14,
-            "sweaterNumber": 30,
-            "name": {
-              "default": "M. Sogaard",
-              "fi": "M. Søgaard",
-              "sv": "M. Søgaard"
-            },
-            "gamesPlayed": 1,
-            "wins": 0,
-            "losses": 1,
-            "otLosses": 0,
-            "shotsAgainst": 27,
-            "goalsAgainst": 3,
-            "goalsAgainstAvg": 3.103448,
-            "savePctg": 0.888889,
-            "shutouts": 0,
-            "saves": 24,
-            "toi": "58:00"
-          },
           {
             "playerId": 8476883,
             "teamId": 14,
