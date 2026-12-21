@@ -1,51 +1,110 @@
 name: NHL result cache (read only)
+
 on:
   workflow_dispatch:
   schedule:
     - cron: '17,47 * * * *'
+
 permissions:
   contents: write
+
 concurrency:
   group: nhl-result-cache
   cancel-in-progress: false
+
 jobs:
   fetch-results:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Download NHL public game data
+        with:
+          persist-credentials: true
+      - name: Fetch NHL results for scheduled games
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p nhl-results
           python3 - <<'PY'
-          import json, urllib.request, pathlib, datetime
-          game_id = '2026020585'
-          base = f'https://api-web.nhle.com/v1/gamecenter/{game_id}'
-          def load(endpoint):
-              request = urllib.request.Request(base + endpoint, headers={'User-Agent':'nhl-cloud-test-result-cache/1.0','Accept':'application/json'})
-              with urllib.request.urlopen(request, timeout=25) as r:
-                  return json.load(r)
-          landing = load('/landing')
-          if str(landing.get('id')) != game_id:
-              raise ValueError('NHL Game ID mismatch')
-          # Cache the raw official payload without attempting settlement.
-          payload = {'gameId':game_id, 'fetchedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(), 'landing':landing}
-          if landing.get('gameState') in ('OFF','FINAL'):
-              boxscore = load('/boxscore')
-              if str(boxscore.get('id')) != game_id:
-                  raise ValueError('NHL boxscore Game ID mismatch')
-              payload['boxscore'] = boxscore
-          pathlib.Path(f'nhl-results/{game_id}.json').write_text(json.dumps(payload, ensure_ascii=False, separators=(',',':')), encoding='utf-8')
+          import datetime as dt
+          import json
+          import pathlib
+          import time
+          import urllib.error
+          import urllib.request
+
+          schedule_path = pathlib.Path('nhl-schedule/upcoming.json')
+          if not schedule_path.exists():
+              raise RuntimeError('Schedule cache missing; refusing to change result cache')
+          schedule = json.loads(schedule_path.read_text(encoding='utf-8'))
+          if schedule.get('format') != 'NHL_SCHEDULE_CACHE_V1' or not isinstance(schedule.get('games'), list):
+              raise RuntimeError('Unexpected schedule cache schema')
+
+          outdir = pathlib.Path('nhl-results')
+          outdir.mkdir(exist_ok=True)
+          today = dt.datetime.now(dt.timezone.utc).date()
+          # Include recent completed games and games due within 24 hours.
+          # The forward-only schedule cannot provide earlier games beyond its range.
+          ids = {}
+          for game in schedule['games']:
+              gid = str(game.get('gameId', ''))
+              try:
+                  date = dt.date.fromisoformat(str(game.get('date', '')))
+              except ValueError:
+                  continue
+              if len(gid) == 10 and gid.isdigit() and today - dt.timedelta(days=7) <= date <= today + dt.timedelta(days=1):
+                  ids[gid] = date
+          print(f'Schedule games eligible for result checks: {len(ids)}', flush=True)
+          if not ids:
+              print('No eligible games. Existing result cache left unchanged.', flush=True)
+
+          def load(url):
+              for attempt in range(3):
+                  try:
+                      req = urllib.request.Request(url, headers={'User-Agent': 'NHL-readonly-cache/2.0', 'Accept': 'application/json'})
+                      with urllib.request.urlopen(req, timeout=20) as response:
+                          return json.load(response)
+                  except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+                      if attempt == 2:
+                          raise
+                      time.sleep(2 * (attempt + 1))
+
+          updated = 0
+          failed = 0
+          for gid in sorted(ids):
+              try:
+                  base = f'https://api-web.nhle.com/v1/gamecenter/{gid}'
+                  landing = load(base + '/landing')
+                  if str(landing.get('id')) != gid:
+                      raise ValueError('NHL landing game ID mismatch')
+                  state = landing.get('gameState')
+                  payload = {'gameId': gid, 'fetchedAt': dt.datetime.now(dt.timezone.utc).isoformat(), 'gameState': state, 'landing': landing}
+                  if state in ('OFF', 'FINAL'):
+                      boxscore = load(base + '/boxscore')
+                      if str(boxscore.get('id')) != gid:
+                          raise ValueError('NHL boxscore game ID mismatch')
+                      payload['boxscore'] = boxscore
+                  target = outdir / f'{gid}.json'
+                  temp = outdir / f'.{gid}.tmp'
+                  temp.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+                  temp.replace(target)
+                  updated += 1
+              except (urllib.error.URLError, TimeoutError, ValueError, KeyError, json.JSONDecodeError) as exc:
+                  failed += 1
+                  print(f'{gid}: failed ({type(exc).__name__}: {exc}); existing cache preserved', flush=True)
+          print(f'Updated {updated} result files; failed {failed}', flush=True)
+          if ids and updated == 0:
+              raise RuntimeError('No result files updated; existing cache preserved')
           PY
-      - name: Commit updated public cache
+      - name: Commit result cache only
         shell: bash
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add nhl-results/2026020585.json
-          if ! git diff --cached --quiet; then
-            git commit -m 'Update read-only NHL game result cache'
-            git push
+          git add -- nhl-results/
+          if git diff --cached --quiet; then
+            echo 'No changes to commit'
+            exit 0
           fi
+          git commit -m 'Update read-only NHL game result cache'
+          git push
