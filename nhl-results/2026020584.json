@@ -1,7 +1,7 @@
 {
   "gameId": "2026020584",
-  "fetchedAt": "2026-12-21T03:08:54.899891+00:00",
-  "gameState": "LIVE",
+  "fetchedAt": "2026-12-21T03:35:40.078905+00:00",
+  "gameState": "CRIT",
   "landing": {
     "id": 2026020584,
     "season": 20262027,
@@ -46,7 +46,7 @@
         "sequenceNumber": 654
       }
     ],
-    "gameState": "LIVE",
+    "gameState": "CRIT",
     "gameScheduleState": "OK",
     "awayTeam": {
       "id": 55,
@@ -61,8 +61,8 @@
         "default": "Seattle",
         "fr": "de Seattle"
       },
-      "score": 3,
-      "sog": 22,
+      "score": 4,
+      "sog": 29,
       "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/sea/20262027/sea-radio.m3u8"
@@ -81,7 +81,7 @@
         "fr": "du Colorado"
       },
       "score": 3,
-      "sog": 24,
+      "sog": 30,
       "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/COL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/col/20262027/col-radio.m3u8"
@@ -96,34 +96,34 @@
         "awayTeam": {
           "forwards": [
             {
-              "playerId": 8482259,
+              "playerId": 8477955,
               "name": {
-                "default": "B. McMann"
+                "default": "J. McCann"
               },
-              "sweaterNumber": 74,
+              "sweaterNumber": 19,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8477955.png",
+              "totalSOI": 948
+            },
+            {
+              "playerId": 8477919,
+              "name": {
+                "default": "F. Gaudreau"
+              },
+              "sweaterNumber": 89,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482259.png",
-              "totalSOI": 556
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8477919.png",
+              "totalSOI": 1142
             },
             {
-              "playerId": 8483442,
+              "playerId": 8476905,
               "name": {
-                "default": "J. Firkus"
+                "default": "C. Stephenson"
               },
-              "sweaterNumber": 57,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483442.png",
-              "totalSOI": 476
-            },
-            {
-              "playerId": 8484241,
-              "name": {
-                "default": "M. Wood"
-              },
-              "sweaterNumber": 71,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484241.png",
-              "totalSOI": 482
+              "sweaterNumber": 9,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8476905.png",
+              "totalSOI": 1114
             }
           ],
           "defensemen": [
@@ -135,7 +135,7 @@
               "sweaterNumber": 29,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8478407.png",
-              "totalSOI": 899
+              "totalSOI": 1293
             },
             {
               "playerId": 8482858,
@@ -145,7 +145,7 @@
               "sweaterNumber": 41,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482858.png",
-              "totalSOI": 1037
+              "totalSOI": 1461
             }
           ],
           "goalies": [
@@ -157,7 +157,7 @@
               "sweaterNumber": 31,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8475831.png",
-              "totalSOI": 2655
+              "totalSOI": 3534
             }
           ],
           "penaltyBox": []
@@ -165,34 +165,56 @@
         "homeTeam": {
           "forwards": [
             {
-              "playerId": 8475172,
+              "playerId": 8486171,
               "name": {
-                "default": "N. Kadri"
+                "default": "T. Hughes"
               },
-              "sweaterNumber": 91,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475172.png",
-              "totalSOI": 705
+              "sweaterNumber": 13,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8486171.png",
+              "totalSOI": 1088
             },
             {
-              "playerId": 8482768,
+              "playerId": 8480448,
               "name": {
-                "default": "F. Svechkov"
+                "default": "P. Kelly"
               },
-              "sweaterNumber": 9,
+              "sweaterNumber": 17,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8482768.png",
-              "totalSOI": 469
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8480448.png",
+              "totalSOI": 709
             },
             {
-              "playerId": 8475768,
+              "playerId": 8480039,
               "name": {
-                "default": "J. Schwartz"
+                "default": "M. Necas",
+                "cs": "M. Nečas",
+                "sk": "M. Nečas"
               },
-              "sweaterNumber": 71,
+              "sweaterNumber": 88,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8480039.png",
+              "totalSOI": 1215
+            },
+            {
+              "playerId": 8475754,
+              "name": {
+                "default": "B. Nelson"
+              },
+              "sweaterNumber": 11,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475754.png",
+              "totalSOI": 1179
+            },
+            {
+              "playerId": 8476455,
+              "name": {
+                "default": "G. Landeskog"
+              },
+              "sweaterNumber": 92,
               "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475768.png",
-              "totalSOI": 566
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8476455.png",
+              "totalSOI": 1094
             }
           ],
           "defensemen": [
@@ -204,31 +226,10 @@
               "sweaterNumber": 8,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8480069.png",
-              "totalSOI": 1058
-            },
-            {
-              "playerId": 8476967,
-              "name": {
-                "default": "B. Kulak"
-              },
-              "sweaterNumber": 27,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8476967.png",
-              "totalSOI": 696
+              "totalSOI": 1509
             }
           ],
-          "goalies": [
-            {
-              "playerId": 8484996,
-              "name": {
-                "default": "I. Nabokov"
-              },
-              "sweaterNumber": 30,
-              "positionCode": "G",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484996.png",
-              "totalSOI": 2656
-            }
-          ],
+          "goalies": [],
           "penaltyBox": []
         }
       },
@@ -607,6 +608,59 @@
               "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020584/ev774.json",
               "homeTeamDefendingSide": "right",
               "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 904,
+              "strength": "ev",
+              "playerId": 8482665,
+              "firstName": {
+                "default": "Matty"
+              },
+              "lastName": {
+                "default": "Beniers"
+              },
+              "name": {
+                "default": "M. Beniers"
+              },
+              "teamAbbrev": {
+                "default": "SEA"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482665.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/sea-col-beniers-scores-goal-against-ilya-nabokov-6409977019112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sea-col-beniers-marque-un-but-contre-ilya-nabokov-6409976922112",
+              "highlightClip": 6409977019112,
+              "highlightClipFr": 6409976922112,
+              "discreteClip": 6409976446112,
+              "discreteClipFr": 6409974881112,
+              "goalsToDate": 13,
+              "awayScore": 4,
+              "homeScore": 3,
+              "leadingTeamAbbrev": {
+                "default": "SEA"
+              },
+              "timeInPeriod": "06:27",
+              "shotType": "tip-in",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8479372,
+                  "firstName": {
+                    "default": "Josh"
+                  },
+                  "lastName": {
+                    "default": "Mahura"
+                  },
+                  "name": {
+                    "default": "J. Mahura"
+                  },
+                  "assistsToDate": 5,
+                  "sweaterNumber": 28
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020584/ev904.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
             }
           ]
         }
@@ -691,12 +745,12 @@
               "duration": 2,
               "committedByPlayer": {
                 "firstName": {
-                  "default": "Jordan"
+                  "default": "Matthew"
                 },
                 "lastName": {
-                  "default": "Eberle"
+                  "default": "Wood"
                 },
-                "sweaterNumber": 7
+                "sweaterNumber": 71
               },
               "teamAbbrev": {
                 "default": "SEA"
@@ -725,9 +779,9 @@
       ]
     },
     "clock": {
-      "timeRemaining": "15:12",
-      "secondsRemaining": 912,
-      "running": true,
+      "timeRemaining": "00:52",
+      "secondsRemaining": 52,
+      "running": false,
       "inIntermission": false
     }
   }
