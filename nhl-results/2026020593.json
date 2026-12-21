@@ -1,6 +1,6 @@
 {
   "gameId": "2026020593",
-  "fetchedAt": "2026-12-21T15:29:15.157787+00:00",
+  "fetchedAt": "2026-12-21T16:27:58.971563+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020593,
@@ -321,7 +321,7 @@
             "goals": 4,
             "assists": 5,
             "points": 9,
-            "plusMinus": 4,
+            "plusMinus": 3,
             "pim": 13,
             "avgPoints": 0.45,
             "avgTimeOnIce": "12:42",
@@ -566,8 +566,8 @@
             "avgPoints": 0.53,
             "avgTimeOnIce": "18:00",
             "gameWinningGoals": 0,
-            "shots": 33,
-            "shootingPctg": 0.121212,
+            "shots": 34,
+            "shootingPctg": 0.117647,
             "faceoffWinningPctg": 0.0,
             "powerPlayGoals": 0,
             "blockedShots": 17,
@@ -585,7 +585,7 @@
             "goals": 13,
             "assists": 11,
             "points": 24,
-            "plusMinus": 1,
+            "plusMinus": 2,
             "pim": 8,
             "avgPoints": 0.67,
             "avgTimeOnIce": "16:02",
@@ -933,15 +933,6 @@
             "powerPlayGoals": 0,
             "blockedShots": 25,
             "hits": 125
-          },
-          {
-            "playerId": 8484255,
-            "teamId": 7,
-            "sweaterNumber": 41,
-            "name": {
-              "default": "J. Polin"
-            },
-            "position": "R"
           },
           {
             "playerId": 8482758,
@@ -1395,8 +1386,8 @@
             "avgPoints": 0.69,
             "avgTimeOnIce": "19:25",
             "gameWinningGoals": 1,
-            "shots": 78,
-            "shootingPctg": 0.141026,
+            "shots": 77,
+            "shootingPctg": 0.142857,
             "faceoffWinningPctg": 0.560393,
             "powerPlayGoals": 3,
             "blockedShots": 16,
