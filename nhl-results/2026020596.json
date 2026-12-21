@@ -1,6 +1,6 @@
 {
   "gameId": "2026020596",
-  "fetchedAt": "2026-12-21T16:27:59.288362+00:00",
+  "fetchedAt": "2026-12-21T17:23:37.338982+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020596,
@@ -1375,6 +1375,14 @@
             "shutouts": 0,
             "saves": 608,
             "toi": "1404:59"
+          },
+          {
+            "playerId": 8483711,
+            "teamId": 52,
+            "sweaterNumber": 50,
+            "name": {
+              "default": "D. DiVincentiis"
+            }
           },
           {
             "playerId": 8482076,

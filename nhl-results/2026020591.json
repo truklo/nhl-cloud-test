@@ -1,6 +1,6 @@
 {
   "gameId": "2026020591",
-  "fetchedAt": "2026-12-21T16:27:58.765459+00:00",
+  "fetchedAt": "2026-12-21T17:23:37.142133+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020591,
@@ -636,30 +636,6 @@
             "hits": 74
           },
           {
-            "playerId": 8478115,
-            "teamId": 2,
-            "sweaterNumber": 18,
-            "name": {
-              "default": "P. Engvall"
-            },
-            "position": "L",
-            "gamesPlayed": 3,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plusMinus": -1,
-            "pim": 4,
-            "avgPoints": 0.0,
-            "avgTimeOnIce": "10:48",
-            "gameWinningGoals": 0,
-            "shots": 1,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 1.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 1,
-            "hits": 0
-          },
-          {
             "playerId": 8478401,
             "teamId": 6,
             "sweaterNumber": 18,
@@ -682,6 +658,30 @@
             "powerPlayGoals": 3,
             "blockedShots": 10,
             "hits": 20
+          },
+          {
+            "playerId": 8478115,
+            "teamId": 2,
+            "sweaterNumber": 18,
+            "name": {
+              "default": "P. Engvall"
+            },
+            "position": "L",
+            "gamesPlayed": 3,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 4,
+            "avgPoints": 0.0,
+            "avgTimeOnIce": "10:48",
+            "gameWinningGoals": 0,
+            "shots": 1,
+            "shootingPctg": 0.0,
+            "faceoffWinningPctg": 1.0,
+            "powerPlayGoals": 0,
+            "blockedShots": 1,
+            "hits": 0
           },
           {
             "playerId": 8480035,
@@ -946,6 +946,15 @@
             "powerPlayGoals": 1,
             "blockedShots": 32,
             "hits": 11
+          },
+          {
+            "playerId": 8480887,
+            "teamId": 6,
+            "sweaterNumber": 43,
+            "name": {
+              "default": "J. Harris"
+            },
+            "position": "D"
           },
           {
             "playerId": 8476419,

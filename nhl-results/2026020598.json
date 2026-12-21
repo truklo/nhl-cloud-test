@@ -1,6 +1,6 @@
 {
   "gameId": "2026020598",
-  "fetchedAt": "2026-12-21T16:27:59.491356+00:00",
+  "fetchedAt": "2026-12-21T17:23:37.426680+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020598,
@@ -658,6 +658,15 @@
             "powerPlayGoals": 2,
             "blockedShots": 18,
             "hits": 56
+          },
+          {
+            "playerId": 8484231,
+            "teamId": 30,
+            "sweaterNumber": 15,
+            "name": {
+              "default": "C. Stramel"
+            },
+            "position": "C"
           },
           {
             "playerId": 8481532,
@@ -1330,14 +1339,6 @@
             "powerPlayGoals": 10,
             "blockedShots": 12,
             "hits": 13
-          },
-          {
-            "playerId": 8484231,
-            "teamId": 30,
-            "name": {
-              "default": "C. Stramel"
-            },
-            "position": "C"
           }
         ]
       },
