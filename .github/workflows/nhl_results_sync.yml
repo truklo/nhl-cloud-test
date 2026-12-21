@@ -1,0 +1,51 @@
+name: NHL result cache (read only)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: nhl-result-cache
+  cancel-in-progress: false
+jobs:
+  fetch-results:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download NHL public game data
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p nhl-results
+          python3 - <<'PY'
+          import json, urllib.request, pathlib, datetime
+          game_id = '2026020585'
+          base = f'https://api-web.nhle.com/v1/gamecenter/{game_id}'
+          def load(endpoint):
+              request = urllib.request.Request(base + endpoint, headers={'User-Agent':'nhl-cloud-test-result-cache/1.0','Accept':'application/json'})
+              with urllib.request.urlopen(request, timeout=25) as r:
+                  return json.load(r)
+          landing = load('/landing')
+          if str(landing.get('id')) != game_id:
+              raise ValueError('NHL Game ID mismatch')
+          # Cache the raw official payload without attempting settlement.
+          payload = {'gameId':game_id, 'fetchedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(), 'landing':landing}
+          if landing.get('gameState') in ('OFF','FINAL'):
+              boxscore = load('/boxscore')
+              if str(boxscore.get('id')) != game_id:
+                  raise ValueError('NHL boxscore Game ID mismatch')
+              payload['boxscore'] = boxscore
+          pathlib.Path(f'nhl-results/{game_id}.json').write_text(json.dumps(payload, ensure_ascii=False, separators=(',',':')), encoding='utf-8')
+          PY
+      - name: Commit updated public cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add nhl-results/2026020585.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update read-only NHL game result cache'
+            git push
+          fi
