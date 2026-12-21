@@ -2,9 +2,8 @@ name: NHL schedule cache v2 (read only)
 
 on:
   workflow_dispatch:
-  # Enable the schedule only after disabling the v1 scheduled workflow.
-  # schedule:
-  #   - cron: '37 5,17 * * *'
+  schedule:
+    - cron: '37 5,17 * * *'
 
 permissions:
   contents: write
