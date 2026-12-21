@@ -1,6 +1,6 @@
 {
   "gameId": "2026020596",
-  "fetchedAt": "2026-12-21T18:17:54.023630+00:00",
+  "fetchedAt": "2026-12-21T19:28:37.838733+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020596,
@@ -1135,30 +1135,6 @@
             "powerPlayGoals": 0,
             "blockedShots": 52,
             "hits": 40
-          },
-          {
-            "playerId": 8482459,
-            "teamId": 52,
-            "sweaterNumber": 77,
-            "name": {
-              "default": "T. Bauer"
-            },
-            "position": "D",
-            "gamesPlayed": 26,
-            "goals": 1,
-            "assists": 1,
-            "points": 2,
-            "plusMinus": -2,
-            "pim": 42,
-            "avgPoints": 0.08,
-            "avgTimeOnIce": "7:54",
-            "gameWinningGoals": 0,
-            "shots": 9,
-            "shootingPctg": 0.111111,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 14,
-            "hits": 50
           },
           {
             "playerId": 8479525,
