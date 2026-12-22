@@ -1,6 +1,6 @@
 {
   "gameId": "2026020590",
-  "fetchedAt": "2026-12-22T04:59:55.729038+00:00",
+  "fetchedAt": "2026-12-22T05:57:53.341254+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020590,
@@ -445,7 +445,7 @@
             "gameWinningGoals": 0,
             "shots": 47,
             "shootingPctg": 0.170213,
-            "faceoffWinningPctg": 0.506684,
+            "faceoffWinningPctg": 0.508021,
             "powerPlayGoals": 3,
             "blockedShots": 23,
             "hits": 17
