@@ -1,6 +1,6 @@
 {
   "gameId": "2026020593",
-  "fetchedAt": "2026-12-22T14:31:03.435126+00:00",
+  "fetchedAt": "2026-12-22T15:29:44.594474+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020593,
@@ -358,30 +358,6 @@
             "hits": 99
           },
           {
-            "playerId": 8484145,
-            "teamId": 7,
-            "sweaterNumber": 6,
-            "name": {
-              "default": "Z. Benson"
-            },
-            "position": "L",
-            "gamesPlayed": 34,
-            "goals": 12,
-            "assists": 26,
-            "points": 38,
-            "plusMinus": 24,
-            "pim": 30,
-            "avgPoints": 1.12,
-            "avgTimeOnIce": "20:42",
-            "gameWinningGoals": 4,
-            "shots": 85,
-            "shootingPctg": 0.141176,
-            "faceoffWinningPctg": 0.285714,
-            "powerPlayGoals": 0,
-            "blockedShots": 15,
-            "hits": 45
-          },
-          {
             "playerId": 8481527,
             "teamId": 5,
             "sweaterNumber": 6,
@@ -404,6 +380,30 @@
             "powerPlayGoals": 0,
             "blockedShots": 51,
             "hits": 54
+          },
+          {
+            "playerId": 8484145,
+            "teamId": 7,
+            "sweaterNumber": 6,
+            "name": {
+              "default": "Z. Benson"
+            },
+            "position": "L",
+            "gamesPlayed": 34,
+            "goals": 12,
+            "assists": 26,
+            "points": 38,
+            "plusMinus": 24,
+            "pim": 30,
+            "avgPoints": 1.12,
+            "avgTimeOnIce": "20:42",
+            "gameWinningGoals": 4,
+            "shots": 85,
+            "shootingPctg": 0.141176,
+            "faceoffWinningPctg": 0.285714,
+            "powerPlayGoals": 0,
+            "blockedShots": 15,
+            "hits": 45
           },
           {
             "playerId": 8482803,
@@ -598,30 +598,6 @@
             "hits": 6
           },
           {
-            "playerId": 8481522,
-            "teamId": 7,
-            "sweaterNumber": 19,
-            "name": {
-              "default": "P. Krebs"
-            },
-            "position": "C",
-            "gamesPlayed": 36,
-            "goals": 2,
-            "assists": 12,
-            "points": 14,
-            "plusMinus": 9,
-            "pim": 19,
-            "avgPoints": 0.39,
-            "avgTimeOnIce": "14:35",
-            "gameWinningGoals": 0,
-            "shots": 23,
-            "shootingPctg": 0.086957,
-            "faceoffWinningPctg": 0.443662,
-            "powerPlayGoals": 0,
-            "blockedShots": 12,
-            "hits": 67
-          },
-          {
             "playerId": 8480980,
             "teamId": 5,
             "sweaterNumber": 19,
@@ -644,6 +620,30 @@
             "powerPlayGoals": 0,
             "blockedShots": 18,
             "hits": 49
+          },
+          {
+            "playerId": 8481522,
+            "teamId": 7,
+            "sweaterNumber": 19,
+            "name": {
+              "default": "P. Krebs"
+            },
+            "position": "C",
+            "gamesPlayed": 36,
+            "goals": 2,
+            "assists": 12,
+            "points": 14,
+            "plusMinus": 9,
+            "pim": 19,
+            "avgPoints": 0.39,
+            "avgTimeOnIce": "14:35",
+            "gameWinningGoals": 0,
+            "shots": 23,
+            "shootingPctg": 0.086957,
+            "faceoffWinningPctg": 0.443662,
+            "powerPlayGoals": 0,
+            "blockedShots": 12,
+            "hits": 67
           },
           {
             "playerId": 8483468,
@@ -790,30 +790,6 @@
             "hits": 0
           },
           {
-            "playerId": 8481056,
-            "teamId": 5,
-            "sweaterNumber": 24,
-            "name": {
-              "default": "S. Stastney"
-            },
-            "position": "D",
-            "gamesPlayed": 24,
-            "goals": 1,
-            "assists": 4,
-            "points": 5,
-            "plusMinus": 0,
-            "pim": 0,
-            "avgPoints": 0.21,
-            "avgTimeOnIce": "17:37",
-            "gameWinningGoals": 0,
-            "shots": 22,
-            "shootingPctg": 0.045455,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 19,
-            "hits": 3
-          },
-          {
             "playerId": 8476891,
             "teamId": 7,
             "sweaterNumber": 24,
@@ -838,28 +814,28 @@
             "hits": 0
           },
           {
-            "playerId": 8482671,
-            "teamId": 7,
-            "sweaterNumber": 25,
+            "playerId": 8481056,
+            "teamId": 5,
+            "sweaterNumber": 24,
             "name": {
-              "default": "O. Power"
+              "default": "S. Stastney"
             },
             "position": "D",
-            "gamesPlayed": 36,
-            "goals": 5,
-            "assists": 19,
-            "points": 24,
-            "plusMinus": 8,
-            "pim": 14,
-            "avgPoints": 0.67,
-            "avgTimeOnIce": "24:39",
-            "gameWinningGoals": 4,
-            "shots": 47,
-            "shootingPctg": 0.106383,
+            "gamesPlayed": 24,
+            "goals": 1,
+            "assists": 4,
+            "points": 5,
+            "plusMinus": 0,
+            "pim": 0,
+            "avgPoints": 0.21,
+            "avgTimeOnIce": "17:37",
+            "gameWinningGoals": 0,
+            "shots": 22,
+            "shootingPctg": 0.045455,
             "faceoffWinningPctg": 0.0,
             "powerPlayGoals": 0,
-            "blockedShots": 33,
-            "hits": 12
+            "blockedShots": 19,
+            "hits": 3
           },
           {
             "playerId": 8481725,
@@ -885,6 +861,30 @@
             "powerPlayGoals": 0,
             "blockedShots": 4,
             "hits": 16
+          },
+          {
+            "playerId": 8482671,
+            "teamId": 7,
+            "sweaterNumber": 25,
+            "name": {
+              "default": "O. Power"
+            },
+            "position": "D",
+            "gamesPlayed": 36,
+            "goals": 5,
+            "assists": 19,
+            "points": 24,
+            "plusMinus": 8,
+            "pim": 14,
+            "avgPoints": 0.67,
+            "avgTimeOnIce": "24:39",
+            "gameWinningGoals": 4,
+            "shots": 47,
+            "shootingPctg": 0.106383,
+            "faceoffWinningPctg": 0.0,
+            "powerPlayGoals": 0,
+            "blockedShots": 33,
+            "hits": 12
           },
           {
             "playerId": 8480839,
@@ -966,6 +966,15 @@
             "powerPlayGoals": 0,
             "blockedShots": 11,
             "hits": 4
+          },
+          {
+            "playerId": 8485019,
+            "teamId": 5,
+            "sweaterNumber": 44,
+            "name": {
+              "default": "C. Pietila"
+            },
+            "position": "D"
           },
           {
             "playerId": 8481806,
