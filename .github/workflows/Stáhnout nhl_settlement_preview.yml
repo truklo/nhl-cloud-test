@@ -1,0 +1,106 @@
+name: NHL settlement preview (read only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nhl-settlement-preview
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify public NHL results and prepare a non-financial report
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import datetime as dt
+          import json
+          import pathlib
+          import re
+
+          folder = pathlib.Path('nhl-results')
+          report = pathlib.Path('settlement-preview-report.json')
+          rows = []
+          errors = []
+          if not folder.is_dir():
+              raise SystemExit('Missing nhl-results directory; no changes made')
+          files = sorted(folder.glob('*.json'))
+          for path in files:
+              game_id = path.stem
+              if not re.fullmatch(r'\d{10}', game_id):
+                  errors.append({'file': path.name, 'reason': 'Invalid Game ID filename'})
+                  continue
+              try:
+                  data = json.loads(path.read_text(encoding='utf-8'))
+                  landing = data.get('landing') or {}
+                  box = data.get('boxscore') or {}
+                  if str(data.get('gameId')) != game_id or str(landing.get('id')) != game_id:
+                      raise ValueError('Game ID mismatch')
+                  state = str(landing.get('gameState', '')).upper()
+                  home = landing.get('homeTeam') or {}
+                  away = landing.get('awayTeam') or {}
+                  def abbr(team):
+                      v = team.get('abbrev')
+                      return v.get('default') if isinstance(v, dict) else v
+                  home_code, away_code = abbr(home), abbr(away)
+                  if not home_code or not away_code or home_code == away_code:
+                      raise ValueError('Invalid teams')
+                  row = {'gameId': game_id, 'date': landing.get('gameDate'),
+                         'home': home_code, 'away': away_code, 'gameState': state,
+                         'status': 'not_final'}
+                  if state in ('OFF', 'FINAL'):
+                      if str(box.get('id')) != game_id:
+                          raise ValueError('Final game missing matching boxscore')
+                      periods = (landing.get('summary') or {}).get('scoring')
+                      if not isinstance(periods, list):
+                          raise ValueError('Missing scoring periods')
+                      goals = {home_code: 0, away_code: 0}
+                      for number in (1, 2, 3):
+                          matching = [p for p in periods if (p.get('periodDescriptor') or {}).get('number') == number]
+                          if len(matching) != 1 or not isinstance(matching[0].get('goals'), list):
+                              raise ValueError(f'Missing or ambiguous period {number}')
+                          for goal in matching[0]['goals']:
+                              team = goal.get('teamAbbrev')
+                              team = team.get('default') if isinstance(team, dict) else team
+                              if team not in goals:
+                                  raise ValueError('Unknown scoring team')
+                              goals[team] += 1
+                      final_h, final_a = home.get('score'), away.get('score')
+                      if not all(isinstance(v, int) and not isinstance(v, bool) for v in (final_h, final_a)):
+                          raise ValueError('Missing final score')
+                      if goals[home_code] > final_h or goals[away_code] > final_a:
+                          raise ValueError('Regulation goals exceed final score')
+                      row.update({'status': 'verified_result_preview',
+                                  'regulationHome': goals[home_code],
+                                  'regulationAway': goals[away_code],
+                                  'finalHome': final_h, 'finalAway': final_a,
+                                  'regulationResult': 'H' if goals[home_code] > goals[away_code]
+                                      else 'A' if goals[home_code] < goals[away_code] else 'D'})
+                  rows.append(row)
+              except (OSError, ValueError, TypeError, KeyError, json.JSONDecodeError) as exc:
+                  errors.append({'file': path.name, 'reason': str(exc)})
+          payload = {'format': 'NHL_SETTLEMENT_PREVIEW_V1',
+                     'generatedAt': dt.datetime.now(dt.timezone.utc).isoformat(),
+                     'readOnly': True,
+                     'firebaseAccess': False,
+                     'betSettlementPerformed': False,
+                     'sourceFiles': len(files), 'results': rows, 'errors': errors}
+          report.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          print(f'Public result preview: {len(rows)} games, {len(errors)} invalid files; no bets or finance processed')
+          PY
+      - name: Upload preview report (workflow artifact only)
+        uses: actions/upload-artifact@v4
+        with:
+          name: nhl-settlement-preview-report
+          path: settlement-preview-report.json
+          retention-days: 7
