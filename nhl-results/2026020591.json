@@ -1,6 +1,6 @@
 {
   "gameId": "2026020591",
-  "fetchedAt": "2026-12-22T15:29:44.344651+00:00",
+  "fetchedAt": "2026-12-22T16:30:22.739942+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020591,
@@ -1501,6 +1501,14 @@
         "contextLabel": "regular_season",
         "contextSeason": 20262027,
         "goalies": [
+          {
+            "playerId": 8486136,
+            "teamId": 2,
+            "sweaterNumber": 60,
+            "name": {
+              "default": "J. Kotai"
+            }
+          },
           {
             "playerId": 8478009,
             "teamId": 2,
