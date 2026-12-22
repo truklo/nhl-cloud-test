@@ -1,6 +1,6 @@
 {
   "gameId": "2026020586",
-  "fetchedAt": "2026-12-22T01:14:43.848188+00:00",
+  "fetchedAt": "2026-12-22T02:13:56.485801+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020586,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-05:00",
     "venueTimezone": "US/Eastern",
     "periodDescriptor": {
-      "number": 2,
+      "number": 3,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -68,8 +68,8 @@
         "default": "St. Louis",
         "fr": "de St. Louis"
       },
-      "score": 3,
-      "sog": 11,
+      "score": 5,
+      "sog": 19,
       "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/STL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/stl/20262027/stl-radio.m3u8"
@@ -88,8 +88,8 @@
         "default": "Florida",
         "fr": "de la Floride"
       },
-      "score": 2,
-      "sog": 18,
+      "score": 5,
+      "sog": 34,
       "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/fla/20262027/fla-radio.m3u8"
@@ -111,7 +111,17 @@
               "sweaterNumber": 81,
               "positionCode": "L",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8482077.png",
-              "totalSOI": 475
+              "totalSOI": 778
+            },
+            {
+              "playerId": 8481580,
+              "name": {
+                "default": "C. McMichael"
+              },
+              "sweaterNumber": 77,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8481580.png",
+              "totalSOI": 482
             },
             {
               "playerId": 8482745,
@@ -121,29 +131,29 @@
               "sweaterNumber": 83,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8482745.png",
-              "totalSOI": 319
-            },
-            {
-              "playerId": 8483516,
-              "name": {
-                "default": "J. Snuggerud"
-              },
-              "sweaterNumber": 21,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8483516.png",
-              "totalSOI": 418
+              "totalSOI": 425
             }
           ],
           "defensemen": [
             {
-              "playerId": 8481598,
+              "playerId": 8482111,
               "name": {
-                "default": "P. Broberg"
+                "default": "J. Barron"
               },
-              "sweaterNumber": 6,
+              "sweaterNumber": 72,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8481598.png",
-              "totalSOI": 645
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8482111.png",
+              "totalSOI": 677
+            },
+            {
+              "playerId": 8482733,
+              "name": {
+                "default": "L. Mailloux"
+              },
+              "sweaterNumber": 23,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8482733.png",
+              "totalSOI": 639
             }
           ],
           "goalies": [
@@ -155,21 +165,10 @@
               "sweaterNumber": 50,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8476412.png",
-              "totalSOI": 1587
+              "totalSOI": 2662
             }
           ],
-          "penaltyBox": [
-            {
-              "playerId": 8480023,
-              "name": {
-                "default": "R. Thomas"
-              },
-              "sweaterNumber": 18,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8480023.png",
-              "secondsRemaining": 12
-            }
-          ]
+          "penaltyBox": []
         },
         "homeTeam": {
           "forwards": [
@@ -181,7 +180,7 @@
               "sweaterNumber": 15,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8482113.png",
-              "totalSOI": 364
+              "totalSOI": 660
             },
             {
               "playerId": 8480185,
@@ -191,7 +190,7 @@
               "sweaterNumber": 27,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8480185.png",
-              "totalSOI": 350
+              "totalSOI": 532
             }
           ],
           "defensemen": [
@@ -203,17 +202,17 @@
               "sweaterNumber": 42,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8478055.png",
-              "totalSOI": 602
+              "totalSOI": 913
             },
             {
-              "playerId": 8475179,
+              "playerId": 8478859,
               "name": {
-                "default": "D. Kulikov"
+                "default": "N. Mikkola"
               },
-              "sweaterNumber": 7,
+              "sweaterNumber": 77,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8475179.png",
-              "totalSOI": 318
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8478859.png",
+              "totalSOI": 810
             }
           ],
           "goalies": [
@@ -229,19 +228,19 @@
               "sweaterNumber": 25,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8474593.png",
-              "totalSOI": 1587
+              "totalSOI": 2693
             }
           ],
           "penaltyBox": [
             {
-              "playerId": 8477932,
+              "playerId": 8477933,
               "name": {
-                "default": "A. Ekblad"
+                "default": "S. Reinhart"
               },
-              "sweaterNumber": 5,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477932.png",
-              "secondsRemaining": 118
+              "sweaterNumber": 13,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477933.png",
+              "secondsRemaining": 7
             }
           ]
         }
@@ -606,7 +605,329 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "goals": []
+          "goals": [
+            {
+              "situationCode": "1541",
+              "eventId": 585,
+              "strength": "pp",
+              "playerId": 8483516,
+              "firstName": {
+                "default": "Jimmy"
+              },
+              "lastName": {
+                "default": "Snuggerud"
+              },
+              "name": {
+                "default": "J. Snuggerud"
+              },
+              "teamAbbrev": {
+                "default": "STL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8483516.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/stl-fla-snuggerud-scores-ppg-against-jacob-markstrom-6410016465112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/stl-fla-snuggerud-marque-un-but-en-a-n-contre-jacob-markstrom-6410017823112",
+              "highlightClip": 6410016465112,
+              "highlightClipFr": 6410017823112,
+              "discreteClip": 6410016569112,
+              "discreteClipFr": 6410015975112,
+              "goalsToDate": 21,
+              "awayScore": 4,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "STL"
+              },
+              "timeInPeriod": "08:09",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8477402,
+                  "firstName": {
+                    "default": "Pavel"
+                  },
+                  "lastName": {
+                    "default": "Buchnevich",
+                    "cs": "Bučněvič",
+                    "fi": "Butshnevitsh",
+                    "sk": "Bučněvič"
+                  },
+                  "name": {
+                    "default": "P. Buchnevich",
+                    "cs": "P. Bučněvič",
+                    "fi": "P. Butshnevitsh",
+                    "sk": "P. Bučněvič"
+                  },
+                  "assistsToDate": 12,
+                  "sweaterNumber": 89
+                },
+                {
+                  "playerId": 8481598,
+                  "firstName": {
+                    "default": "Philip"
+                  },
+                  "lastName": {
+                    "default": "Broberg"
+                  },
+                  "name": {
+                    "default": "P. Broberg"
+                  },
+                  "assistsToDate": 18,
+                  "sweaterNumber": 6
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020586/ev585.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": false
+            },
+            {
+              "situationCode": "1451",
+              "eventId": 660,
+              "strength": "pp",
+              "playerId": 8477933,
+              "firstName": {
+                "default": "Sam"
+              },
+              "lastName": {
+                "default": "Reinhart"
+              },
+              "name": {
+                "default": "S. Reinhart"
+              },
+              "teamAbbrev": {
+                "default": "FLA"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477933.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/stl-fla-reinhart-scores-ppg-against-jordan-binnington-6410016687112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/stl-fla-reinhart-marque-un-but-en-a-n-contre-jordan-binnington-6410016284112",
+              "highlightClip": 6410016687112,
+              "highlightClipFr": 6410016284112,
+              "discreteClip": 6410016478112,
+              "discreteClipFr": 6410016774112,
+              "goalsToDate": 17,
+              "awayScore": 4,
+              "homeScore": 3,
+              "leadingTeamAbbrev": {
+                "default": "STL"
+              },
+              "timeInPeriod": "13:13",
+              "shotType": "backhand",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8480801,
+                  "firstName": {
+                    "default": "Brady"
+                  },
+                  "lastName": {
+                    "default": "Tkachuk"
+                  },
+                  "name": {
+                    "default": "B. Tkachuk"
+                  },
+                  "assistsToDate": 19,
+                  "sweaterNumber": 8
+                },
+                {
+                  "playerId": 8479314,
+                  "firstName": {
+                    "default": "Matthew"
+                  },
+                  "lastName": {
+                    "default": "Tkachuk"
+                  },
+                  "name": {
+                    "default": "M. Tkachuk"
+                  },
+                  "assistsToDate": 34,
+                  "sweaterNumber": 19
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020586/ev660.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            },
+            {
+              "situationCode": "1451",
+              "eventId": 791,
+              "strength": "pp",
+              "playerId": 8477493,
+              "firstName": {
+                "default": "Aleksander"
+              },
+              "lastName": {
+                "default": "Barkov"
+              },
+              "name": {
+                "default": "A. Barkov"
+              },
+              "teamAbbrev": {
+                "default": "FLA"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477493.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/stl-fla-barkov-scores-ppg-against-jordan-binnington-6410017168112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/stl-fla-barkov-marque-un-but-en-a-n-contre-jordan-binnington-6410017086112",
+              "highlightClip": 6410017168112,
+              "highlightClipFr": 6410017086112,
+              "discreteClip": 6410016791112,
+              "discreteClipFr": 6410018732112,
+              "goalsToDate": 4,
+              "awayScore": 4,
+              "homeScore": 4,
+              "timeInPeriod": "19:18",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8477495,
+                  "firstName": {
+                    "default": "Seth"
+                  },
+                  "lastName": {
+                    "default": "Jones"
+                  },
+                  "name": {
+                    "default": "S. Jones"
+                  },
+                  "assistsToDate": 29,
+                  "sweaterNumber": 3
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020586/ev791.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1451",
+              "eventId": 843,
+              "strength": "pp",
+              "playerId": 8477409,
+              "firstName": {
+                "default": "Carter"
+              },
+              "lastName": {
+                "default": "Verhaeghe"
+              },
+              "name": {
+                "default": "C. Verhaeghe"
+              },
+              "teamAbbrev": {
+                "default": "FLA"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477409.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/stl-fla-verhaeghe-scores-ppg-against-jordan-binnington-6410018673112",
+              "highlightClip": 6410018673112,
+              "discreteClip": 6410019139112,
+              "discreteClipFr": 6410017580112,
+              "goalsToDate": 15,
+              "awayScore": 4,
+              "homeScore": 5,
+              "leadingTeamAbbrev": {
+                "default": "FLA"
+              },
+              "timeInPeriod": "02:06",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8473419,
+                  "firstName": {
+                    "default": "Brad"
+                  },
+                  "lastName": {
+                    "default": "Marchand"
+                  },
+                  "name": {
+                    "default": "B. Marchand"
+                  },
+                  "assistsToDate": 8,
+                  "sweaterNumber": 63
+                },
+                {
+                  "playerId": 8477935,
+                  "firstName": {
+                    "default": "Sam"
+                  },
+                  "lastName": {
+                    "default": "Bennett"
+                  },
+                  "name": {
+                    "default": "S. Bennett"
+                  },
+                  "assistsToDate": 12,
+                  "sweaterNumber": 9
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020586/ev843.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            },
+            {
+              "situationCode": "1531",
+              "eventId": 872,
+              "strength": "pp",
+              "playerId": 8480023,
+              "firstName": {
+                "default": "Robert"
+              },
+              "lastName": {
+                "default": "Thomas"
+              },
+              "name": {
+                "default": "R. Thomas"
+              },
+              "teamAbbrev": {
+                "default": "STL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8480023.png",
+              "goalsToDate": 8,
+              "awayScore": 5,
+              "homeScore": 5,
+              "timeInPeriod": "05:01",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8481598,
+                  "firstName": {
+                    "default": "Philip"
+                  },
+                  "lastName": {
+                    "default": "Broberg"
+                  },
+                  "name": {
+                    "default": "P. Broberg"
+                  },
+                  "assistsToDate": 19,
+                  "sweaterNumber": 6
+                },
+                {
+                  "playerId": 8483516,
+                  "firstName": {
+                    "default": "Jimmy"
+                  },
+                  "lastName": {
+                    "default": "Snuggerud"
+                  },
+                  "name": {
+                    "default": "J. Snuggerud"
+                  },
+                  "assistsToDate": 12,
+                  "sweaterNumber": 21
+                }
+              ],
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -707,14 +1028,200 @@
                 "sweaterNumber": 22
               },
               "descKey": "hooking"
+            },
+            {
+              "timeInPeriod": "12:36",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Jonatan"
+                },
+                "lastName": {
+                  "default": "Berggren"
+                },
+                "sweaterNumber": 29
+              },
+              "teamAbbrev": {
+                "default": "STL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Eetu"
+                },
+                "lastName": {
+                  "default": "Luostarinen"
+                },
+                "sweaterNumber": 27
+              },
+              "descKey": "slashing"
+            },
+            {
+              "timeInPeriod": "15:08",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Jake"
+                },
+                "lastName": {
+                  "default": "Neighbours"
+                },
+                "sweaterNumber": 63
+              },
+              "teamAbbrev": {
+                "default": "STL"
+              },
+              "descKey": "delaying-game-puck-over-glass"
+            },
+            {
+              "timeInPeriod": "16:16",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Pavel"
+                },
+                "lastName": {
+                  "default": "Buchnevich",
+                  "cs": "Bučněvič",
+                  "fi": "Butshnevitsh",
+                  "sk": "Bučněvič"
+                },
+                "sweaterNumber": 89
+              },
+              "teamAbbrev": {
+                "default": "STL"
+              },
+              "descKey": "delaying-game-puck-over-glass"
+            },
+            {
+              "timeInPeriod": "19:13",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Logan"
+                },
+                "lastName": {
+                  "default": "Mailloux"
+                },
+                "sweaterNumber": 23
+              },
+              "teamAbbrev": {
+                "default": "STL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Anton"
+                },
+                "lastName": {
+                  "default": "Lundell"
+                },
+                "sweaterNumber": 15
+              },
+              "descKey": "slashing"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "00:40",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Jake"
+                },
+                "lastName": {
+                  "default": "Neighbours"
+                },
+                "sweaterNumber": 63
+              },
+              "teamAbbrev": {
+                "default": "STL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Brady"
+                },
+                "lastName": {
+                  "default": "Tkachuk"
+                },
+                "sweaterNumber": 8
+              },
+              "descKey": "high-sticking"
+            },
+            {
+              "timeInPeriod": "03:07",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Gustav"
+                },
+                "lastName": {
+                  "default": "Forsling"
+                },
+                "sweaterNumber": 42
+              },
+              "teamAbbrev": {
+                "default": "FLA"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Pavel"
+                },
+                "lastName": {
+                  "default": "Buchnevich",
+                  "cs": "Bučněvič",
+                  "fi": "Butshnevitsh",
+                  "sk": "Bučněvič"
+                },
+                "sweaterNumber": 89
+              },
+              "descKey": "hooking"
+            },
+            {
+              "timeInPeriod": "03:47",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Sam"
+                },
+                "lastName": {
+                  "default": "Reinhart"
+                },
+                "sweaterNumber": 13
+              },
+              "teamAbbrev": {
+                "default": "FLA"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Jake"
+                },
+                "lastName": {
+                  "default": "Neighbours"
+                },
+                "sweaterNumber": 63
+              },
+              "descKey": "hooking"
             }
           ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "13:31",
-      "secondsRemaining": 811,
+      "timeRemaining": "14:20",
+      "secondsRemaining": 860,
       "running": true,
       "inIntermission": false
     },
@@ -725,11 +1232,14 @@
       },
       "awayTeam": {
         "abbrev": "STL",
-        "strength": 4
+        "situationDescriptions": [
+          "PP"
+        ],
+        "strength": 5
       },
-      "situationCode": "1441",
-      "timeRemaining": "00:12",
-      "secondsRemaining": 12
+      "situationCode": "1541",
+      "timeRemaining": "00:07",
+      "secondsRemaining": 7
     }
   }
 }

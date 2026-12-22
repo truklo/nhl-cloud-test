@@ -1,6 +1,6 @@
 {
   "gameId": "2026020587",
-  "fetchedAt": "2026-12-22T01:14:43.868833+00:00",
+  "fetchedAt": "2026-12-22T02:13:56.523949+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020587,
@@ -20,7 +20,7 @@
     "venueUTCOffset": "-05:00",
     "venueTimezone": "US/Eastern",
     "periodDescriptor": {
-      "number": 2,
+      "number": 3,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -69,8 +69,8 @@
         "default": "Columbus",
         "fr": "de Columbus"
       },
-      "score": 0,
-      "sog": 6,
+      "score": 2,
+      "sog": 22,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/cbj/20262027/cbj-radio.m3u8"
@@ -89,8 +89,8 @@
         "default": "Philadelphia",
         "fr": "de Philadelphie"
       },
-      "score": 2,
-      "sog": 12,
+      "score": 3,
+      "sog": 14,
       "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/phi/20262027/phi-radio.m3u8"
@@ -105,59 +105,56 @@
         "awayTeam": {
           "forwards": [
             {
-              "playerId": 8482720,
+              "playerId": 8484166,
               "name": {
-                "default": "M. Knies"
+                "default": "A. Fantilli"
               },
-              "sweaterNumber": 89,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482720.png",
-              "totalSOI": 415
-            },
-            {
-              "playerId": 8475745,
-              "name": {
-                "default": "C. Coyle"
-              },
-              "sweaterNumber": 3,
+              "sweaterNumber": 19,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475745.png",
-              "totalSOI": 542
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8484166.png",
+              "totalSOI": 767
             },
             {
-              "playerId": 8477501,
+              "playerId": 8482705,
               "name": {
-                "default": "V. Nichushkin",
-                "cs": "V. Ničuškin",
-                "fi": "V. Nitshushkin",
-                "sk": "V. Ničuškin"
+                "default": "C. Sillinger"
               },
-              "sweaterNumber": 43,
+              "sweaterNumber": 4,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482705.png",
+              "totalSOI": 624
+            },
+            {
+              "playerId": 8478856,
+              "name": {
+                "default": "C. Garland"
+              },
+              "sweaterNumber": 83,
               "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8477501.png",
-              "totalSOI": 416
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478856.png",
+              "totalSOI": 538
             }
           ],
           "defensemen": [
             {
-              "playerId": 8478460,
+              "playerId": 8483485,
               "name": {
-                "default": "Z. Werenski"
+                "default": "D. Mateychuk"
               },
-              "sweaterNumber": 8,
+              "sweaterNumber": 5,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478460.png",
-              "totalSOI": 792
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8483485.png",
+              "totalSOI": 1141
             },
             {
-              "playerId": 8476923,
+              "playerId": 8478500,
               "name": {
-                "default": "D. Severson"
+                "default": "I. Provorov"
               },
-              "sweaterNumber": 78,
+              "sweaterNumber": 9,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8476923.png",
-              "totalSOI": 585
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478500.png",
+              "totalSOI": 1298
             }
           ],
           "goalies": [
@@ -169,7 +166,7 @@
               "sweaterNumber": 33,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475660.png",
-              "totalSOI": 1657
+              "totalSOI": 2952
             }
           ],
           "penaltyBox": []
@@ -177,56 +174,56 @@
         "homeTeam": {
           "forwards": [
             {
-              "playerId": 8478439,
+              "playerId": 8482159,
               "name": {
-                "default": "T. Konecny"
+                "default": "T. Foerster"
               },
-              "sweaterNumber": 11,
+              "sweaterNumber": 71,
               "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478439.png",
-              "totalSOI": 488
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482159.png",
+              "totalSOI": 842
             },
             {
-              "playerId": 8477989,
+              "playerId": 8485406,
               "name": {
-                "default": "C. Dvorak"
+                "default": "P. Martone"
               },
-              "sweaterNumber": 22,
+              "sweaterNumber": 94,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8485406.png",
+              "totalSOI": 645
+            },
+            {
+              "playerId": 8484142,
+              "name": {
+                "default": "D. Barkey"
+              },
+              "sweaterNumber": 86,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8477989.png",
-              "totalSOI": 411
-            },
-            {
-              "playerId": 8480220,
-              "name": {
-                "default": "N. Cates"
-              },
-              "sweaterNumber": 27,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8480220.png",
-              "totalSOI": 300
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484142.png",
+              "totalSOI": 805
             }
           ],
           "defensemen": [
             {
-              "playerId": 8484148,
+              "playerId": 8482142,
               "name": {
-                "default": "O. Bonk"
+                "default": "J. Drysdale"
               },
-              "sweaterNumber": 59,
+              "sweaterNumber": 9,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484148.png",
-              "totalSOI": 393
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482142.png",
+              "totalSOI": 902
             },
             {
-              "playerId": 8481546,
+              "playerId": 8481122,
               "name": {
-                "default": "C. York"
+                "default": "S. Benoit"
               },
-              "sweaterNumber": 8,
+              "sweaterNumber": 44,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481546.png",
-              "totalSOI": 483
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481122.png",
+              "totalSOI": 879
             }
           ],
           "goalies": [
@@ -238,7 +235,7 @@
               "sweaterNumber": 53,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8479361.png",
-              "totalSOI": 1645
+              "totalSOI": 2940
             }
           ],
           "penaltyBox": []
@@ -346,6 +343,10 @@
                 "default": "PHI"
               },
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8483787.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/cbj-phi-knuble-scores-ppg-against-cam-talbot-6410016160112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-phi-knuble-marque-un-but-en-a-n-contre-cam-talbot-6410017422112",
+              "highlightClip": 6410016160112,
+              "highlightClipFr": 6410017422112,
               "discreteClip": 6410015960112,
               "discreteClipFr": 6410016347112,
               "goalsToDate": 7,
@@ -390,6 +391,196 @@
               "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020587/ev441.json",
               "homeTeamDefendingSide": "left",
               "isHome": true
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 479,
+              "strength": "ev",
+              "playerId": 8484166,
+              "firstName": {
+                "default": "Adam"
+              },
+              "lastName": {
+                "default": "Fantilli"
+              },
+              "name": {
+                "default": "A. Fantilli"
+              },
+              "teamAbbrev": {
+                "default": "CBJ"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8484166.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/cbj-phi-fantilli-scores-goal-against-joseph-woll-6410014987112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-phi-fantilli-marque-un-but-contre-joseph-woll-6410016359112",
+              "highlightClip": 6410014987112,
+              "highlightClipFr": 6410016359112,
+              "discreteClip": 6410015296112,
+              "discreteClipFr": 6410015790112,
+              "goalsToDate": 11,
+              "awayScore": 1,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "PHI"
+              },
+              "timeInPeriod": "08:33",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8483485,
+                  "firstName": {
+                    "default": "Denton"
+                  },
+                  "lastName": {
+                    "default": "Mateychuk"
+                  },
+                  "name": {
+                    "default": "D. Mateychuk"
+                  },
+                  "assistsToDate": 6,
+                  "sweaterNumber": 5
+                },
+                {
+                  "playerId": 8482720,
+                  "firstName": {
+                    "default": "Matthew"
+                  },
+                  "lastName": {
+                    "default": "Knies"
+                  },
+                  "name": {
+                    "default": "M. Knies"
+                  },
+                  "assistsToDate": 12,
+                  "sweaterNumber": 89
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020587/ev479.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 711,
+              "strength": "ev",
+              "playerId": 8478439,
+              "firstName": {
+                "default": "Travis"
+              },
+              "lastName": {
+                "default": "Konecny"
+              },
+              "name": {
+                "default": "T. Konecny"
+              },
+              "teamAbbrev": {
+                "default": "PHI"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478439.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/cbj-phi-konecny-scores-goal-against-cam-talbot-6410016003112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-phi-konecny-marque-un-but-contre-cam-talbot-6410016293112",
+              "highlightClip": 6410016003112,
+              "highlightClipFr": 6410016293112,
+              "discreteClip": 6410017379112,
+              "discreteClipFr": 6410016972112,
+              "goalsToDate": 8,
+              "awayScore": 1,
+              "homeScore": 3,
+              "leadingTeamAbbrev": {
+                "default": "PHI"
+              },
+              "timeInPeriod": "18:12",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8480220,
+                  "firstName": {
+                    "default": "Noah"
+                  },
+                  "lastName": {
+                    "default": "Cates"
+                  },
+                  "name": {
+                    "default": "N. Cates"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 27
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020587/ev711.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 507,
+              "strength": "ev",
+              "playerId": 8482660,
+              "firstName": {
+                "default": "Kent"
+              },
+              "lastName": {
+                "default": "Johnson"
+              },
+              "name": {
+                "default": "K. Johnson"
+              },
+              "teamAbbrev": {
+                "default": "CBJ"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482660.png",
+              "goalsToDate": 11,
+              "awayScore": 2,
+              "homeScore": 3,
+              "leadingTeamAbbrev": {
+                "default": "PHI"
+              },
+              "timeInPeriod": "08:38",
+              "shotType": "backhand",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8476923,
+                  "firstName": {
+                    "default": "Damon"
+                  },
+                  "lastName": {
+                    "default": "Severson"
+                  },
+                  "name": {
+                    "default": "D. Severson"
+                  },
+                  "assistsToDate": 11,
+                  "sweaterNumber": 78
+                },
+                {
+                  "playerId": 8483432,
+                  "firstName": {
+                    "default": "Luca"
+                  },
+                  "lastName": {
+                    "default": "Del Bel Belluz"
+                  },
+                  "name": {
+                    "default": "L. Del Bel Belluz"
+                  },
+                  "assistsToDate": 6,
+                  "sweaterNumber": 93
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020587/ev507.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
             }
           ]
         }
@@ -492,15 +683,41 @@
                 "sweaterNumber": 46
               },
               "descKey": "tripping"
+            },
+            {
+              "timeInPeriod": "19:21",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Noah"
+                },
+                "lastName": {
+                  "default": "Cates"
+                },
+                "sweaterNumber": 27
+              },
+              "teamAbbrev": {
+                "default": "PHI"
+              },
+              "descKey": "delaying-game-puck-over-glass"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": []
         }
       ]
     },
     "clock": {
-      "timeRemaining": "11:36",
-      "secondsRemaining": 696,
-      "running": false,
+      "timeRemaining": "09:52",
+      "secondsRemaining": 592,
+      "running": true,
       "inIntermission": false
     }
   }
