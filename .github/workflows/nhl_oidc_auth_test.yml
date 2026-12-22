@@ -22,7 +22,7 @@ jobs:
         with:
           workload_identity_provider: projects/92550791738/locations/global/workloadIdentityPools/nhl-github-test/providers/nhl-github-provider
           service_account: nhl-settlement-test@nhl-system-truklo.iam.gserviceaccount.com
-          
+          token_format: access_token
           create_credentials_file: false
           export_environment_variables: false
       - name: Confirm authentication only
