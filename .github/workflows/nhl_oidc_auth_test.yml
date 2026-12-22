@@ -21,12 +21,11 @@ jobs:
         uses: google-github-actions/auth@v3
         with:
           workload_identity_provider: projects/92550791738/locations/global/workloadIdentityPools/nhl-github-test/providers/nhl-github-provider
-          service_account: nhl-settlement-test@nhl-system-truklo.iam.gserviceaccount.com
-          token_format: access_token
+          
           create_credentials_file: false
           export_environment_variables: false
       - name: Confirm authentication only
         shell: bash
         run: |
-          echo 'Google OIDC token exchange succeeded.'
+         test -n "${{ steps.auth.outputs.auth_token }}" || { echo 'ERROR: Federated token missing'; exit 1; } 
           echo 'No Firebase or Firestore APIs were called.'
