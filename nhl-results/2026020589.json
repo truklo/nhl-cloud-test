@@ -1,6 +1,6 @@
 {
   "gameId": "2026020589",
-  "fetchedAt": "2026-12-22T03:59:03.578699+00:00",
+  "fetchedAt": "2026-12-22T04:59:55.669700+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020589,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-08:00",
     "venueTimezone": "US/Pacific",
     "periodDescriptor": {
-      "number": 1,
+      "number": 3,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -70,7 +70,7 @@
         "fr": "de la Caroline"
       },
       "score": 0,
-      "sog": 12,
+      "sog": 24,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CAR_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/car/20262027/car-radio.m3u8"
@@ -89,7 +89,7 @@
         "fr": "de Vegas"
       },
       "score": 3,
-      "sog": 13,
+      "sog": 19,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/vgk/20262027/vgk-radio.m3u8"
@@ -102,15 +102,145 @@
     "summary": {
       "iceSurface": {
         "awayTeam": {
-          "forwards": [],
-          "defensemen": [],
-          "goalies": [],
+          "forwards": [
+            {
+              "playerId": 8476873,
+              "name": {
+                "default": "M. Jankowski"
+              },
+              "sweaterNumber": 77,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8476873.png",
+              "totalSOI": 494
+            },
+            {
+              "playerId": 8476921,
+              "name": {
+                "default": "J. Martinook"
+              },
+              "sweaterNumber": 48,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8476921.png",
+              "totalSOI": 422
+            },
+            {
+              "playerId": 8480762,
+              "name": {
+                "default": "E. Robinson"
+              },
+              "sweaterNumber": 50,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480762.png",
+              "totalSOI": 472
+            }
+          ],
+          "defensemen": [
+            {
+              "playerId": 8480817,
+              "name": {
+                "default": "K. Miller"
+              },
+              "sweaterNumber": 19,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480817.png",
+              "totalSOI": 965
+            },
+            {
+              "playerId": 8480336,
+              "name": {
+                "default": "S. Walker"
+              },
+              "sweaterNumber": 26,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480336.png",
+              "totalSOI": 874
+            }
+          ],
+          "goalies": [
+            {
+              "playerId": 8483548,
+              "name": {
+                "default": "B. Bussi"
+              },
+              "sweaterNumber": 32,
+              "positionCode": "G",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8483548.png",
+              "totalSOI": 2400
+            }
+          ],
           "penaltyBox": []
         },
         "homeTeam": {
-          "forwards": [],
-          "defensemen": [],
-          "goalies": [],
+          "forwards": [
+            {
+              "playerId": 8480007,
+              "name": {
+                "default": "J. Rondbjerg",
+                "cs": "J. Röndbjerg",
+                "fi": "J. Røndbjerg",
+                "sk": "J. Röndbjerg",
+                "sv": "J. Røndbjerg"
+              },
+              "sweaterNumber": 46,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8480007.png",
+              "totalSOI": 419
+            },
+            {
+              "playerId": 8475343,
+              "name": {
+                "default": "N. Dowd"
+              },
+              "sweaterNumber": 26,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8475343.png",
+              "totalSOI": 418
+            },
+            {
+              "playerId": 8483553,
+              "name": {
+                "default": "M. Gatcomb"
+              },
+              "sweaterNumber": 17,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8483553.png",
+              "totalSOI": 435
+            }
+          ],
+          "defensemen": [
+            {
+              "playerId": 8478397,
+              "name": {
+                "default": "R. Andersson"
+              },
+              "sweaterNumber": 4,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8478397.png",
+              "totalSOI": 825
+            },
+            {
+              "playerId": 8478450,
+              "name": {
+                "default": "P. Wotherspoon"
+              },
+              "sweaterNumber": 29,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8478450.png",
+              "totalSOI": 717
+            }
+          ],
+          "goalies": [
+            {
+              "playerId": 8478499,
+              "name": {
+                "default": "A. Hill"
+              },
+              "sweaterNumber": 33,
+              "positionCode": "G",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8478499.png",
+              "totalSOI": 2400
+            }
+          ],
           "penaltyBox": []
         }
       },
@@ -336,6 +466,22 @@
               "isHome": true
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": []
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": []
         }
       ],
       "threeStars": [],
@@ -347,14 +493,58 @@
             "maxRegulationPeriods": 3
           },
           "penalties": []
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "09:06",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Sean"
+                },
+                "lastName": {
+                  "default": "Walker"
+                },
+                "sweaterNumber": 26
+              },
+              "teamAbbrev": {
+                "default": "CAR"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Braeden"
+                },
+                "lastName": {
+                  "default": "Bowman"
+                },
+                "sweaterNumber": 42
+              },
+              "descKey": "slashing"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": []
         }
       ]
     },
     "clock": {
-      "timeRemaining": "01:44",
-      "secondsRemaining": 104,
+      "timeRemaining": "19:39",
+      "secondsRemaining": 1179,
       "running": false,
-      "inIntermission": true
+      "inIntermission": false
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "gameId": "2026020599",
-  "fetchedAt": "2026-12-22T03:59:05.106662+00:00",
+  "fetchedAt": "2026-12-22T04:59:56.147409+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020599,
@@ -973,6 +973,30 @@
             "powerPlayGoals": 0,
             "blockedShots": 2,
             "hits": 6
+          },
+          {
+            "playerId": 8482866,
+            "teamId": 55,
+            "sweaterNumber": 46,
+            "name": {
+              "default": "V. Ottavainen"
+            },
+            "position": "D",
+            "gamesPlayed": 12,
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
+            "plusMinus": 2,
+            "pim": 2,
+            "avgPoints": 0.17,
+            "avgTimeOnIce": "11:04",
+            "gameWinningGoals": 0,
+            "shots": 16,
+            "shootingPctg": 0.0625,
+            "faceoffWinningPctg": 0.0,
+            "powerPlayGoals": 0,
+            "blockedShots": 9,
+            "hits": 11
           },
           {
             "playerId": 8484911,
