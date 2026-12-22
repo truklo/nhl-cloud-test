@@ -1,7 +1,7 @@
 {
   "gameId": "2026020590",
-  "fetchedAt": "2026-12-22T23:16:05.660980+00:00",
-  "gameState": "FUT",
+  "fetchedAt": "2026-12-22T23:51:50.607013+00:00",
+  "gameState": "PRE",
   "landing": {
     "id": 2026020590,
     "season": 20262027,
@@ -48,7 +48,7 @@
         "sequenceNumber": 117
       }
     ],
-    "gameState": "FUT",
+    "gameState": "PRE",
     "gameScheduleState": "OK",
     "awayTeam": {
       "id": 19,
@@ -65,6 +65,7 @@
       },
       "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/STL_dark.svg",
+      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/stl/20262027/stl-radio.m3u8",
       "record": "20-14-4"
     },
     "homeTeam": {
@@ -82,6 +83,7 @@
       },
       "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
+      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/tbl/20262027/tbl-radio.m3u8",
       "record": "20-12-4"
     },
     "shootoutInUse": true,
