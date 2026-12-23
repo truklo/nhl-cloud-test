@@ -1,6 +1,6 @@
 {
   "gameId": "2026020599",
-  "fetchedAt": "2026-12-23T03:30:46.163200+00:00",
+  "fetchedAt": "2026-12-23T04:33:13.994705+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020599,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-08:00",
     "venueTimezone": "US/Pacific",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -75,8 +75,8 @@
         "default": "San Jose",
         "fr": "de San Jose"
       },
-      "score": 1,
-      "sog": 3,
+      "score": 3,
+      "sog": 14,
       "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/sjs/20262027/sjs-radio.m3u8"
@@ -94,8 +94,8 @@
         "default": "Seattle",
         "fr": "de Seattle"
       },
-      "score": 1,
-      "sog": 17,
+      "score": 2,
+      "sog": 20,
       "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/sea/20262027/sea-radio.m3u8"
@@ -217,6 +217,219 @@
               "isHome": false
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1451",
+              "eventId": 571,
+              "strength": "pp",
+              "playerId": 8474586,
+              "firstName": {
+                "default": "Jordan"
+              },
+              "lastName": {
+                "default": "Eberle"
+              },
+              "name": {
+                "default": "J. Eberle"
+              },
+              "teamAbbrev": {
+                "default": "SEA"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8474586.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/sjs-sea-eberle-scores-ppg-against-alex-nedeljkovic-6410077333112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-sea-eberle-marque-un-but-en-a-n-contre-alex-nedeljkovic-6410076747112",
+              "highlightClip": 6410077333112,
+              "highlightClipFr": 6410076747112,
+              "discreteClip": 6410076440112,
+              "discreteClipFr": 6410075475112,
+              "goalsToDate": 15,
+              "awayScore": 1,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "SEA"
+              },
+              "timeInPeriod": "04:28",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8477955,
+                  "firstName": {
+                    "default": "Jared"
+                  },
+                  "lastName": {
+                    "default": "McCann"
+                  },
+                  "name": {
+                    "default": "J. McCann"
+                  },
+                  "assistsToDate": 6,
+                  "sweaterNumber": 19
+                },
+                {
+                  "playerId": 8476905,
+                  "firstName": {
+                    "default": "Chandler"
+                  },
+                  "lastName": {
+                    "default": "Stephenson"
+                  },
+                  "name": {
+                    "default": "C. Stephenson"
+                  },
+                  "assistsToDate": 16,
+                  "sweaterNumber": 9
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020599/ev571.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            },
+            {
+              "situationCode": "1541",
+              "eventId": 605,
+              "strength": "pp",
+              "playerId": 8484801,
+              "firstName": {
+                "default": "Macklin"
+              },
+              "lastName": {
+                "default": "Celebrini"
+              },
+              "name": {
+                "default": "M. Celebrini"
+              },
+              "teamAbbrev": {
+                "default": "SJS"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/sjs-sea-celebrini-scores-ppg-against-philipp-grubauer-6410077450112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-sea-celebrini-marque-un-but-en-a-n-contre-philipp-grubauer-6410076359112",
+              "highlightClip": 6410077450112,
+              "highlightClipFr": 6410076359112,
+              "discreteClip": 6410076942112,
+              "discreteClipFr": 6410076753112,
+              "goalsToDate": 16,
+              "awayScore": 2,
+              "homeScore": 2,
+              "timeInPeriod": "07:58",
+              "shotType": "slap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8475200,
+                  "firstName": {
+                    "default": "Dmitry",
+                    "cs": "Dmitrij",
+                    "fi": "Dmitri",
+                    "sk": "Dmitrij"
+                  },
+                  "lastName": {
+                    "default": "Orlov"
+                  },
+                  "name": {
+                    "default": "D. Orlov"
+                  },
+                  "assistsToDate": 19,
+                  "sweaterNumber": 9
+                },
+                {
+                  "playerId": 8484227,
+                  "firstName": {
+                    "default": "Will"
+                  },
+                  "lastName": {
+                    "default": "Smith"
+                  },
+                  "name": {
+                    "default": "W. Smith"
+                  },
+                  "assistsToDate": 17,
+                  "sweaterNumber": 2
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020599/ev605.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            },
+            {
+              "situationCode": "1541",
+              "eventId": 737,
+              "strength": "pp",
+              "playerId": 8480748,
+              "firstName": {
+                "default": "Kiefer"
+              },
+              "lastName": {
+                "default": "Sherwood"
+              },
+              "name": {
+                "default": "K. Sherwood"
+              },
+              "teamAbbrev": {
+                "default": "SJS"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8480748.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/sjs-sea-sherwood-scores-ppg-against-philipp-grubauer-6410076181112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-sea-sherwood-marque-un-but-en-a-n-contre-philipp-grubauer-6410077172112",
+              "highlightClip": 6410076181112,
+              "highlightClipFr": 6410077172112,
+              "discreteClip": 6410076959112,
+              "discreteClipFr": 6410076176112,
+              "goalsToDate": 6,
+              "awayScore": 3,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "SJS"
+              },
+              "timeInPeriod": "18:45",
+              "shotType": "slap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8475200,
+                  "firstName": {
+                    "default": "Dmitry",
+                    "cs": "Dmitrij",
+                    "fi": "Dmitri",
+                    "sk": "Dmitrij"
+                  },
+                  "lastName": {
+                    "default": "Orlov"
+                  },
+                  "name": {
+                    "default": "D. Orlov"
+                  },
+                  "assistsToDate": 20,
+                  "sweaterNumber": 9
+                },
+                {
+                  "playerId": 8476885,
+                  "firstName": {
+                    "default": "Jacob"
+                  },
+                  "lastName": {
+                    "default": "Trouba"
+                  },
+                  "name": {
+                    "default": "J. Trouba"
+                  },
+                  "assistsToDate": 12,
+                  "sweaterNumber": 65
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020599/ev737.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -274,12 +487,102 @@
               "descKey": "holding"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "04:02",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Mason"
+                },
+                "lastName": {
+                  "default": "Marchment"
+                },
+                "sweaterNumber": 27
+              },
+              "teamAbbrev": {
+                "default": "SJS"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Ryan"
+                },
+                "lastName": {
+                  "default": "Lindgren"
+                },
+                "sweaterNumber": 55
+              },
+              "descKey": "boarding"
+            },
+            {
+              "timeInPeriod": "06:20",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Ryan"
+                },
+                "lastName": {
+                  "default": "Lindgren"
+                },
+                "sweaterNumber": 55
+              },
+              "teamAbbrev": {
+                "default": "SEA"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Kiefer"
+                },
+                "lastName": {
+                  "default": "Sherwood"
+                },
+                "sweaterNumber": 44
+              },
+              "descKey": "cross-checking"
+            },
+            {
+              "timeInPeriod": "17:12",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Adam"
+                },
+                "lastName": {
+                  "default": "Larsson"
+                },
+                "sweaterNumber": 6
+              },
+              "teamAbbrev": {
+                "default": "SEA"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Adam"
+                },
+                "lastName": {
+                  "default": "Gaudette"
+                },
+                "sweaterNumber": 81
+              },
+              "descKey": "holding"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "13:22",
-      "secondsRemaining": 802,
+      "timeRemaining": "07:00",
+      "secondsRemaining": 420,
       "running": false,
       "inIntermission": true
     }

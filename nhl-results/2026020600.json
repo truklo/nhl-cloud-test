@@ -1,6 +1,6 @@
 {
   "gameId": "2026020600",
-  "fetchedAt": "2026-12-23T03:30:46.198961+00:00",
+  "fetchedAt": "2026-12-23T04:33:14.013231+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020600,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-08:00",
     "venueTimezone": "America/Los_Angeles",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -69,7 +69,7 @@
         "fr": "de Vegas"
       },
       "score": 1,
-      "sog": 9,
+      "sog": 19,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/vgk/20262027/vgk-radio.m3u8"
@@ -88,7 +88,7 @@
         "fr": "d'Anaheim"
       },
       "score": 2,
-      "sog": 15,
+      "sog": 24,
       "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/ana/20262027/ana-radio.m3u8"
@@ -290,6 +290,14 @@
               "isHome": false
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": []
         }
       ],
       "threeStars": [],
@@ -356,14 +364,179 @@
               "descKey": "high-sticking"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "00:05",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Mitch",
+                  "cs": "Mitchell",
+                  "de": "Mitchell",
+                  "es": "Mitchell",
+                  "fi": "Mitchell",
+                  "sk": "Mitchell",
+                  "sv": "Mitchell"
+                },
+                "lastName": {
+                  "default": "Marner"
+                },
+                "sweaterNumber": 93
+              },
+              "teamAbbrev": {
+                "default": "VGK"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Alex"
+                },
+                "lastName": {
+                  "default": "Killorn"
+                },
+                "sweaterNumber": 17
+              },
+              "descKey": "tripping"
+            },
+            {
+              "timeInPeriod": "03:31",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Anton"
+                },
+                "lastName": {
+                  "default": "Wahlberg"
+                },
+                "sweaterNumber": 24
+              },
+              "teamAbbrev": {
+                "default": "ANA"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Tomas",
+                  "cs": "Tomáš",
+                  "sk": "Tomáš"
+                },
+                "lastName": {
+                  "default": "Hertl"
+                },
+                "sweaterNumber": 48
+              },
+              "descKey": "slashing"
+            },
+            {
+              "timeInPeriod": "14:22",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Brayden"
+                },
+                "lastName": {
+                  "default": "McNabb"
+                },
+                "sweaterNumber": 3
+              },
+              "teamAbbrev": {
+                "default": "VGK"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Mikael"
+                },
+                "lastName": {
+                  "default": "Granlund"
+                },
+                "sweaterNumber": 64
+              },
+              "descKey": "tripping"
+            },
+            {
+              "timeInPeriod": "18:23",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Drew"
+                },
+                "lastName": {
+                  "default": "Helleson"
+                },
+                "sweaterNumber": 14
+              },
+              "teamAbbrev": {
+                "default": "ANA"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "William"
+                },
+                "lastName": {
+                  "default": "Karlsson"
+                },
+                "sweaterNumber": 71
+              },
+              "descKey": "roughing"
+            },
+            {
+              "timeInPeriod": "18:23",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "William"
+                },
+                "lastName": {
+                  "default": "Karlsson"
+                },
+                "sweaterNumber": 71
+              },
+              "teamAbbrev": {
+                "default": "VGK"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Drew"
+                },
+                "lastName": {
+                  "default": "Helleson"
+                },
+                "sweaterNumber": 14
+              },
+              "descKey": "slashing"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "10:02",
-      "secondsRemaining": 602,
+      "timeRemaining": "01:24",
+      "secondsRemaining": 84,
       "running": false,
       "inIntermission": true
+    },
+    "situation": {
+      "homeTeam": {
+        "abbrev": "ANA",
+        "strength": 4
+      },
+      "awayTeam": {
+        "abbrev": "VGK",
+        "strength": 4
+      },
+      "situationCode": "1441",
+      "timeRemaining": "00:23",
+      "secondsRemaining": 23
     }
   }
 }
