@@ -1,6 +1,6 @@
 {
   "gameId": "2026020597",
-  "fetchedAt": "2026-12-23T01:18:11.815218+00:00",
+  "fetchedAt": "2026-12-23T02:29:37.212219+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020597,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-06:00",
     "venueTimezone": "US/Central",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -62,7 +62,7 @@
         "fr": "de Calgary"
       },
       "score": 0,
-      "sog": 3,
+      "sog": 8,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/cgy/20262027/cgy-radio.m3u8"
@@ -80,8 +80,8 @@
         "default": "Dallas",
         "fr": "de Dallas"
       },
-      "score": 0,
-      "sog": 2,
+      "score": 3,
+      "sog": 21,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/dal/20262027/dal-radio.m3u8"
@@ -96,14 +96,24 @@
         "awayTeam": {
           "forwards": [
             {
-              "playerId": 8480797,
+              "playerId": 8476456,
               "name": {
-                "default": "J. Farabee"
+                "default": "J. Huberdeau"
               },
-              "sweaterNumber": 86,
+              "sweaterNumber": 10,
               "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480797.png",
-              "totalSOI": 44
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8476456.png",
+              "totalSOI": 543
+            },
+            {
+              "playerId": 8484234,
+              "name": {
+                "default": "A. Suniev"
+              },
+              "sweaterNumber": 61,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484234.png",
+              "totalSOI": 296
             },
             {
               "playerId": 8480028,
@@ -113,27 +123,7 @@
               "sweaterNumber": 16,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480028.png",
-              "totalSOI": 48
-            },
-            {
-              "playerId": 8482679,
-              "name": {
-                "default": "M. Coronato"
-              },
-              "sweaterNumber": 27,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8482679.png",
-              "totalSOI": 64
-            },
-            {
-              "playerId": 8484860,
-              "name": {
-                "default": "M. Gridin"
-              },
-              "sweaterNumber": 92,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484860.png",
-              "totalSOI": 86
+              "totalSOI": 438
             }
           ],
           "defensemen": [
@@ -147,7 +137,17 @@
               "sweaterNumber": 71,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483495.png",
-              "totalSOI": 118
+              "totalSOI": 775
+            },
+            {
+              "playerId": 8481167,
+              "name": {
+                "default": "B. Pachal"
+              },
+              "sweaterNumber": 94,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481167.png",
+              "totalSOI": 364
             }
           ],
           "goalies": [
@@ -159,7 +159,7 @@
               "sweaterNumber": 32,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481692.png",
-              "totalSOI": 302
+              "totalSOI": 1915
             }
           ],
           "penaltyBox": []
@@ -174,7 +174,17 @@
               "sweaterNumber": 15,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8476278.png",
-              "totalSOI": 44
+              "totalSOI": 333
+            },
+            {
+              "playerId": 8480840,
+              "name": {
+                "default": "O. Bäck"
+              },
+              "sweaterNumber": 10,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480840.png",
+              "totalSOI": 322
             },
             {
               "playerId": 8481641,
@@ -184,29 +194,29 @@
               "sweaterNumber": 22,
               "positionCode": "L",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8481641.png",
-              "totalSOI": 35
+              "totalSOI": 382
             }
           ],
           "defensemen": [
             {
-              "playerId": 8480036,
+              "playerId": 8480878,
               "name": {
-                "default": "M. Heiskanen"
+                "default": "N. Lundkvist"
               },
-              "sweaterNumber": 4,
+              "sweaterNumber": 5,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480036.png",
-              "totalSOI": 134
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480878.png",
+              "totalSOI": 599
             },
             {
-              "playerId": 8476902,
+              "playerId": 8481581,
               "name": {
-                "default": "E. Lindell"
+                "default": "T. Harley"
               },
-              "sweaterNumber": 23,
+              "sweaterNumber": 55,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8476902.png",
-              "totalSOI": 172
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8481581.png",
+              "totalSOI": 648
             }
           ],
           "goalies": [
@@ -218,21 +228,10 @@
               "sweaterNumber": 29,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8479979.png",
-              "totalSOI": 302
+              "totalSOI": 1902
             }
           ],
-          "penaltyBox": [
-            {
-              "playerId": 8478449,
-              "name": {
-                "default": "R. Hintz"
-              },
-              "sweaterNumber": 24,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8478449.png",
-              "secondsRemaining": 26
-            }
-          ]
+          "penaltyBox": []
         }
       },
       "scoring": [
@@ -242,7 +241,204 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "goals": []
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 175,
+              "strength": "ev",
+              "playerId": 8482740,
+              "firstName": {
+                "default": "Wyatt"
+              },
+              "lastName": {
+                "default": "Johnston"
+              },
+              "name": {
+                "default": "W. Johnston"
+              },
+              "teamAbbrev": {
+                "default": "DAL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8482740.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/cgy-dal-johnston-scores-goal-against-dustin-wolf-6410068956112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-dal-johnston-marque-un-but-contre-dustin-wolf-6410067512112",
+              "highlightClip": 6410068956112,
+              "highlightClipFr": 6410067512112,
+              "discreteClip": 6410067305112,
+              "discreteClipFr": 6410069068112,
+              "goalsToDate": 17,
+              "awayScore": 0,
+              "homeScore": 1,
+              "leadingTeamAbbrev": {
+                "default": "DAL"
+              },
+              "timeInPeriod": "07:47",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8484829,
+                  "firstName": {
+                    "default": "Justin"
+                  },
+                  "lastName": {
+                    "default": "Hryckowian"
+                  },
+                  "name": {
+                    "default": "J. Hryckowian"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 49
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020597/ev175.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 276,
+              "strength": "ev",
+              "playerId": 8480027,
+              "firstName": {
+                "default": "Jason"
+              },
+              "lastName": {
+                "default": "Robertson"
+              },
+              "name": {
+                "default": "J. Robertson"
+              },
+              "teamAbbrev": {
+                "default": "DAL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480027.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/cgy-dal-robertson-scores-goal-against-dustin-wolf-6410070069112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-dal-robertson-marque-un-but-contre-dustin-wolf-6410068800112",
+              "highlightClip": 6410070069112,
+              "highlightClipFr": 6410068800112,
+              "discreteClip": 6410068584112,
+              "discreteClipFr": 6410069007112,
+              "goalsToDate": 19,
+              "awayScore": 0,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "DAL"
+              },
+              "timeInPeriod": "14:36",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8481581,
+                  "firstName": {
+                    "default": "Thomas"
+                  },
+                  "lastName": {
+                    "default": "Harley"
+                  },
+                  "name": {
+                    "default": "T. Harley"
+                  },
+                  "assistsToDate": 18,
+                  "sweaterNumber": 55
+                },
+                {
+                  "playerId": 8480036,
+                  "firstName": {
+                    "default": "Miro"
+                  },
+                  "lastName": {
+                    "default": "Heiskanen"
+                  },
+                  "name": {
+                    "default": "M. Heiskanen"
+                  },
+                  "assistsToDate": 15,
+                  "sweaterNumber": 4
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020597/ev276.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 693,
+              "strength": "ev",
+              "playerId": 8481641,
+              "firstName": {
+                "default": "Joel"
+              },
+              "lastName": {
+                "default": "Kiviranta"
+              },
+              "name": {
+                "default": "J. Kiviranta"
+              },
+              "teamAbbrev": {
+                "default": "DAL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8481641.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/cgy-dal-kiviranta-scores-goal-against-dustin-wolf-6410070831112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-dal-kiviranta-marque-un-but-contre-dustin-wolf-6410071394112",
+              "highlightClip": 6410070831112,
+              "highlightClipFr": 6410071394112,
+              "discreteClip": 6410071689112,
+              "discreteClipFr": 6410072693112,
+              "goalsToDate": 4,
+              "awayScore": 0,
+              "homeScore": 3,
+              "leadingTeamAbbrev": {
+                "default": "DAL"
+              },
+              "timeInPeriod": "09:51",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8474574,
+                  "firstName": {
+                    "default": "Tyler"
+                  },
+                  "lastName": {
+                    "default": "Myers"
+                  },
+                  "name": {
+                    "default": "T. Myers"
+                  },
+                  "assistsToDate": 3,
+                  "sweaterNumber": 57
+                },
+                {
+                  "playerId": 8483425,
+                  "firstName": {
+                    "default": "Lian"
+                  },
+                  "lastName": {
+                    "default": "Bichsel"
+                  },
+                  "name": {
+                    "default": "L. Bichsel"
+                  },
+                  "assistsToDate": 2,
+                  "sweaterNumber": 6
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020597/ev693.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -282,32 +478,124 @@
                 "sweaterNumber": 71
               },
               "descKey": "hooking"
+            },
+            {
+              "timeInPeriod": "18:03",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Matt"
+                },
+                "lastName": {
+                  "default": "Coronato"
+                },
+                "sweaterNumber": 27
+              },
+              "teamAbbrev": {
+                "default": "CGY"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Wyatt"
+                },
+                "lastName": {
+                  "default": "Johnston"
+                },
+                "sweaterNumber": 53
+              },
+              "descKey": "holding"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "04:19",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Esa"
+                },
+                "lastName": {
+                  "default": "Lindell"
+                },
+                "sweaterNumber": 23
+              },
+              "teamAbbrev": {
+                "default": "DAL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Matvei"
+                },
+                "lastName": {
+                  "default": "Gridin"
+                },
+                "sweaterNumber": 92
+              },
+              "descKey": "high-sticking"
+            },
+            {
+              "timeInPeriod": "04:35",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Yegor",
+                  "cs": "Jegor",
+                  "fi": "Jahor",
+                  "sk": "Jegor"
+                },
+                "lastName": {
+                  "default": "Sharangovich",
+                  "cs": "Šarangovič",
+                  "fi": "Sharanhovitsh",
+                  "sk": "Šarangovič"
+                },
+                "sweaterNumber": 17
+              },
+              "teamAbbrev": {
+                "default": "CGY"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Oskar"
+                },
+                "lastName": {
+                  "default": "Bäck"
+                },
+                "sweaterNumber": 10
+              },
+              "descKey": "slashing"
+            },
+            {
+              "timeInPeriod": "09:51",
+              "type": "BEN",
+              "duration": 2,
+              "teamAbbrev": {
+                "default": "CGY"
+              },
+              "descKey": "delaying-game-unsuccessful-challenge",
+              "servedBy": {
+                "default": "M. Coronato"
+              }
             }
           ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "14:16",
-      "secondsRemaining": 856,
+      "timeRemaining": "08:05",
+      "secondsRemaining": 485,
       "running": false,
       "inIntermission": false
-    },
-    "situation": {
-      "homeTeam": {
-        "abbrev": "DAL",
-        "strength": 4
-      },
-      "awayTeam": {
-        "abbrev": "CGY",
-        "situationDescriptions": [
-          "PP"
-        ],
-        "strength": 5
-      },
-      "situationCode": "1541",
-      "timeRemaining": "00:26",
-      "secondsRemaining": 26
     }
   }
 }

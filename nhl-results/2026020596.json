@@ -1,6 +1,6 @@
 {
   "gameId": "2026020596",
-  "fetchedAt": "2026-12-23T01:18:11.783454+00:00",
+  "fetchedAt": "2026-12-23T02:29:37.172845+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020596,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-06:00",
     "venueTimezone": "US/Central",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -55,7 +55,7 @@
         "fr": "de Winnipeg"
       },
       "score": 1,
-      "sog": 2,
+      "sog": 25,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/wpg/20262027/wpg-radio.m3u8"
@@ -74,7 +74,7 @@
         "fr": "de Nashville"
       },
       "score": 0,
-      "sog": 3,
+      "sog": 15,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/nsh/20262027/nsh-radio.m3u8"
@@ -89,34 +89,34 @@
         "awayTeam": {
           "forwards": [
             {
-              "playerId": 8480289,
+              "playerId": 8478398,
               "name": {
-                "default": "M. Barron"
+                "default": "K. Connor"
               },
-              "sweaterNumber": 36,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480289.png",
-              "totalSOI": 72
+              "sweaterNumber": 81,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8478398.png",
+              "totalSOI": 550
             },
             {
-              "playerId": 8482149,
+              "playerId": 8486025,
               "name": {
-                "default": "C. Perfetti"
+                "default": "V. Björck"
               },
-              "sweaterNumber": 91,
+              "sweaterNumber": 61,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482149.png",
-              "totalSOI": 85
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8486025.png",
+              "totalSOI": 508
             },
             {
-              "playerId": 8480014,
+              "playerId": 8476460,
               "name": {
-                "default": "G. Vilardi"
+                "default": "M. Scheifele"
               },
-              "sweaterNumber": 13,
+              "sweaterNumber": 55,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480014.png",
-              "totalSOI": 107
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8476460.png",
+              "totalSOI": 583
             }
           ],
           "defensemen": [
@@ -128,17 +128,22 @@
               "sweaterNumber": 38,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8479983.png",
-              "totalSOI": 89
+              "totalSOI": 734
             },
             {
-              "playerId": 8477504,
+              "playerId": 8480145,
               "name": {
-                "default": "J. Morrissey"
+                "default": "N. Pionk",
+                "cs": "N.Pionk",
+                "de": "N.Pionk",
+                "fi": "N.Pionk",
+                "sk": "N.Pionk",
+                "sv": "N.Pionk"
               },
-              "sweaterNumber": 44,
+              "sweaterNumber": 4,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8477504.png",
-              "totalSOI": 111
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480145.png",
+              "totalSOI": 629
             }
           ],
           "goalies": [
@@ -150,7 +155,7 @@
               "sweaterNumber": 74,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8479973.png",
-              "totalSOI": 286
+              "totalSOI": 1905
             }
           ],
           "penaltyBox": []
@@ -158,38 +163,38 @@
         "homeTeam": {
           "forwards": [
             {
-              "playerId": 8483524,
+              "playerId": 8479525,
               "name": {
-                "default": "S. Wright"
+                "default": "R. Colton"
               },
-              "sweaterNumber": 15,
+              "sweaterNumber": 79,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8483524.png",
-              "totalSOI": 58
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8479525.png",
+              "totalSOI": 423
             },
             {
-              "playerId": 8476887,
+              "playerId": 8480835,
               "name": {
-                "default": "F. Forsberg"
+                "default": "J. Drury"
               },
-              "sweaterNumber": 9,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8476887.png",
-              "totalSOI": 40
+              "sweaterNumber": 18,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8480835.png",
+              "totalSOI": 532
             },
             {
-              "playerId": 8481535,
+              "playerId": 8481726,
               "name": {
-                "default": "N. Hoglander",
-                "cs": "Höglander",
-                "fi": "N. Höglander",
-                "sk": "N. Höglander",
-                "sv": "N. Höglander"
+                "default": "A. Edstrom",
+                "cs": "A. Edström",
+                "fi": "A. Edström",
+                "sk": "A. Edström",
+                "sv": "A. Edström"
               },
-              "sweaterNumber": 21,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8481535.png",
-              "totalSOI": 62
+              "sweaterNumber": 84,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8481726.png",
+              "totalSOI": 372
             }
           ],
           "defensemen": [
@@ -201,7 +206,7 @@
               "sweaterNumber": 59,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8474600.png",
-              "totalSOI": 88
+              "totalSOI": 852
             },
             {
               "playerId": 8482482,
@@ -211,7 +216,7 @@
               "sweaterNumber": 2,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8482482.png",
-              "totalSOI": 138
+              "totalSOI": 786
             }
           ],
           "goalies": [
@@ -223,7 +228,7 @@
               "sweaterNumber": 74,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8477424.png",
-              "totalSOI": 286
+              "totalSOI": 1905
             }
           ],
           "penaltyBox": []
@@ -255,6 +260,12 @@
                 "default": "WPG"
               },
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8478398.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/wpg-nsh-connor-scores-ppg-against-juuse-saros-6410068744112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wpg-nsh-connor-marque-un-but-en-a-n-contre-juuse-saros-6410068537112",
+              "highlightClip": 6410068744112,
+              "highlightClipFr": 6410068537112,
+              "discreteClip": 6410068446112,
+              "discreteClipFr": 6410067412112,
               "goalsToDate": 27,
               "awayScore": 1,
               "homeScore": 0,
@@ -299,6 +310,14 @@
               "isHome": false
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": []
         }
       ],
       "threeStars": [],
@@ -340,14 +359,49 @@
                 "sweaterNumber": 55
               },
               "descKey": "high-sticking"
+            },
+            {
+              "timeInPeriod": "18:22",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Haydn"
+                },
+                "lastName": {
+                  "default": "Fleury"
+                },
+                "sweaterNumber": 24
+              },
+              "teamAbbrev": {
+                "default": "WPG"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Filip"
+                },
+                "lastName": {
+                  "default": "Forsberg"
+                },
+                "sweaterNumber": 9
+              },
+              "descKey": "interference"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": []
         }
       ]
     },
     "clock": {
-      "timeRemaining": "14:55",
-      "secondsRemaining": 895,
+      "timeRemaining": "07:26",
+      "secondsRemaining": 446,
       "running": true,
       "inIntermission": false
     }
