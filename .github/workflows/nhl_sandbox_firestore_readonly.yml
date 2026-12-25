@@ -32,6 +32,7 @@ jobs:
           from google.cloud import firestore
           import google.auth
           credentials, detected_project = google.auth.default()
+          print("Credential class:", type(credentials).__module__, type(credentials).__name__)
           print("Credential type:", type(credentials).__name__)
           print("Detected project:", detected_project)
           project = 'nhl-settlement-sandbox'
