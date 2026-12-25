@@ -31,7 +31,6 @@ jobs:
           project_id: nhl-settlement-sandbox
           workload_identity_provider: projects/428529753880/locations/global/workloadIdentityPools/nhl-sandbox-github/providers/nhl-sandbox-provider
           service_account: nhl-settlement-sandbox-runner@nhl-settlement-sandbox.iam.gserviceaccount.com
-          create_credentials_file: true
           export_environment_variables: true
       - name: Install Firestore read client
         run: python -m pip install --disable-pip-version-check google-cloud-firestore==2.21.0
@@ -40,6 +39,11 @@ jobs:
         run: |
           python - <<'PY'
           from google.cloud import firestore
+          import google.auth
+          credentials, detected_project = google.auth.default()
+          print("Credential class:", type(credentials).__module__, type(credentials).__name__)
+          print("Credential type:", type(credentials).__name__)
+          print("Detected project:", detected_project)
           project = 'nhl-settlement-sandbox'
           db = firestore.Client(project=project, database='(default)')
           collection_ids = [c.id for c in db.collections()]
