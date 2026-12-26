@@ -1,6 +1,6 @@
 {
   "gameId": "2026020606",
-  "fetchedAt": "2026-12-26T14:51:05.446585+00:00",
+  "fetchedAt": "2026-12-26T15:43:52.886250+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020606,
@@ -475,6 +475,15 @@
             "powerPlayGoals": 0,
             "blockedShots": 11,
             "hits": 52
+          },
+          {
+            "playerId": 8481019,
+            "teamId": 5,
+            "sweaterNumber": 13,
+            "name": {
+              "default": "D. Gustafsson"
+            },
+            "position": "C"
           },
           {
             "playerId": 8481582,
