@@ -1,6 +1,6 @@
 {
   "gameId": "2026020603",
-  "fetchedAt": "2026-12-26T20:13:32.689363+00:00",
+  "fetchedAt": "2026-12-26T20:47:53.389288+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020603,
@@ -1120,6 +1120,30 @@
             "powerPlayGoals": 1,
             "blockedShots": 7,
             "hits": 29
+          },
+          {
+            "playerId": 8484834,
+            "teamId": 1,
+            "sweaterNumber": 68,
+            "name": {
+              "default": "B. Steeves"
+            },
+            "position": "L",
+            "gamesPlayed": 3,
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": 2,
+            "pim": 0,
+            "avgPoints": 0.33,
+            "avgTimeOnIce": "7:57",
+            "gameWinningGoals": 0,
+            "shots": 4,
+            "shootingPctg": 0.0,
+            "faceoffWinningPctg": 0.0,
+            "powerPlayGoals": 0,
+            "blockedShots": 1,
+            "hits": 6
           },
           {
             "playerId": 8480003,
