@@ -1,6 +1,6 @@
 {
   "gameId": "2026020602",
-  "fetchedAt": "2026-12-26T20:47:53.357342+00:00",
+  "fetchedAt": "2026-12-26T21:44:24.349712+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020602,
@@ -1505,6 +1505,14 @@
         "contextLabel": "regular_season",
         "contextSeason": 20262027,
         "goalies": [
+          {
+            "playerId": 8485538,
+            "teamId": 6,
+            "sweaterNumber": 85,
+            "name": {
+              "default": "S. Zajicek"
+            }
+          },
           {
             "playerId": 8486136,
             "teamId": 2,
