@@ -1,0 +1,149 @@
+name: NHL bet settlement preview V2 (read only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Simulate Toronto vs Washington bet settlement
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import datetime as dt
+
+          GAME_ID = "2026020585"
+          STAKE = 5.0
+          ODDS = 2.00
+          EXPECTED_HOME = "TOR"
+          EXPECTED_AWAY = "WSH"
+
+          source = pathlib.Path("nhl-results") / f"{GAME_ID}.json"
+          report = pathlib.Path("bet-settlement-preview-v2.json")
+
+          if not source.is_file():
+              raise SystemExit("Missing game data. No settlement performed.")
+
+          data = json.loads(source.read_text(encoding="utf-8"))
+          landing = data.get("landing") or {}
+
+          if str(data.get("gameId")) != GAME_ID:
+              raise SystemExit("Game ID mismatch.")
+
+          if str(landing.get("id")) != GAME_ID:
+              raise SystemExit("Landing ID mismatch.")
+
+          def abbrev(team):
+              value = team.get("abbrev")
+              return value.get("default") if isinstance(value, dict) else value
+
+          home = abbrev(landing.get("homeTeam") or {})
+          away = abbrev(landing.get("awayTeam") or {})
+
+          if home != EXPECTED_HOME or away != EXPECTED_AWAY:
+              raise SystemExit("Unexpected teams.")
+
+          state = str(landing.get("gameState", "")).upper()
+          if state not in ("OFF", "FINAL"):
+              raise SystemExit("Game is not final.")
+
+          periods = (landing.get("summary") or {}).get("scoring")
+          if not isinstance(periods, list):
+              raise SystemExit("Missing scoring periods.")
+
+          goals = {home: 0, away: 0}
+
+          for number in (1, 2, 3):
+              matching = [
+                  period for period in periods
+                  if (period.get("periodDescriptor") or {}).get("number") == number
+              ]
+
+              if len(matching) != 1:
+                  raise SystemExit(f"Invalid period {number}.")
+
+              period_goals = matching[0].get("goals")
+              if not isinstance(period_goals, list):
+                  raise SystemExit(f"Missing goals in period {number}.")
+
+              for goal in period_goals:
+                  team = goal.get("teamAbbrev")
+                  team = team.get("default") if isinstance(team, dict) else team
+
+                  if team not in goals:
+                      raise SystemExit("Unknown scoring team.")
+
+                  goals[team] += 1
+
+          home_goals = goals[home]
+          away_goals = goals[away]
+
+          if home_goals > away_goals:
+              result = "H"
+          elif home_goals < away_goals:
+              result = "A"
+          else:
+              result = "D"
+
+          bet_won = result == "H"
+          payout = round(STAKE * ODDS, 2) if bet_won else 0.0
+          profit = round(payout - STAKE, 2)
+
+          payload = {
+              "format": "NHL_BET_SETTLEMENT_PREVIEW_V2",
+              "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
+              "readOnly": True,
+              "firebaseAccess": False,
+              "betSettlementPerformed": False,
+              "gameId": GAME_ID,
+              "home": home,
+              "away": away,
+              "regulationHome": home_goals,
+              "regulationAway": away_goals,
+              "regulationResult": result,
+              "bet": {
+                  "selection": "HOME_REGULATION_WIN",
+                  "group": "RED",
+                  "level": 3,
+                  "stakeCZK": STAKE,
+                  "odds": ODDS
+              },
+              "preview": {
+                  "won": bet_won,
+                  "payoutCZK": payout,
+                  "netProfitCZK": profit
+              }
+          }
+
+          report.write_text(
+              json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8"
+          )
+
+          print("Settlement preview completed.")
+          print(f"Regulation result: {home_goals}:{away_goals}")
+          print(f"Bet won: {bet_won}")
+          print(f"Net profit CZK: {profit}")
+          print("No Firebase access. No financial writes.")
+          PY
+
+      - name: Upload preview report
+        uses: actions/upload-artifact@v4
+        with:
+          name: nhl-bet-settlement-preview-v2
+          path: bet-settlement-preview-v2.json
+          retention-days: 7
