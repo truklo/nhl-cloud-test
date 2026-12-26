@@ -1,0 +1,136 @@
+name: NHL verify 60-minute scores (read-only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-regulation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Fetch and verify official NHL regulation scores
+        shell: bash
+        run: |
+          mkdir -p output
+          python3 - <<'PY'
+          import json, time, urllib.request, urllib.error, pathlib, sys
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+          from datetime import datetime, timezone
+
+          SEASON = 20262027
+          TEAMS = 'ANA BOS BUF CGY CAR CHI COL CBJ DAL DET EDM FLA LAK MIN MTL NSH NJD NYI NYR OTT PHI PIT SEA SJS STL TBL TOR UTA VAN VGK WSH WPG'.split()
+          BASE = 'https://api-web.nhle.com/v1'
+          def fetch(path):
+              error = None
+              for attempt in range(4):
+                  try:
+                      req = urllib.request.Request(BASE + path, headers={'User-Agent':'nhl-regulation-audit/1.0','Accept':'application/json'})
+                      with urllib.request.urlopen(req, timeout=30) as response:
+                          return json.load(response)
+                  except (urllib.error.URLError, TimeoutError, ValueError, json.JSONDecodeError) as exc:
+                      error = str(exc)
+                      time.sleep(1.5 * (attempt + 1))
+              raise RuntimeError(error)
+
+          schedule = {}
+          errors = []
+          counts = {}
+          for team in TEAMS:
+              try:
+                  data = fetch(f'/club-schedule-season/{team}/{SEASON}')
+                  if not isinstance(data.get('games'), list): raise ValueError('missing games array')
+                  games = [g for g in data['games'] if g.get('gameType') == 2]
+                  counts[team] = len(games)
+                  for g in games:
+                      gid = g.get('id')
+                      if not gid: raise ValueError('missing game ID')
+                      record = {'gameId':gid,'date':g.get('gameDate'),'startTimeUTC':g.get('startTimeUTC'),
+                                'home':(g.get('homeTeam') or {}).get('abbrev'),
+                                'away':(g.get('awayTeam') or {}).get('abbrev'),
+                                'state':g.get('gameState'),
+                                'finalHome':(g.get('homeTeam') or {}).get('score'),
+                                'finalAway':(g.get('awayTeam') or {}).get('score')}
+                      if gid in schedule:
+                          old = schedule[gid]
+                          if (old['home'],old['away'],old['date']) != (record['home'],record['away'],record['date']):
+                              errors.append({'gameId':gid,'error':'conflicting schedule records'})
+                      else: schedule[gid] = record
+              except Exception as exc:
+                  errors.append({'team':team,'error':str(exc)})
+
+          finished = [g for g in schedule.values() if g['state'] in ('OFF','FINAL')]
+          def verify(g):
+              result = dict(g, regulationHome=None, regulationAway=None, regulationVerified=False, resultHome=None, resultAway=None, error=None)
+              try:
+                  d = fetch(f"/gamecenter/{g['gameId']}/landing")
+                  if d.get('id') != g['gameId'] or d.get('gameState') not in ('OFF','FINAL'):
+                      raise ValueError('game ID/state mismatch')
+                  if d.get('gameType') != 2 or d.get('season') != SEASON:
+                      raise ValueError('season/type mismatch')
+                  if (d.get('homeTeam') or {}).get('abbrev') != g['home'] or (d.get('awayTeam') or {}).get('abbrev') != g['away']:
+                      raise ValueError('home/away mismatch')
+                  periods = (d.get('summary') or {}).get('scoring')
+                  if not isinstance(periods, list): raise ValueError('missing period scoring')
+                  # Count individual regulation goals by team, never shootout attempts or OT goals.
+                  home = away = 0
+                  seen = set()
+                  for p in periods:
+                      pd = p.get('periodDescriptor') or {}
+                      if pd.get('periodType') != 'REG' or pd.get('number') not in (1,2,3): continue
+                      number = pd['number']
+                      if number in seen: raise ValueError('duplicate regulation period')
+                      seen.add(number)
+                      goals = p.get('goals')
+                      if not isinstance(goals,list): raise ValueError('missing period goals')
+                      for goal in goals:
+                          team = (goal.get('teamAbbrev') or {}).get('default') if isinstance(goal.get('teamAbbrev'),dict) else goal.get('teamAbbrev')
+                          if team == g['home']: home += 1
+                          elif team == g['away']: away += 1
+                          else: raise ValueError('unrecognized scoring team')
+                  if seen != {1,2,3}: raise ValueError('incomplete regulation periods')
+                  last = (d.get('gameOutcome') or {}).get('lastPeriodType') or (d.get('periodDescriptor') or {}).get('periodType')
+                  if last in ('OT','SO') and home != away: raise ValueError('OT/SO without regulation tie')
+                  if last == 'REG' and (home,away) != (g['finalHome'],g['finalAway']):
+                      raise ValueError('regulation goals disagree with final score')
+                  if last not in ('REG','OT','SO'): raise ValueError('unknown last period')
+                  if g['finalHome'] is None or g['finalAway'] is None: raise ValueError('missing final score')
+                  if home > g['finalHome'] or away > g['finalAway']: raise ValueError('regulation exceeds final score')
+                  result.update(regulationHome=home,regulationAway=away,regulationVerified=True,
+                                resultHome='V' if home>away else 'P' if home<away else 'R',
+                                resultAway='V' if away>home else 'P' if away<home else 'R',lastPeriodType=last)
+              except Exception as exc: result['error'] = str(exc)
+              return result
+
+          results = []
+          with ThreadPoolExecutor(max_workers=5) as pool:
+              futures = [pool.submit(verify,g) for g in finished]
+              for n,f in enumerate(as_completed(futures),1):
+                  results.append(f.result())
+                  if n % 50 == 0: print(f'Checked {n}/{len(finished)} games')
+          results.sort(key=lambda g:(g['startTimeUTC'] or '',g['gameId']))
+          bad = [g for g in results if not g['regulationVerified']]
+          report = {'source':'Official NHL API: club-schedule-season and gamecenter landing',
+                    'season':SEASON,'generatedAtUTC':datetime.now(timezone.utc).isoformat(),
+                    'readOnly':True,'teamsFetched':len(counts),'teamGameCounts':counts,
+                    'scheduleGames':len(schedule),'completedGames':len(finished),
+                    'verifiedGames':len(results)-len(bad),'unverifiedGames':len(bad),
+                    'scheduleErrors':errors,'complete':len(counts)==32 and not errors and not bad,
+                    'note':'R means tied after 60 minutes; RV/RP requires official OT/SO winner. No series or finance changes.',
+                    'games':results}
+          path = pathlib.Path('output/nhl_20262027_regulation_verified_readonly.json')
+          path.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          print(f"Schedule {len(schedule)}; completed {len(finished)}; verified {len(results)-len(bad)}; unverified {len(bad)}; errors {len(errors)}")
+          if errors or bad or len(counts)!=32:
+              sys.exit('INCOMPLETE: review artifact; no migration permitted')
+          PY
+      - name: Upload audit report even on validation failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nhl-regulation-60min-readonly
+          path: output/nhl_20262027_regulation_verified_readonly.json
+          if-no-files-found: warn
+          retention-days: 14
