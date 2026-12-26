@@ -1,6 +1,6 @@
 {
   "gameId": "2026020611",
-  "fetchedAt": "2026-12-26T16:16:01.703492+00:00",
+  "fetchedAt": "2026-12-26T16:53:02.504232+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020611,
@@ -1242,6 +1242,15 @@
             "powerPlayGoals": 6,
             "blockedShots": 13,
             "hits": 13
+          },
+          {
+            "playerId": 8485138,
+            "teamId": 54,
+            "sweaterNumber": 74,
+            "name": {
+              "default": "V. Kmec"
+            },
+            "position": "D"
           },
           {
             "playerId": 8485402,

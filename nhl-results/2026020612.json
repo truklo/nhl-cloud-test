@@ -1,6 +1,6 @@
 {
   "gameId": "2026020612",
-  "fetchedAt": "2026-12-26T16:16:02.100310+00:00",
+  "fetchedAt": "2026-12-26T16:53:02.558403+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020612,
@@ -620,6 +620,30 @@
               "default": "N. Grebenkin"
             },
             "position": "R"
+          },
+          {
+            "playerId": 8483731,
+            "teamId": 4,
+            "sweaterNumber": 20,
+            "name": {
+              "default": "A. Bump"
+            },
+            "position": "L",
+            "gamesPlayed": 8,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 0,
+            "avgPoints": 0.0,
+            "avgTimeOnIce": "13:05",
+            "gameWinningGoals": 0,
+            "shots": 19,
+            "shootingPctg": 0.0,
+            "faceoffWinningPctg": 0.666667,
+            "powerPlayGoals": 0,
+            "blockedShots": 2,
+            "hits": 16
           },
           {
             "playerId": 8483450,
