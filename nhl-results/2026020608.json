@@ -1,6 +1,6 @@
 {
   "gameId": "2026020608",
-  "fetchedAt": "2026-12-27T01:14:01.155184+00:00",
+  "fetchedAt": "2026-12-27T02:06:42.618477+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020608,
@@ -62,7 +62,7 @@
         "fr": "de Winnipeg"
       },
       "score": 2,
-      "sog": 9,
+      "sog": 21,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/wpg/20262027/wpg-radio.m3u8"
@@ -80,8 +80,8 @@
         "default": "Minnesota",
         "fr": "du Minnesota"
       },
-      "score": 0,
-      "sog": 14,
+      "score": 2,
+      "sog": 22,
       "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/MIN_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/min/20262027/min-radio.m3u8"
@@ -256,7 +256,110 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "goals": []
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 687,
+              "strength": "ev",
+              "playerId": 8480800,
+              "firstName": {
+                "default": "Quinn"
+              },
+              "lastName": {
+                "default": "Hughes"
+              },
+              "name": {
+                "default": "Q. Hughes"
+              },
+              "teamAbbrev": {
+                "default": "MIN"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8480800.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/wpg-min-hughes-scores-goal-against-stuart-skinner-6410210650112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wpg-min-hughes-marque-un-but-contre-stuart-skinner-6410208393112",
+              "highlightClip": 6410210650112,
+              "highlightClipFr": 6410208393112,
+              "discreteClip": 6410209204112,
+              "discreteClipFr": 6410208700112,
+              "goalsToDate": 10,
+              "awayScore": 2,
+              "homeScore": 1,
+              "leadingTeamAbbrev": {
+                "default": "WPG"
+              },
+              "timeInPeriod": "15:30",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020608/ev687.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 738,
+              "strength": "ev",
+              "playerId": 8481557,
+              "firstName": {
+                "default": "Matt"
+              },
+              "lastName": {
+                "default": "Boldy"
+              },
+              "name": {
+                "default": "M. Boldy"
+              },
+              "teamAbbrev": {
+                "default": "MIN"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8481557.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/wpg-min-boldy-scores-goal-against-stuart-skinner-6410209215112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wpg-min-boldy-marque-un-but-contre-stuart-skinner-6410210471112",
+              "highlightClip": 6410209215112,
+              "highlightClipFr": 6410210471112,
+              "discreteClip": 6410210002112,
+              "discreteClipFr": 6410209411112,
+              "goalsToDate": 18,
+              "awayScore": 2,
+              "homeScore": 2,
+              "timeInPeriod": "19:44",
+              "shotType": "slap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8478864,
+                  "firstName": {
+                    "default": "Kirill"
+                  },
+                  "lastName": {
+                    "default": "Kaprizov"
+                  },
+                  "name": {
+                    "default": "K. Kaprizov"
+                  },
+                  "assistsToDate": 33,
+                  "sweaterNumber": 97
+                },
+                {
+                  "playerId": 8482122,
+                  "firstName": {
+                    "default": "Brock"
+                  },
+                  "lastName": {
+                    "default": "Faber"
+                  },
+                  "name": {
+                    "default": "B. Faber"
+                  },
+                  "assistsToDate": 7,
+                  "sweaterNumber": 7
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020608/ev738.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -357,15 +460,43 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "penalties": []
+          "penalties": [
+            {
+              "timeInPeriod": "13:22",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Quinn"
+                },
+                "lastName": {
+                  "default": "Hughes"
+                },
+                "sweaterNumber": 43
+              },
+              "teamAbbrev": {
+                "default": "MIN"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Alex"
+                },
+                "lastName": {
+                  "default": "Iafallo"
+                },
+                "sweaterNumber": 9
+              },
+              "descKey": "holding"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "20:00",
-      "secondsRemaining": 1200,
+      "timeRemaining": "03:07",
+      "secondsRemaining": 187,
       "running": false,
-      "inIntermission": false
+      "inIntermission": true
     }
   }
 }

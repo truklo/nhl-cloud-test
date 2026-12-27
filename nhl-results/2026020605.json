@@ -1,6 +1,6 @@
 {
   "gameId": "2026020605",
-  "fetchedAt": "2026-12-27T01:14:01.069595+00:00",
+  "fetchedAt": "2026-12-27T02:06:42.418789+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020605,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-05:00",
     "venueTimezone": "US/Eastern",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -61,8 +61,8 @@
         "default": "Columbus",
         "fr": "de Columbus"
       },
-      "score": 0,
-      "sog": 3,
+      "score": 3,
+      "sog": 11,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/cbj/20262027/cbj-radio.m3u8"
@@ -81,7 +81,7 @@
         "fr": "de Washington"
       },
       "score": 1,
-      "sog": 3,
+      "sog": 13,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/wsh/20262027/wsh-radio.m3u8"
@@ -102,20 +102,41 @@
               },
               "sweaterNumber": 89,
               "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482720.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482720.png",
+              "totalSOI": 323
             },
             {
-              "playerId": 8475745,
+              "playerId": 8477497,
               "name": {
-                "default": "C. Coyle"
+                "default": "S. Monahan"
               },
-              "sweaterNumber": 3,
+              "sweaterNumber": 23,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475745.png",
-              "totalSOI": 47
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8477497.png",
+              "totalSOI": 286
+            },
+            {
+              "playerId": 8478856,
+              "name": {
+                "default": "C. Garland"
+              },
+              "sweaterNumber": 83,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478856.png",
+              "totalSOI": 271
             }
           ],
           "defensemen": [
+            {
+              "playerId": 8481161,
+              "name": {
+                "default": "J. Christiansen"
+              },
+              "sweaterNumber": 2,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8481161.png",
+              "totalSOI": 317
+            },
             {
               "playerId": 8478460,
               "name": {
@@ -124,17 +145,7 @@
               "sweaterNumber": 8,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478460.png",
-              "totalSOI": 52
-            },
-            {
-              "playerId": 8476923,
-              "name": {
-                "default": "D. Severson"
-              },
-              "sweaterNumber": 78,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8476923.png",
-              "totalSOI": 49
+              "totalSOI": 582
             }
           ],
           "goalies": [
@@ -146,55 +157,42 @@
               "sweaterNumber": 73,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482982.png",
-              "totalSOI": 101
+              "totalSOI": 1345
             }
           ],
-          "penaltyBox": [
-            {
-              "playerId": 8485469,
-              "name": {
-                "default": "J. Williams"
-              },
-              "sweaterNumber": 92,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8485469.png",
-              "secondsRemaining": 36
-            }
-          ]
+          "penaltyBox": []
         },
         "homeTeam": {
           "forwards": [
             {
-              "playerId": 8479400,
+              "playerId": 8483573,
               "name": {
-                "default": "P. Dubois"
+                "default": "E. Frank"
               },
-              "sweaterNumber": 80,
+              "sweaterNumber": 53,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8483573.png",
+              "totalSOI": 163
+            },
+            {
+              "playerId": 8482088,
+              "name": {
+                "default": "J. Sourdif"
+              },
+              "sweaterNumber": 34,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8479400.png",
-              "totalSOI": 46
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8482088.png",
+              "totalSOI": 192
             },
             {
-              "playerId": 8471214,
+              "playerId": 8483491,
               "name": {
-                "default": "A. Ovechkin",
-                "cs": "A. Ovečkin",
-                "fi": "A. Ovetshkin",
-                "sk": "A. Ovečkin"
+                "default": "I. Miroshnichenko"
               },
-              "sweaterNumber": 8,
+              "sweaterNumber": 63,
               "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8471214.png"
-            },
-            {
-              "playerId": 8481656,
-              "name": {
-                "default": "A. Protas"
-              },
-              "sweaterNumber": 21,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8481656.png",
-              "totalSOI": 48
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8483491.png",
+              "totalSOI": 244
             }
           ],
           "defensemen": [
@@ -206,7 +204,7 @@
               "sweaterNumber": 73,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8479576.png",
-              "totalSOI": 46
+              "totalSOI": 430
             },
             {
               "playerId": 8480796,
@@ -216,7 +214,7 @@
               "sweaterNumber": 42,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8480796.png",
-              "totalSOI": 75
+              "totalSOI": 565
             }
           ],
           "goalies": [
@@ -228,21 +226,10 @@
               "sweaterNumber": 48,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8480313.png",
-              "totalSOI": 101
+              "totalSOI": 1345
             }
           ],
-          "penaltyBox": [
-            {
-              "playerId": 8484999,
-              "name": {
-                "default": "I. Protas"
-              },
-              "sweaterNumber": 62,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484999.png",
-              "secondsRemaining": 36
-            }
-          ]
+          "penaltyBox": []
         }
       },
       "scoring": [
@@ -271,6 +258,12 @@
                 "default": "WSH"
               },
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8477949.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/cbj-wsh-tuch-scores-goal-against-jet-greaves-6410208658112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-wsh-tuch-marque-un-but-contre-jet-greaves-6410207787112",
+              "highlightClip": 6410208658112,
+              "highlightClipFr": 6410207787112,
+              "discreteClip": 6410208765112,
+              "discreteClipFr": 6410208462112,
               "goalsToDate": 17,
               "awayScore": 0,
               "homeScore": 1,
@@ -278,7 +271,7 @@
                 "default": "WSH"
               },
               "timeInPeriod": "01:41",
-              "shotType": "bat",
+              "shotType": "wrist",
               "goalModifier": "none",
               "assists": [
                 {
@@ -310,10 +303,217 @@
                   "sweaterNumber": 38
                 }
               ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020605/ev86.json",
               "homeTeamDefendingSide": "right",
               "isHome": true
+            },
+            {
+              "situationCode": "1441",
+              "eventId": 151,
+              "strength": "ev",
+              "playerId": 8476923,
+              "firstName": {
+                "default": "Damon"
+              },
+              "lastName": {
+                "default": "Severson"
+              },
+              "name": {
+                "default": "D. Severson"
+              },
+              "teamAbbrev": {
+                "default": "CBJ"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8476923.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/cbj-wsh-severson-scores-goal-against-logan-thompson-6410209263112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-wsh-severson-marque-un-but-contre-logan-thompson-6410207583112",
+              "highlightClip": 6410209263112,
+              "highlightClipFr": 6410207583112,
+              "discreteClip": 6410209561112,
+              "discreteClipFr": 6410208275112,
+              "goalsToDate": 6,
+              "awayScore": 1,
+              "homeScore": 1,
+              "timeInPeriod": "02:39",
+              "shotType": "slap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8478460,
+                  "firstName": {
+                    "default": "Zach"
+                  },
+                  "lastName": {
+                    "default": "Werenski"
+                  },
+                  "name": {
+                    "default": "Z. Werenski"
+                  },
+                  "assistsToDate": 26,
+                  "sweaterNumber": 8
+                },
+                {
+                  "playerId": 8482720,
+                  "firstName": {
+                    "default": "Matthew"
+                  },
+                  "lastName": {
+                    "default": "Knies"
+                  },
+                  "name": {
+                    "default": "M. Knies"
+                  },
+                  "assistsToDate": 13,
+                  "sweaterNumber": 89
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020605/ev151.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 144,
+              "strength": "ev",
+              "playerId": 8482660,
+              "firstName": {
+                "default": "Kent"
+              },
+              "lastName": {
+                "default": "Johnson"
+              },
+              "name": {
+                "default": "K. Johnson"
+              },
+              "teamAbbrev": {
+                "default": "CBJ"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482660.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/cbj-wsh-johnson-scores-goal-against-logan-thompson-6410209645112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-wsh-johnson-marque-un-but-contre-logan-thompson-6410208000112",
+              "highlightClip": 6410209645112,
+              "highlightClipFr": 6410208000112,
+              "discreteClip": 6410209088112,
+              "discreteClipFr": 6410209839112,
+              "goalsToDate": 12,
+              "awayScore": 2,
+              "homeScore": 1,
+              "leadingTeamAbbrev": {
+                "default": "CBJ"
+              },
+              "timeInPeriod": "06:28",
+              "shotType": "backhand",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8483432,
+                  "firstName": {
+                    "default": "Luca"
+                  },
+                  "lastName": {
+                    "default": "Del Bel Belluz"
+                  },
+                  "name": {
+                    "default": "L. Del Bel Belluz"
+                  },
+                  "assistsToDate": 7,
+                  "sweaterNumber": 93
+                },
+                {
+                  "playerId": 8482720,
+                  "firstName": {
+                    "default": "Matthew"
+                  },
+                  "lastName": {
+                    "default": "Knies"
+                  },
+                  "name": {
+                    "default": "M. Knies"
+                  },
+                  "assistsToDate": 14,
+                  "sweaterNumber": 89
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020605/ev144.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 247,
+              "strength": "ev",
+              "playerId": 8483432,
+              "firstName": {
+                "default": "Luca"
+              },
+              "lastName": {
+                "default": "Del Bel Belluz"
+              },
+              "name": {
+                "default": "L. Del Bel Belluz"
+              },
+              "teamAbbrev": {
+                "default": "CBJ"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8483432.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/luca-del-bel-belluz-with-a-goal-vs-washington-capitals-6410210750112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/luca-del-bel-belluz-with-a-but-vs-les-capitals-de-washington-6410210001112",
+              "highlightClip": 6410210750112,
+              "highlightClipFr": 6410210001112,
+              "discreteClip": 6410210656112,
+              "discreteClipFr": 6410211440112,
+              "goalsToDate": 7,
+              "awayScore": 3,
+              "homeScore": 1,
+              "leadingTeamAbbrev": {
+                "default": "CBJ"
+              },
+              "timeInPeriod": "11:23",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8482705,
+                  "firstName": {
+                    "default": "Cole"
+                  },
+                  "lastName": {
+                    "default": "Sillinger"
+                  },
+                  "name": {
+                    "default": "C. Sillinger"
+                  },
+                  "assistsToDate": 7,
+                  "sweaterNumber": 4
+                },
+                {
+                  "playerId": 8483485,
+                  "firstName": {
+                    "default": "Denton"
+                  },
+                  "lastName": {
+                    "default": "Mateychuk"
+                  },
+                  "name": {
+                    "default": "D. Mateychuk"
+                  },
+                  "assistsToDate": 8,
+                  "sweaterNumber": 5
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020605/ev247.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": []
         }
       ],
       "threeStars": [],
@@ -369,29 +569,51 @@
                 "default": "CBJ"
               },
               "descKey": "embellishment"
+            },
+            {
+              "timeInPeriod": "13:56",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Cole"
+                },
+                "lastName": {
+                  "default": "Hutson"
+                },
+                "sweaterNumber": 44
+              },
+              "teamAbbrev": {
+                "default": "WSH"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Ryan"
+                },
+                "lastName": {
+                  "default": "Lomberg"
+                },
+                "sweaterNumber": 94
+              },
+              "descKey": "tripping"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": []
         }
       ]
     },
     "clock": {
-      "timeRemaining": "17:21",
-      "secondsRemaining": 1041,
-      "running": false,
+      "timeRemaining": "16:21",
+      "secondsRemaining": 981,
+      "running": true,
       "inIntermission": false
-    },
-    "situation": {
-      "homeTeam": {
-        "abbrev": "WSH",
-        "strength": 4
-      },
-      "awayTeam": {
-        "abbrev": "CBJ",
-        "strength": 4
-      },
-      "situationCode": "1441",
-      "timeRemaining": "00:36",
-      "secondsRemaining": 36
     }
   }
 }

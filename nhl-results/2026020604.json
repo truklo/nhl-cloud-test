@@ -1,6 +1,6 @@
 {
   "gameId": "2026020604",
-  "fetchedAt": "2026-12-27T01:14:01.043153+00:00",
+  "fetchedAt": "2026-12-27T02:06:42.349393+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020604,
@@ -20,7 +20,7 @@
     "venueUTCOffset": "-05:00",
     "venueTimezone": "America/Montreal",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -56,7 +56,7 @@
         "fr": "de Toronto"
       },
       "score": 1,
-      "sog": 9,
+      "sog": 21,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/tor/20262027/tor-radio.m3u8"
@@ -74,8 +74,8 @@
         "default": "Montréal",
         "fr": "de Montréal"
       },
-      "score": 1,
-      "sog": 8,
+      "score": 2,
+      "sog": 21,
       "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/mtl/20262027/mtl-radio.m3u8",
@@ -166,26 +166,26 @@
               "situationCode": "1551",
               "eventId": 202,
               "strength": "ev",
-              "playerId": 8478057,
+              "playerId": 8479520,
               "firstName": {
-                "default": "Dakota"
+                "default": "Brandon"
               },
               "lastName": {
-                "default": "Joshua"
+                "default": "Duhaime"
               },
               "name": {
-                "default": "D. Joshua"
+                "default": "B. Duhaime"
               },
               "teamAbbrev": {
                 "default": "TOR"
               },
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8478057.png",
-              "highlightClipSharingUrl": "https://nhl.com/video/tor-mtl-joshua-scores-goal-against-jakub-dobes-6410207837112",
-              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-mtl-joshua-marque-un-but-contre-jakub-dobes-6410208021112",
-              "highlightClip": 6410207837112,
-              "highlightClipFr": 6410208021112,
-              "discreteClip": 6410207363112,
-              "discreteClipFr": 6410206486112,
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8479520.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/tor-mtl-duhaime-scores-goal-against-jakub-dobes-6410209307112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-mtl-duhaime-marque-un-but-contre-jakub-dobes-6410209874112",
+              "highlightClip": 6410209307112,
+              "highlightClipFr": 6410209874112,
+              "discreteClip": 6410208906112,
+              "discreteClipFr": 6410209867112,
               "goalsToDate": 3,
               "awayScore": 1,
               "homeScore": 1,
@@ -193,6 +193,20 @@
               "shotType": "snap",
               "goalModifier": "none",
               "assists": [
+                {
+                  "playerId": 8478057,
+                  "firstName": {
+                    "default": "Dakota"
+                  },
+                  "lastName": {
+                    "default": "Joshua"
+                  },
+                  "name": {
+                    "default": "D. Joshua"
+                  },
+                  "assistsToDate": 2,
+                  "sweaterNumber": 81
+                },
                 {
                   "playerId": 8476927,
                   "firstName": {
@@ -217,6 +231,82 @@
               "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020604/ev202.json",
               "homeTeamDefendingSide": "right",
               "isHome": false
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 677,
+              "strength": "ev",
+              "playerId": 8480018,
+              "firstName": {
+                "default": "Nick"
+              },
+              "lastName": {
+                "default": "Suzuki"
+              },
+              "name": {
+                "default": "N. Suzuki"
+              },
+              "teamAbbrev": {
+                "default": "MTL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8480018.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/tor-mtl-suzuki-scores-goal-against-anthony-stolarz-6410209211112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-mtl-suzuki-marque-un-but-contre-anthony-stolarz-6410209603112",
+              "highlightClip": 6410209211112,
+              "highlightClipFr": 6410209603112,
+              "discreteClip": 6410208398112,
+              "discreteClipFr": 6410208910112,
+              "goalsToDate": 15,
+              "awayScore": 1,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "MTL"
+              },
+              "timeInPeriod": "13:36",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8483457,
+                  "firstName": {
+                    "default": "Lane"
+                  },
+                  "lastName": {
+                    "default": "Hutson"
+                  },
+                  "name": {
+                    "default": "L. Hutson"
+                  },
+                  "assistsToDate": 31,
+                  "sweaterNumber": 48
+                },
+                {
+                  "playerId": 8481540,
+                  "firstName": {
+                    "default": "Cole"
+                  },
+                  "lastName": {
+                    "default": "Caufield"
+                  },
+                  "name": {
+                    "default": "C. Caufield"
+                  },
+                  "assistsToDate": 13,
+                  "sweaterNumber": 13
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020604/ev677.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
             }
           ]
         }
@@ -261,12 +351,60 @@
               "descKey": "high-sticking"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "09:03",
+              "type": "BEN",
+              "duration": 2,
+              "teamAbbrev": {
+                "default": "TOR"
+              },
+              "descKey": "too-many-men-on-the-ice",
+              "servedBy": {
+                "default": "J. Roslovic"
+              }
+            },
+            {
+              "timeInPeriod": "15:07",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Josh"
+                },
+                "lastName": {
+                  "default": "Anderson"
+                },
+                "sweaterNumber": 17
+              },
+              "teamAbbrev": {
+                "default": "MTL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "William"
+                },
+                "lastName": {
+                  "default": "Nylander"
+                },
+                "sweaterNumber": 88
+              },
+              "descKey": "hooking"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "05:21",
-      "secondsRemaining": 321,
+      "timeRemaining": "10:06",
+      "secondsRemaining": 606,
       "running": false,
       "inIntermission": true
     }
