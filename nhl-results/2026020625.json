@@ -1,6 +1,6 @@
 {
   "gameId": "2026020625",
-  "fetchedAt": "2026-12-27T16:47:19.106989+00:00",
+  "fetchedAt": "2026-12-27T17:42:24.770240+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020625,
@@ -1228,6 +1228,15 @@
             "powerPlayGoals": 1,
             "blockedShots": 19,
             "hits": 7
+          },
+          {
+            "playerId": 8480441,
+            "teamId": 23,
+            "sweaterNumber": 64,
+            "name": {
+              "default": "T. Fix-Wolansky"
+            },
+            "position": "R"
           },
           {
             "playerId": 8478498,
