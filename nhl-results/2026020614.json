@@ -1,6 +1,6 @@
 {
   "gameId": "2026020614",
-  "fetchedAt": "2026-12-27T22:53:11.928663+00:00",
+  "fetchedAt": "2026-12-27T23:42:34.181703+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020614,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-06:00",
     "venueTimezone": "US/Central",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -68,8 +68,8 @@
         "default": "New York",
         "fr": "de New York"
       },
-      "score": 2,
-      "sog": 9,
+      "score": 3,
+      "sog": 16,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/nyr/20262027/nyr-radio.m3u8"
@@ -87,8 +87,8 @@
         "default": "St. Louis",
         "fr": "de St. Louis"
       },
-      "score": 0,
-      "sog": 6,
+      "score": 1,
+      "sog": 13,
       "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/STL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/stl/20262027/stl-radio.m3u8"
@@ -101,15 +101,141 @@
     "summary": {
       "iceSurface": {
         "awayTeam": {
-          "forwards": [],
-          "defensemen": [],
-          "goalies": [],
+          "forwards": [
+            {
+              "playerId": 8482157,
+              "name": {
+                "default": "W. Cuylle"
+              },
+              "sweaterNumber": 50,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482157.png",
+              "totalSOI": 601
+            },
+            {
+              "playerId": 8480802,
+              "name": {
+                "default": "R. McLeod"
+              },
+              "sweaterNumber": 71,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480802.png",
+              "totalSOI": 564
+            },
+            {
+              "playerId": 8475765,
+              "name": {
+                "default": "V. Tarasenko"
+              },
+              "sweaterNumber": 91,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475765.png",
+              "totalSOI": 507
+            }
+          ],
+          "defensemen": [
+            {
+              "playerId": 8478882,
+              "name": {
+                "default": "V. Gavrikov"
+              },
+              "sweaterNumber": 44,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8478882.png",
+              "totalSOI": 866
+            },
+            {
+              "playerId": 8479323,
+              "name": {
+                "default": "A. Fox"
+              },
+              "sweaterNumber": 23,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
+              "totalSOI": 813
+            }
+          ],
+          "goalies": [
+            {
+              "playerId": 8476914,
+              "name": {
+                "default": "J. Korpisalo"
+              },
+              "sweaterNumber": 70,
+              "positionCode": "G",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476914.png",
+              "totalSOI": 2227
+            }
+          ],
           "penaltyBox": []
         },
         "homeTeam": {
-          "forwards": [],
-          "defensemen": [],
-          "goalies": [],
+          "forwards": [
+            {
+              "playerId": 8481013,
+              "name": {
+                "default": "J. Berggren"
+              },
+              "sweaterNumber": 29,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8481013.png",
+              "totalSOI": 583
+            },
+            {
+              "playerId": 8482077,
+              "name": {
+                "default": "D. Holloway"
+              },
+              "sweaterNumber": 81,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8482077.png",
+              "totalSOI": 632
+            },
+            {
+              "playerId": 8481580,
+              "name": {
+                "default": "C. McMichael"
+              },
+              "sweaterNumber": 77,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8481580.png",
+              "totalSOI": 604
+            }
+          ],
+          "defensemen": [
+            {
+              "playerId": 8482111,
+              "name": {
+                "default": "J. Barron"
+              },
+              "sweaterNumber": 72,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8482111.png",
+              "totalSOI": 569
+            },
+            {
+              "playerId": 8482733,
+              "name": {
+                "default": "L. Mailloux"
+              },
+              "sweaterNumber": 23,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8482733.png",
+              "totalSOI": 594
+            }
+          ],
+          "goalies": [
+            {
+              "playerId": 8480981,
+              "name": {
+                "default": "J. Hofer"
+              },
+              "sweaterNumber": 30,
+              "positionCode": "G",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8480981.png",
+              "totalSOI": 2242
+            }
+          ],
           "penaltyBox": []
         }
       },
@@ -233,6 +359,155 @@
               "isHome": false
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 453,
+              "strength": "ev",
+              "playerId": 8483463,
+              "firstName": {
+                "default": "Aleksanteri"
+              },
+              "lastName": {
+                "default": "Kaskimaki"
+              },
+              "name": {
+                "default": "A. Kaskimaki"
+              },
+              "teamAbbrev": {
+                "default": "STL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8483463.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/nyr-stl-kaskimaki-scores-goal-against-joonas-korpisalo-6410227636112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-stl-kaskimaki-marque-un-but-contre-joonas-korpisalo-6410227726112",
+              "highlightClip": 6410227636112,
+              "highlightClipFr": 6410227726112,
+              "discreteClip": 6410225374112,
+              "discreteClipFr": 6410227725112,
+              "goalsToDate": 4,
+              "awayScore": 2,
+              "homeScore": 1,
+              "leadingTeamAbbrev": {
+                "default": "NYR"
+              },
+              "timeInPeriod": "04:04",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8477402,
+                  "firstName": {
+                    "default": "Pavel"
+                  },
+                  "lastName": {
+                    "default": "Buchnevich",
+                    "cs": "Bučněvič",
+                    "fi": "Butshnevitsh",
+                    "sk": "Bučněvič"
+                  },
+                  "name": {
+                    "default": "P. Buchnevich",
+                    "cs": "P. Bučněvič",
+                    "fi": "P. Butshnevitsh",
+                    "sk": "P. Bučněvič"
+                  },
+                  "assistsToDate": 13,
+                  "sweaterNumber": 89
+                },
+                {
+                  "playerId": 8482077,
+                  "firstName": {
+                    "default": "Dylan"
+                  },
+                  "lastName": {
+                    "default": "Holloway"
+                  },
+                  "name": {
+                    "default": "D. Holloway"
+                  },
+                  "assistsToDate": 16,
+                  "sweaterNumber": 81
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020614/ev453.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            },
+            {
+              "situationCode": "0651",
+              "eventId": 641,
+              "strength": "ev",
+              "playerId": 8482109,
+              "firstName": {
+                "default": "Alexis"
+              },
+              "lastName": {
+                "default": "Lafrenière"
+              },
+              "name": {
+                "default": "A. Lafrenière"
+              },
+              "teamAbbrev": {
+                "default": "NYR"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482109.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/nyr-stl-lafreniere-scores-goal-against-joel-hofer-6410227254112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-stl-lafreniere-marque-un-but-contre-joel-hofer-6410227937112",
+              "highlightClip": 6410227254112,
+              "highlightClipFr": 6410227937112,
+              "discreteClip": 6410227467112,
+              "discreteClipFr": 6410228518112,
+              "goalsToDate": 17,
+              "awayScore": 3,
+              "homeScore": 1,
+              "leadingTeamAbbrev": {
+                "default": "NYR"
+              },
+              "timeInPeriod": "10:52",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8479323,
+                  "firstName": {
+                    "default": "Adam"
+                  },
+                  "lastName": {
+                    "default": "Fox"
+                  },
+                  "name": {
+                    "default": "A. Fox"
+                  },
+                  "assistsToDate": 35,
+                  "sweaterNumber": 23
+                },
+                {
+                  "playerId": 8476459,
+                  "firstName": {
+                    "default": "Mika"
+                  },
+                  "lastName": {
+                    "default": "Zibanejad"
+                  },
+                  "name": {
+                    "default": "M. Zibanejad"
+                  },
+                  "assistsToDate": 21,
+                  "sweaterNumber": 93
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020614/ev641.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -244,14 +519,22 @@
             "maxRegulationPeriods": 3
           },
           "penalties": []
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": []
         }
       ]
     },
     "clock": {
-      "timeRemaining": "06:24",
-      "secondsRemaining": 384,
-      "running": false,
-      "inIntermission": true
+      "timeRemaining": "02:22",
+      "secondsRemaining": 142,
+      "running": true,
+      "inIntermission": false
     }
   }
 }
