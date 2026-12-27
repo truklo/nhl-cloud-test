@@ -1,6 +1,6 @@
 {
   "gameId": "2026020610",
-  "fetchedAt": "2026-12-27T03:58:57.517886+00:00",
+  "fetchedAt": "2026-12-27T04:59:04.718463+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020610,
@@ -62,7 +62,7 @@
         "fr": "de l'Utah"
       },
       "score": 0,
-      "sog": 7,
+      "sog": 21,
       "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/uta/20262027/uta-radio.m3u8"
@@ -80,8 +80,8 @@
         "default": "Los Angeles",
         "fr": "de Los Angeles"
       },
-      "score": 1,
-      "sog": 8,
+      "score": 2,
+      "sog": 21,
       "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/lak/20262027/lak-radio.m3u8"
@@ -189,7 +189,62 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "goals": []
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 774,
+              "strength": "ev",
+              "playerId": 8477942,
+              "firstName": {
+                "default": "Kevin"
+              },
+              "lastName": {
+                "default": "Fiala"
+              },
+              "name": {
+                "default": "K. Fiala"
+              },
+              "teamAbbrev": {
+                "default": "LAK"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8477942.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/uta-lak-fiala-scores-goal-against-karel-vejmelka-6410215894112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-lak-fiala-marque-un-but-contre-karel-vejmelka-6410214061112",
+              "highlightClip": 6410215894112,
+              "highlightClipFr": 6410214061112,
+              "discreteClip": 6410215805112,
+              "discreteClipFr": 6410215236112,
+              "goalsToDate": 6,
+              "goalInGame": 2,
+              "awayScore": 0,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "LAK"
+              },
+              "timeInPeriod": "15:56",
+              "shotType": "backhand",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8476341,
+                  "firstName": {
+                    "default": "Anton"
+                  },
+                  "lastName": {
+                    "default": "Forsberg"
+                  },
+                  "name": {
+                    "default": "A. Forsberg"
+                  },
+                  "assistsToDate": 1,
+                  "sweaterNumber": 31
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020610/ev774.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -352,10 +407,10 @@
       ]
     },
     "clock": {
-      "timeRemaining": "20:00",
-      "secondsRemaining": 1200,
+      "timeRemaining": "00:17",
+      "secondsRemaining": 17,
       "running": false,
-      "inIntermission": false
+      "inIntermission": true
     }
   }
 }
