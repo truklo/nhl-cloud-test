@@ -1,7 +1,7 @@
 {
   "gameId": "2026020609",
-  "fetchedAt": "2026-12-27T02:06:42.730187+00:00",
-  "gameState": "FUT",
+  "fetchedAt": "2026-12-27T02:57:46.295573+00:00",
+  "gameState": "PRE",
   "landing": {
     "id": 2026020609,
     "season": 20262027,
@@ -27,7 +27,7 @@
         "sequenceNumber": 107
       }
     ],
-    "gameState": "FUT",
+    "gameState": "PRE",
     "gameScheduleState": "OK",
     "awayTeam": {
       "id": 23,
@@ -44,6 +44,7 @@
       },
       "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_dark.svg",
+      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/van/20262027/van-radio.m3u8",
       "record": "8-29-2"
     },
     "homeTeam": {
@@ -61,6 +62,7 @@
       },
       "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_dark.svg",
+      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/cgy/20262027/cgy-radio.m3u8",
       "record": "14-20-4"
     },
     "shootoutInUse": true,

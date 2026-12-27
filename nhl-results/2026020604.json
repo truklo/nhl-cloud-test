@@ -1,7 +1,7 @@
 {
   "gameId": "2026020604",
-  "fetchedAt": "2026-12-27T02:06:42.349393+00:00",
-  "gameState": "LIVE",
+  "fetchedAt": "2026-12-27T02:57:45.754213+00:00",
+  "gameState": "CRIT",
   "landing": {
     "id": 2026020604,
     "season": 20262027,
@@ -20,8 +20,8 @@
     "venueUTCOffset": "-05:00",
     "venueTimezone": "America/Montreal",
     "periodDescriptor": {
-      "number": 2,
-      "periodType": "REG",
+      "number": 4,
+      "periodType": "OT",
       "maxRegulationPeriods": 3
     },
     "tvBroadcasts": [
@@ -40,7 +40,7 @@
         "sequenceNumber": 120
       }
     ],
-    "gameState": "LIVE",
+    "gameState": "CRIT",
     "gameScheduleState": "OK",
     "awayTeam": {
       "id": 10,
@@ -55,8 +55,8 @@
         "default": "Toronto",
         "fr": "de Toronto"
       },
-      "score": 1,
-      "sog": 21,
+      "score": 2,
+      "sog": 30,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/tor/20262027/tor-radio.m3u8"
@@ -75,7 +75,7 @@
         "fr": "de Montréal"
       },
       "score": 2,
-      "sog": 21,
+      "sog": 25,
       "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/mtl/20262027/mtl-radio.m3u8",
@@ -89,15 +89,101 @@
     "summary": {
       "iceSurface": {
         "awayTeam": {
-          "forwards": [],
-          "defensemen": [],
-          "goalies": [],
+          "forwards": [
+            {
+              "playerId": 8475166,
+              "name": {
+                "default": "J. Tavares"
+              },
+              "sweaterNumber": 91,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8475166.png",
+              "totalSOI": 990
+            },
+            {
+              "playerId": 8477939,
+              "name": {
+                "default": "W. Nylander"
+              },
+              "sweaterNumber": 88,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477939.png",
+              "totalSOI": 1198
+            }
+          ],
+          "defensemen": [
+            {
+              "playerId": 8478178,
+              "name": {
+                "default": "D. Raddysh"
+              },
+              "sweaterNumber": 43,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8478178.png",
+              "totalSOI": 1363
+            }
+          ],
+          "goalies": [
+            {
+              "playerId": 8476932,
+              "name": {
+                "default": "A. Stolarz"
+              },
+              "sweaterNumber": 41,
+              "positionCode": "G",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476932.png",
+              "totalSOI": 3643
+            }
+          ],
           "penaltyBox": []
         },
         "homeTeam": {
-          "forwards": [],
-          "defensemen": [],
-          "goalies": [],
+          "forwards": [
+            {
+              "playerId": 8478133,
+              "name": {
+                "default": "J. Evans"
+              },
+              "sweaterNumber": 71,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8478133.png",
+              "totalSOI": 1066
+            },
+            {
+              "playerId": 8481618,
+              "name": {
+                "default": "A. Newhook"
+              },
+              "sweaterNumber": 15,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8481618.png",
+              "totalSOI": 1053
+            }
+          ],
+          "defensemen": [
+            {
+              "playerId": 8476875,
+              "name": {
+                "default": "M. Matheson"
+              },
+              "sweaterNumber": 8,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8476875.png",
+              "totalSOI": 1472
+            }
+          ],
+          "goalies": [
+            {
+              "playerId": 8482487,
+              "name": {
+                "default": "J. Dobes"
+              },
+              "sweaterNumber": 75,
+              "positionCode": "G",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482487.png",
+              "totalSOI": 3678
+            }
+          ],
           "penaltyBox": []
         }
       },
@@ -309,6 +395,93 @@
               "isHome": true
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "0651",
+              "eventId": 997,
+              "strength": "ev",
+              "playerId": 8479318,
+              "firstName": {
+                "default": "Auston"
+              },
+              "lastName": {
+                "default": "Matthews"
+              },
+              "name": {
+                "default": "A. Matthews"
+              },
+              "teamAbbrev": {
+                "default": "TOR"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8479318.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/auston-matthews-with-a-goal-vs-montreal-canadiens-6410212318112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/auston-matthews-with-a-but-vs-les-canadiens-de-montreal-6410213175112",
+              "highlightClip": 6410212318112,
+              "highlightClipFr": 6410213175112,
+              "discreteClip": 6410211827112,
+              "discreteClipFr": 6410211921112,
+              "goalsToDate": 18,
+              "awayScore": 2,
+              "homeScore": 2,
+              "timeInPeriod": "18:00",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8477939,
+                  "firstName": {
+                    "default": "William"
+                  },
+                  "lastName": {
+                    "default": "Nylander"
+                  },
+                  "name": {
+                    "default": "W. Nylander"
+                  },
+                  "assistsToDate": 18,
+                  "sweaterNumber": 88
+                },
+                {
+                  "playerId": 8480893,
+                  "firstName": {
+                    "default": "Kirill"
+                  },
+                  "lastName": {
+                    "default": "Marchenko",
+                    "cs": "Marčenko",
+                    "fi": "Martshenko",
+                    "sk": "Marčenko"
+                  },
+                  "name": {
+                    "default": "K. Marchenko",
+                    "cs": "K. Marčenko",
+                    "fi": "K. Martshenko",
+                    "sk": "K. Marčenko"
+                  },
+                  "assistsToDate": 12,
+                  "sweaterNumber": 86
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020604/ev997.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 4,
+            "periodType": "OT",
+            "maxRegulationPeriods": 3
+          },
+          "goals": []
         }
       ],
       "threeStars": [],
@@ -399,14 +572,30 @@
               "descKey": "hooking"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": []
+        },
+        {
+          "periodDescriptor": {
+            "number": 4,
+            "periodType": "OT",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": []
         }
       ]
     },
     "clock": {
-      "timeRemaining": "10:06",
-      "secondsRemaining": 606,
-      "running": false,
-      "inIntermission": true
+      "timeRemaining": "03:36",
+      "secondsRemaining": 216,
+      "running": true,
+      "inIntermission": false
     }
   }
 }

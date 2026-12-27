@@ -1,7 +1,7 @@
 {
   "gameId": "2026020610",
-  "fetchedAt": "2026-12-27T02:06:42.840839+00:00",
-  "gameState": "FUT",
+  "fetchedAt": "2026-12-27T02:57:46.349823+00:00",
+  "gameState": "PRE",
   "landing": {
     "id": 2026020610,
     "season": 20262027,
@@ -41,7 +41,7 @@
         "sequenceNumber": 394
       }
     ],
-    "gameState": "FUT",
+    "gameState": "PRE",
     "gameScheduleState": "OK",
     "awayTeam": {
       "id": 68,
@@ -58,6 +58,7 @@
       },
       "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
+      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/uta/20262027/uta-radio.m3u8",
       "record": "20-14-5"
     },
     "homeTeam": {
@@ -75,6 +76,7 @@
       },
       "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
+      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/lak/20262027/lak-radio.m3u8",
       "record": "15-17-3"
     },
     "shootoutInUse": true,
