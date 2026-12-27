@@ -1,6 +1,6 @@
 {
   "gameId": "2026020615",
-  "fetchedAt": "2026-12-27T15:51:48.847479+00:00",
+  "fetchedAt": "2026-12-27T16:47:18.357422+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020615,
@@ -1483,6 +1483,14 @@
             "shutouts": 2,
             "saves": 593,
             "toi": "1391:58"
+          },
+          {
+            "playerId": 8477990,
+            "teamId": 25,
+            "sweaterNumber": 33,
+            "name": {
+              "default": "B. Halverson"
+            }
           }
         ]
       }
