@@ -1,6 +1,6 @@
 {
   "gameId": "2026020612",
-  "fetchedAt": "2026-12-27T17:42:22.426115+00:00",
+  "fetchedAt": "2026-12-27T18:13:10.698352+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020612,
@@ -293,26 +293,28 @@
               "shutouts": 1
             },
             {
-              "playerId": 8482783,
+              "playerId": 8478435,
               "name": {
-                "default": "A. Kolosov"
+                "default": "D. Vladar",
+                "cs": "D. Vladař",
+                "sk": "D. Vladař"
               },
               "firstName": {
-                "default": "Aleksei",
-                "cs": "Alexej",
-                "sk": "Alexej"
+                "default": "Dan"
               },
               "lastName": {
-                "default": "Kolosov"
+                "default": "Vladar",
+                "cs": "Vladař",
+                "sk": "Vladař"
               },
-              "sweaterNumber": 35,
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482783.png",
+              "sweaterNumber": 80,
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478435.png",
               "positionCode": "G",
-              "gamesPlayed": 1,
-              "seasonPoints": 2,
-              "record": "1-0-0",
-              "gaa": 1.0,
-              "savePctg": 0.958,
+              "gamesPlayed": 15,
+              "seasonPoints": 14,
+              "record": "5-6-4",
+              "gaa": 3.19,
+              "savePctg": 0.88,
               "shutouts": 0
             }
           ]
@@ -1484,25 +1486,6 @@
             "shutouts": 0,
             "saves": 177,
             "toi": "424:24"
-          },
-          {
-            "playerId": 8482783,
-            "teamId": 4,
-            "sweaterNumber": 35,
-            "name": {
-              "default": "A. Kolosov"
-            },
-            "gamesPlayed": 1,
-            "wins": 1,
-            "losses": 0,
-            "otLosses": 0,
-            "shotsAgainst": 24,
-            "goalsAgainst": 1,
-            "goalsAgainstAvg": 1.0,
-            "savePctg": 0.958333,
-            "shutouts": 0,
-            "saves": 23,
-            "toi": "60:00"
           },
           {
             "playerId": 8481519,
