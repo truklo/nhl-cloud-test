@@ -1,119 +1,9 @@
 {
   "format": "NHL_SCHEDULE_CACHE_V1",
-  "fetchedAt": "2026-12-26T18:03:30.699637+00:00",
-  "rangeStart": "2026-12-26",
-  "rangeEnd": "2027-01-08",
+  "fetchedAt": "2026-12-27T06:16:19.817361+00:00",
+  "rangeStart": "2026-12-27",
+  "rangeEnd": "2027-01-09",
   "games": [
-    {
-      "gameId": "2026020601",
-      "date": "2026-12-26",
-      "startTimeUTC": "2026-12-26T23:00:00Z",
-      "home": "FLA",
-      "away": "TBL",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "gameId": "2026020602",
-      "date": "2026-12-26",
-      "startTimeUTC": "2026-12-27T00:00:00Z",
-      "home": "BOS",
-      "away": "NYI",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "gameId": "2026020603",
-      "date": "2026-12-26",
-      "startTimeUTC": "2026-12-27T00:00:00Z",
-      "home": "BUF",
-      "away": "NJD",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "gameId": "2026020604",
-      "date": "2026-12-26",
-      "startTimeUTC": "2026-12-27T00:00:00Z",
-      "home": "MTL",
-      "away": "TOR",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "gameId": "2026020605",
-      "date": "2026-12-26",
-      "startTimeUTC": "2026-12-27T01:00:00Z",
-      "home": "WSH",
-      "away": "CBJ",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "gameId": "2026020606",
-      "date": "2026-12-26",
-      "startTimeUTC": "2026-12-27T00:00:00Z",
-      "home": "CAR",
-      "away": "PIT",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "gameId": "2026020607",
-      "date": "2026-12-26",
-      "startTimeUTC": "2026-12-27T00:00:00Z",
-      "home": "NSH",
-      "away": "DET",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "gameId": "2026020608",
-      "date": "2026-12-26",
-      "startTimeUTC": "2026-12-27T00:00:00Z",
-      "home": "MIN",
-      "away": "WPG",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "gameId": "2026020609",
-      "date": "2026-12-26",
-      "startTimeUTC": "2026-12-27T03:00:00Z",
-      "home": "CGY",
-      "away": "VAN",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "gameId": "2026020610",
-      "date": "2026-12-26",
-      "startTimeUTC": "2026-12-27T03:00:00Z",
-      "home": "LAK",
-      "away": "UTA",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "gameId": "2026020611",
-      "date": "2026-12-26",
-      "startTimeUTC": "2026-12-27T03:00:00Z",
-      "home": "SJS",
-      "away": "VGK",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
-    },
     {
       "gameId": "2026020612",
       "date": "2026-12-27",
@@ -1080,6 +970,136 @@
       "startTimeUTC": "2027-01-09T03:00:00Z",
       "home": "SJS",
       "away": "WSH",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020709",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-09T17:00:00Z",
+      "home": "NJD",
+      "away": "CHI",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020710",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-09T20:30:00Z",
+      "home": "CGY",
+      "away": "TBL",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020711",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-09T20:30:00Z",
+      "home": "EDM",
+      "away": "NYI",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020712",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-10T00:00:00Z",
+      "home": "BUF",
+      "away": "CAR",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020713",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-10T00:00:00Z",
+      "home": "TOR",
+      "away": "PHI",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020714",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-10T00:00:00Z",
+      "home": "MTL",
+      "away": "PIT",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020715",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-10T00:00:00Z",
+      "home": "DET",
+      "away": "BOS",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020716",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-10T00:00:00Z",
+      "home": "WPG",
+      "away": "UTA",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020717",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-10T01:00:00Z",
+      "home": "MIN",
+      "away": "NSH",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020718",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-10T02:00:00Z",
+      "home": "LAK",
+      "away": "DAL",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020719",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-10T03:00:00Z",
+      "home": "VAN",
+      "away": "FLA",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020720",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-10T03:00:00Z",
+      "home": "VGK",
+      "away": "SEA",
+      "gameState": "FUT",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "gameId": "2026020721",
+      "date": "2027-01-09",
+      "startTimeUTC": "2027-01-10T03:00:00Z",
+      "home": "SJS",
+      "away": "NYR",
       "gameState": "FUT",
       "homeScore": null,
       "awayScore": null
