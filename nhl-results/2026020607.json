@@ -1,6 +1,6 @@
 {
   "gameId": "2026020607",
-  "fetchedAt": "2026-12-27T00:10:48.730894+00:00",
+  "fetchedAt": "2026-12-27T01:14:01.125626+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020607,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-06:00",
     "venueTimezone": "US/Central",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -55,7 +55,7 @@
         "fr": "de Detroit"
       },
       "score": 0,
-      "sog": 0,
+      "sog": 11,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/det/20262027/det-radio.m3u8"
@@ -74,7 +74,7 @@
         "fr": "de Nashville"
       },
       "score": 0,
-      "sog": 1,
+      "sog": 17,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/nsh/20262027/nsh-radio.m3u8"
@@ -95,7 +95,8 @@
               },
               "sweaterNumber": 23,
               "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482078.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482078.png",
+              "totalSOI": 459
             },
             {
               "playerId": 8477429,
@@ -104,7 +105,8 @@
               },
               "sweaterNumber": 18,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477429.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477429.png",
+              "totalSOI": 451
             },
             {
               "playerId": 8483464,
@@ -113,27 +115,30 @@
               },
               "sweaterNumber": 92,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8483464.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8483464.png",
+              "totalSOI": 444
             }
           ],
           "defensemen": [
             {
-              "playerId": 8482762,
+              "playerId": 8482171,
               "name": {
-                "default": "S. Edvinsson"
+                "default": "W. Wallinder"
               },
-              "sweaterNumber": 77,
+              "sweaterNumber": 54,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482762.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482171.png",
+              "totalSOI": 261
             },
             {
-              "playerId": 8475753,
+              "playerId": 8483679,
               "name": {
-                "default": "J. Faulk"
+                "default": "A. Johansson"
               },
-              "sweaterNumber": 72,
+              "sweaterNumber": 42,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8475753.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8483679.png",
+              "totalSOI": 249
             }
           ],
           "goalies": [
@@ -145,7 +150,7 @@
               "sweaterNumber": 35,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8485545.png",
-              "totalSOI": 0
+              "totalSOI": 1631
             }
           ],
           "penaltyBox": []
@@ -153,55 +158,56 @@
         "homeTeam": {
           "forwards": [
             {
-              "playerId": 8479525,
+              "playerId": 8475799,
               "name": {
-                "default": "R. Colton"
+                "default": "N. Niederreiter"
               },
-              "sweaterNumber": 79,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8479525.png"
+              "sweaterNumber": 28,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8475799.png",
+              "totalSOI": 228
             },
             {
-              "playerId": 8481726,
+              "playerId": 8482145,
               "name": {
-                "default": "A. Edstrom",
-                "cs": "A. Edström",
-                "fi": "A. Edström",
-                "sk": "A. Edström",
-                "sv": "A. Edström"
+                "default": "M. Bourque"
               },
-              "sweaterNumber": 84,
+              "sweaterNumber": 22,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8481726.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8482145.png",
+              "totalSOI": 472
             },
             {
-              "playerId": 8475158,
+              "playerId": 8477021,
               "name": {
-                "default": "R. O'Reilly"
+                "default": "A. Kerfoot"
               },
-              "sweaterNumber": 90,
+              "sweaterNumber": 14,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8475158.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8477021.png",
+              "totalSOI": 264
             }
           ],
           "defensemen": [
             {
-              "playerId": 8474600,
+              "playerId": 8479980,
               "name": {
-                "default": "R. Josi"
+                "default": "N. Hague"
               },
-              "sweaterNumber": 59,
+              "sweaterNumber": 41,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8474600.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8479980.png",
+              "totalSOI": 472
             },
             {
-              "playerId": 8482482,
+              "playerId": 8481593,
               "name": {
-                "default": "A. Wilsby"
+                "default": "J. Struble"
               },
-              "sweaterNumber": 2,
+              "sweaterNumber": 3,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8482482.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8481593.png",
+              "totalSOI": 564
             }
           ],
           "goalies": [
@@ -213,7 +219,7 @@
               "sweaterNumber": 74,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8477424.png",
-              "totalSOI": 0
+              "totalSOI": 1631
             }
           ],
           "penaltyBox": []
@@ -223,6 +229,14 @@
         {
           "periodDescriptor": {
             "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": []
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
@@ -237,13 +251,105 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "penalties": []
+          "penalties": [
+            {
+              "timeInPeriod": "14:14",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Alexander",
+                  "fr": "Alex"
+                },
+                "lastName": {
+                  "default": "Kerfoot"
+                },
+                "sweaterNumber": 14
+              },
+              "teamAbbrev": {
+                "default": "NSH"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Albert"
+                },
+                "lastName": {
+                  "default": "Johansson"
+                },
+                "sweaterNumber": 20
+              },
+              "descKey": "tripping"
+            },
+            {
+              "timeInPeriod": "14:31",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Michael"
+                },
+                "lastName": {
+                  "default": "Brandsegg-Nygård"
+                },
+                "sweaterNumber": 28
+              },
+              "teamAbbrev": {
+                "default": "DET"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Brady"
+                },
+                "lastName": {
+                  "default": "Skjei"
+                },
+                "sweaterNumber": 76
+              },
+              "descKey": "tripping"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "02:57",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Carter"
+                },
+                "lastName": {
+                  "default": "Mazur"
+                },
+                "sweaterNumber": 34
+              },
+              "teamAbbrev": {
+                "default": "DET"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Roman"
+                },
+                "lastName": {
+                  "default": "Josi"
+                },
+                "sweaterNumber": 59
+              },
+              "descKey": "tripping"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "19:01",
-      "secondsRemaining": 1141,
+      "timeRemaining": "12:10",
+      "secondsRemaining": 730,
       "running": true,
       "inIntermission": false
     }

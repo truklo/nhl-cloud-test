@@ -1,6 +1,6 @@
 {
   "gameId": "2026020606",
-  "fetchedAt": "2026-12-27T00:10:48.660738+00:00",
+  "fetchedAt": "2026-12-27T01:14:01.097137+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020606,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-05:00",
     "venueTimezone": "US/Eastern",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -68,8 +68,8 @@
         "default": "Pittsburgh",
         "fr": "de Pittsburgh"
       },
-      "score": 0,
-      "sog": 0,
+      "score": 1,
+      "sog": 9,
       "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/pit/20262027/pit-radio.m3u8"
@@ -88,8 +88,8 @@
         "default": "Carolina",
         "fr": "de la Caroline"
       },
-      "score": 0,
-      "sog": 0,
+      "score": 1,
+      "sog": 11,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CAR_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/car/20262027/car-radio.m3u8"
@@ -104,31 +104,24 @@
         "awayTeam": {
           "forwards": [
             {
-              "playerId": 8471675,
-              "name": {
-                "default": "S. Crosby"
-              },
-              "sweaterNumber": 87,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471675.png"
-            },
-            {
-              "playerId": 8485414,
-              "name": {
-                "default": "B. Kindel"
-              },
-              "sweaterNumber": 81,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485414.png"
-            },
-            {
               "playerId": 8478438,
               "name": {
                 "default": "T. Novak"
               },
               "sweaterNumber": 18,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8478438.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8478438.png",
+              "totalSOI": 493
+            },
+            {
+              "playerId": 8483487,
+              "name": {
+                "default": "R. McGroarty"
+              },
+              "sweaterNumber": 2,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483487.png",
+              "totalSOI": 395
             },
             {
               "playerId": 8475810,
@@ -137,18 +130,30 @@
               },
               "sweaterNumber": 17,
               "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8475810.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8475810.png",
+              "totalSOI": 532
+            },
+            {
+              "playerId": 8485351,
+              "name": {
+                "default": "B. Zonnon"
+              },
+              "sweaterNumber": 23,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485351.png",
+              "totalSOI": 306
             }
           ],
           "defensemen": [
             {
-              "playerId": 8474578,
+              "playerId": 8481527,
               "name": {
-                "default": "E. Karlsson"
+                "default": "K. Korczak"
               },
-              "sweaterNumber": 65,
+              "sweaterNumber": 6,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8474578.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481527.png",
+              "totalSOI": 504
             }
           ],
           "goalies": [
@@ -162,7 +167,7 @@
               "sweaterNumber": 37,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481668.png",
-              "totalSOI": 23
+              "totalSOI": 1650
             }
           ],
           "penaltyBox": []
@@ -170,22 +175,37 @@
         "homeTeam": {
           "forwards": [
             {
-              "playerId": 8473533,
+              "playerId": 8480830,
               "name": {
-                "default": "J. Staal"
+                "default": "A. Svechnikov",
+                "cs": "A. Svečnikov",
+                "fi": "A. Svetshnikov",
+                "sk": "A. Svečnikov"
               },
-              "sweaterNumber": 11,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8473533.png"
+              "sweaterNumber": 37,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480830.png",
+              "totalSOI": 512
             },
             {
-              "playerId": 8476921,
+              "playerId": 8478427,
               "name": {
-                "default": "J. Martinook"
+                "default": "S. Aho"
               },
-              "sweaterNumber": 48,
+              "sweaterNumber": 20,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478427.png",
+              "totalSOI": 587
+            },
+            {
+              "playerId": 8480762,
+              "name": {
+                "default": "E. Robinson"
+              },
+              "sweaterNumber": 50,
               "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8476921.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480762.png",
+              "totalSOI": 206
             }
           ],
           "defensemen": [
@@ -196,16 +216,18 @@
               },
               "sweaterNumber": 5,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478970.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478970.png",
+              "totalSOI": 483
             },
             {
-              "playerId": 8476958,
+              "playerId": 8480817,
               "name": {
-                "default": "J. Slavin"
+                "default": "K. Miller"
               },
-              "sweaterNumber": 74,
+              "sweaterNumber": 19,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8476958.png"
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480817.png",
+              "totalSOI": 557
             }
           ],
           "goalies": [
@@ -218,30 +240,158 @@
               "sweaterNumber": 52,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8481611.png",
-              "totalSOI": 23
+              "totalSOI": 1647
             }
           ],
-          "penaltyBox": [
-            {
-              "playerId": 8480830,
-              "name": {
-                "default": "A. Svechnikov",
-                "cs": "A. Svečnikov",
-                "fi": "A. Svetshnikov",
-                "sk": "A. Svečnikov"
-              },
-              "sweaterNumber": 37,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480830.png",
-              "secondsRemaining": 83
-            }
-          ]
+          "penaltyBox": []
         }
       },
       "scoring": [
         {
           "periodDescriptor": {
             "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 326,
+              "strength": "ev",
+              "playerId": 8481725,
+              "firstName": {
+                "default": "Elmer"
+              },
+              "lastName": {
+                "default": "Soderblom",
+                "sv": "Söderblom"
+              },
+              "name": {
+                "default": "E. Soderblom",
+                "sv": "E. Söderblom"
+              },
+              "teamAbbrev": {
+                "default": "PIT"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481725.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/pit-car-soderblom-scores-goal-against-pyotr-kochetkov-6410207922112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/pit-car-soderblom-marque-un-but-contre-pyotr-kochetkov-6410206775112",
+              "highlightClip": 6410207922112,
+              "highlightClipFr": 6410206775112,
+              "discreteClip": 6410207242112,
+              "discreteClipFr": 6410207372112,
+              "goalsToDate": 2,
+              "awayScore": 1,
+              "homeScore": 0,
+              "leadingTeamAbbrev": {
+                "default": "PIT"
+              },
+              "timeInPeriod": "13:38",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8481582,
+                  "firstName": {
+                    "default": "Nick"
+                  },
+                  "lastName": {
+                    "default": "Robertson"
+                  },
+                  "name": {
+                    "default": "N. Robertson"
+                  },
+                  "assistsToDate": 5,
+                  "sweaterNumber": 14
+                },
+                {
+                  "playerId": 8483565,
+                  "firstName": {
+                    "default": "Nick"
+                  },
+                  "lastName": {
+                    "default": "Blankenburg"
+                  },
+                  "name": {
+                    "default": "N. Blankenburg"
+                  },
+                  "assistsToDate": 1,
+                  "sweaterNumber": 77
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020606/ev326.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 376,
+              "strength": "ev",
+              "playerId": 8477940,
+              "firstName": {
+                "default": "Nikolaj"
+              },
+              "lastName": {
+                "default": "Ehlers"
+              },
+              "name": {
+                "default": "N. Ehlers"
+              },
+              "teamAbbrev": {
+                "default": "CAR"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8477940.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/nikolaj-ehlers-with-a-goal-vs-pittsburgh-penguins-6410208234112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nikolaj-ehlers-with-a-but-vs-les-penguins-de-pittsburgh-6410207268112",
+              "highlightClip": 6410208234112,
+              "highlightClipFr": 6410207268112,
+              "discreteClip": 6410208735112,
+              "discreteClipFr": 6410206788112,
+              "goalsToDate": 8,
+              "awayScore": 1,
+              "homeScore": 1,
+              "timeInPeriod": "17:54",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8480817,
+                  "firstName": {
+                    "default": "K'Andre"
+                  },
+                  "lastName": {
+                    "default": "Miller"
+                  },
+                  "name": {
+                    "default": "K. Miller"
+                  },
+                  "assistsToDate": 10,
+                  "sweaterNumber": 19
+                },
+                {
+                  "playerId": 8473533,
+                  "firstName": {
+                    "default": "Jordan"
+                  },
+                  "lastName": {
+                    "default": "Staal"
+                  },
+                  "name": {
+                    "default": "J. Staal"
+                  },
+                  "assistsToDate": 5,
+                  "sweaterNumber": 11
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020606/ev376.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
@@ -288,32 +438,79 @@
                 "sweaterNumber": 65
               },
               "descKey": "slashing"
+            },
+            {
+              "timeInPeriod": "02:00",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Hendrix"
+                },
+                "lastName": {
+                  "default": "Lapierre"
+                },
+                "sweaterNumber": 22
+              },
+              "teamAbbrev": {
+                "default": "PIT"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Sebastian"
+                },
+                "lastName": {
+                  "default": "Aho"
+                },
+                "sweaterNumber": 20
+              },
+              "descKey": "holding"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "03:27",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Tommy"
+                },
+                "lastName": {
+                  "default": "Novak"
+                },
+                "sweaterNumber": 18
+              },
+              "teamAbbrev": {
+                "default": "PIT"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Shayne"
+                },
+                "lastName": {
+                  "default": "Gostisbehere"
+                },
+                "sweaterNumber": 4
+              },
+              "descKey": "high-sticking"
             }
           ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "19:00",
-      "secondsRemaining": 1140,
-      "running": true,
+      "timeRemaining": "12:30",
+      "secondsRemaining": 750,
+      "running": false,
       "inIntermission": false
-    },
-    "situation": {
-      "homeTeam": {
-        "abbrev": "CAR",
-        "strength": 4
-      },
-      "awayTeam": {
-        "abbrev": "PIT",
-        "situationDescriptions": [
-          "PP"
-        ],
-        "strength": 5
-      },
-      "situationCode": "1541",
-      "timeRemaining": "01:23",
-      "secondsRemaining": 83
     }
   }
 }
