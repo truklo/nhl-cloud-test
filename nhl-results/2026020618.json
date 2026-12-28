@@ -1,7 +1,7 @@
 {
   "gameId": "2026020618",
-  "fetchedAt": "2026-12-28T02:32:34.367934+00:00",
-  "gameState": "LIVE",
+  "fetchedAt": "2026-12-28T03:36:00.330255+00:00",
+  "gameState": "CRIT",
   "landing": {
     "id": 2026020618,
     "season": 20262027,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-08:00",
     "venueTimezone": "America/Los_Angeles",
     "periodDescriptor": {
-      "number": 2,
+      "number": 3,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -53,7 +53,7 @@
         "sequenceNumber": 421
       }
     ],
-    "gameState": "LIVE",
+    "gameState": "CRIT",
     "gameScheduleState": "OK",
     "awayTeam": {
       "id": 21,
@@ -68,8 +68,8 @@
         "default": "Colorado",
         "fr": "du Colorado"
       },
-      "score": 1,
-      "sog": 24,
+      "score": 2,
+      "sog": 35,
       "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/COL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/col/20262027/col-radio.m3u8"
@@ -87,8 +87,8 @@
         "default": "Anaheim",
         "fr": "d'Anaheim"
       },
-      "score": 2,
-      "sog": 16,
+      "score": 3,
+      "sog": 24,
       "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/ana/20262027/ana-radio.m3u8"
@@ -103,24 +103,34 @@
         "awayTeam": {
           "forwards": [
             {
-              "playerId": 8480448,
+              "playerId": 8476455,
               "name": {
-                "default": "P. Kelly"
+                "default": "G. Landeskog"
               },
-              "sweaterNumber": 17,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8480448.png",
-              "totalSOI": 393
+              "sweaterNumber": 92,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8476455.png",
+              "totalSOI": 990
             },
             {
-              "playerId": 8478462,
+              "playerId": 8475754,
               "name": {
-                "default": "N. Roy"
+                "default": "B. Nelson"
               },
-              "sweaterNumber": 10,
+              "sweaterNumber": 11,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8478462.png",
-              "totalSOI": 360
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475754.png",
+              "totalSOI": 1004
+            },
+            {
+              "playerId": 8486171,
+              "name": {
+                "default": "T. Hughes"
+              },
+              "sweaterNumber": 13,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8486171.png",
+              "totalSOI": 807
             }
           ],
           "defensemen": [
@@ -132,7 +142,7 @@
               "sweaterNumber": 7,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8478038.png",
-              "totalSOI": 760
+              "totalSOI": 1350
             },
             {
               "playerId": 8480069,
@@ -142,7 +152,7 @@
               "sweaterNumber": 8,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8480069.png",
-              "totalSOI": 831
+              "totalSOI": 1398
             }
           ],
           "goalies": [
@@ -154,36 +164,13 @@
               "sweaterNumber": 41,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475809.png",
-              "totalSOI": 2003
+              "totalSOI": 3322
             }
           ],
-          "penaltyBox": [
-            {
-              "playerId": 8480039,
-              "name": {
-                "default": "M. Necas",
-                "cs": "M. Nečas",
-                "sk": "M. Nečas"
-              },
-              "sweaterNumber": 88,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8480039.png",
-              "secondsRemaining": 103
-            }
-          ]
+          "penaltyBox": []
         },
         "homeTeam": {
           "forwards": [
-            {
-              "playerId": 8484762,
-              "name": {
-                "default": "B. Sennecke"
-              },
-              "sweaterNumber": 45,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484762.png",
-              "totalSOI": 592
-            },
             {
               "playerId": 8484153,
               "name": {
@@ -192,17 +179,7 @@
               "sweaterNumber": 91,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484153.png",
-              "totalSOI": 629
-            },
-            {
-              "playerId": 8475798,
-              "name": {
-                "default": "M. Granlund"
-              },
-              "sweaterNumber": 64,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8475798.png",
-              "totalSOI": 539
+              "totalSOI": 1068
             },
             {
               "playerId": 8483445,
@@ -212,31 +189,53 @@
               "sweaterNumber": 61,
               "positionCode": "L",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8483445.png",
-              "totalSOI": 651
+              "totalSOI": 1146
+            },
+            {
+              "playerId": 8484201,
+              "name": {
+                "default": "N. Myatovic"
+              },
+              "sweaterNumber": 48,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484201.png",
+              "totalSOI": 710
             }
           ],
           "defensemen": [
             {
-              "playerId": 8481605,
+              "playerId": 8483482,
               "name": {
-                "default": "J. LaCombe"
+                "default": "T. Luneau"
               },
-              "sweaterNumber": 2,
+              "sweaterNumber": 67,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8481605.png",
-              "totalSOI": 759
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8483482.png",
+              "totalSOI": 1025
+            },
+            {
+              "playerId": 8484859,
+              "name": {
+                "default": "S. Solberg"
+              },
+              "sweaterNumber": 50,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484859.png",
+              "totalSOI": 1070
             }
           ],
           "goalies": [
             {
-              "playerId": 8478024,
+              "playerId": 8480843,
               "name": {
-                "default": "V. Husso"
+                "default": "L. Dostal",
+                "cs": "L. Dostál",
+                "sk": "L. Dostál"
               },
-              "sweaterNumber": 33,
+              "sweaterNumber": 1,
               "positionCode": "G",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8478024.png",
-              "totalSOI": 1988
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8480843.png",
+              "totalSOI": 975
             }
           ],
           "penaltyBox": []
@@ -431,6 +430,138 @@
               "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020618/ev389.json",
               "homeTeamDefendingSide": "right",
               "isHome": true
+            },
+            {
+              "situationCode": "1451",
+              "eventId": 706,
+              "strength": "sh",
+              "playerId": 8475754,
+              "firstName": {
+                "default": "Brock"
+              },
+              "lastName": {
+                "default": "Nelson"
+              },
+              "name": {
+                "default": "B. Nelson"
+              },
+              "teamAbbrev": {
+                "default": "COL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475754.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/col-ana-nelson-scores-shg-against-ville-husso-6410234481112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/col-ana-nelson-marque-un-but-en-i-n-contre-ville-husso-6410234176112",
+              "highlightClip": 6410234481112,
+              "highlightClipFr": 6410234176112,
+              "discreteClip": 6410232137112,
+              "discreteClipFr": 6410233209112,
+              "goalsToDate": 14,
+              "awayScore": 2,
+              "homeScore": 2,
+              "timeInPeriod": "17:33",
+              "shotType": "backhand",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8470613,
+                  "firstName": {
+                    "default": "Brent"
+                  },
+                  "lastName": {
+                    "default": "Burns"
+                  },
+                  "name": {
+                    "default": "B. Burns"
+                  },
+                  "assistsToDate": 10,
+                  "sweaterNumber": 84
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020618/ev706.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 757,
+              "strength": "ev",
+              "playerId": 8484153,
+              "firstName": {
+                "default": "Leo"
+              },
+              "lastName": {
+                "default": "Carlsson"
+              },
+              "name": {
+                "default": "L. Carlsson"
+              },
+              "teamAbbrev": {
+                "default": "ANA"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484153.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/col-ana-carlsson-scores-goal-against-scott-wedgewood-6410234586112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/col-ana-carlsson-marque-un-but-contre-scott-wedgewood-6410233020112",
+              "highlightClip": 6410234586112,
+              "highlightClipFr": 6410233020112,
+              "discreteClip": 6410233410112,
+              "discreteClipFr": 6410234496112,
+              "goalsToDate": 12,
+              "awayScore": 2,
+              "homeScore": 3,
+              "leadingTeamAbbrev": {
+                "default": "ANA"
+              },
+              "timeInPeriod": "01:13",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8481563,
+                  "firstName": {
+                    "default": "Drew"
+                  },
+                  "lastName": {
+                    "default": "Helleson"
+                  },
+                  "name": {
+                    "default": "D. Helleson"
+                  },
+                  "assistsToDate": 8,
+                  "sweaterNumber": 14
+                },
+                {
+                  "playerId": 8483490,
+                  "firstName": {
+                    "default": "Pavel"
+                  },
+                  "lastName": {
+                    "default": "Mintyukov",
+                    "cs": "Mintjukov",
+                    "fi": "Mintjukov",
+                    "sk": "Mintjukov"
+                  },
+                  "name": {
+                    "default": "P. Mintyukov",
+                    "cs": "P. Mintjukov",
+                    "fi": "P. Mintjukov",
+                    "sk": "P. Mintjukov"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 98
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020618/ev757.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
             }
           ]
         }
@@ -579,33 +710,61 @@
               "teamAbbrev": {
                 "default": "COL"
               },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Stian"
+                },
+                "lastName": {
+                  "default": "Solberg"
+                },
+                "sweaterNumber": 50
+              },
               "descKey": "tripping"
+            },
+            {
+              "timeInPeriod": "16:27",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Nazem"
+                },
+                "lastName": {
+                  "default": "Kadri"
+                },
+                "sweaterNumber": 91
+              },
+              "teamAbbrev": {
+                "default": "COL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Sam"
+                },
+                "lastName": {
+                  "default": "Colangelo"
+                },
+                "sweaterNumber": 12
+              },
+              "descKey": "holding"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": []
         }
       ]
     },
     "clock": {
-      "timeRemaining": "06:20",
-      "secondsRemaining": 380,
+      "timeRemaining": "03:45",
+      "secondsRemaining": 225,
       "running": true,
       "inIntermission": false
-    },
-    "situation": {
-      "homeTeam": {
-        "abbrev": "ANA",
-        "situationDescriptions": [
-          "PP"
-        ],
-        "strength": 5
-      },
-      "awayTeam": {
-        "abbrev": "COL",
-        "strength": 4
-      },
-      "situationCode": "1451",
-      "timeRemaining": "01:43",
-      "secondsRemaining": 103
     }
   }
 }
