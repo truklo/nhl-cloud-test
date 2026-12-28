@@ -1,6 +1,6 @@
 {
   "gameId": "2026020633",
-  "fetchedAt": "2026-12-28T15:28:57.125059+00:00",
+  "fetchedAt": "2026-12-28T16:31:51.579750+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020633,
@@ -729,30 +729,6 @@
             "powerPlayGoals": 0,
             "blockedShots": 39,
             "hits": 51
-          },
-          {
-            "playerId": 8477573,
-            "teamId": 19,
-            "sweaterNumber": 26,
-            "name": {
-              "default": "N. Walker"
-            },
-            "position": "L",
-            "gamesPlayed": 2,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plusMinus": -2,
-            "pim": 0,
-            "avgPoints": 0.0,
-            "avgTimeOnIce": "10:03",
-            "gameWinningGoals": 0,
-            "shots": 0,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 0.285714,
-            "powerPlayGoals": 0,
-            "blockedShots": 3,
-            "hits": 9
           },
           {
             "playerId": 8476967,

@@ -1,6 +1,6 @@
 {
   "gameId": "2026020625",
-  "fetchedAt": "2026-12-28T15:28:56.444810+00:00",
+  "fetchedAt": "2026-12-28T16:31:50.864574+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020625,
@@ -1012,6 +1012,15 @@
             "powerPlayGoals": 0,
             "blockedShots": 62,
             "hits": 59
+          },
+          {
+            "playerId": 8480851,
+            "teamId": 23,
+            "sweaterNumber": 44,
+            "name": {
+              "default": "A. Thomas"
+            },
+            "position": "C"
           },
           {
             "playerId": 8481032,
