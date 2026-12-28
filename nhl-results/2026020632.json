@@ -1,6 +1,6 @@
 {
   "gameId": "2026020632",
-  "fetchedAt": "2026-12-28T18:24:48.544887+00:00",
+  "fetchedAt": "2026-12-28T19:30:50.676864+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020632,
@@ -1003,6 +1003,15 @@
             "powerPlayGoals": 0,
             "blockedShots": 19,
             "hits": 48
+          },
+          {
+            "playerId": 8480825,
+            "teamId": 28,
+            "sweaterNumber": 54,
+            "name": {
+              "default": "P. Giles"
+            },
+            "position": "R"
           },
           {
             "playerId": 8478136,
