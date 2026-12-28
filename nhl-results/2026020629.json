@@ -1,6 +1,6 @@
 {
   "gameId": "2026020629",
-  "fetchedAt": "2026-12-28T17:28:46.447668+00:00",
+  "fetchedAt": "2026-12-28T18:24:48.312539+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020629,
@@ -894,15 +894,6 @@
             "hits": 9
           },
           {
-            "playerId": 8483669,
-            "teamId": 3,
-            "sweaterNumber": 38,
-            "name": {
-              "default": "A. Sykora"
-            },
-            "position": "L"
-          },
-          {
             "playerId": 8483679,
             "teamId": 17,
             "sweaterNumber": 42,
@@ -1043,7 +1034,7 @@
             "shootingPctg": 0.012195,
             "faceoffWinningPctg": 0.0,
             "powerPlayGoals": 0,
-            "blockedShots": 102,
+            "blockedShots": 101,
             "hits": 51
           },
           {

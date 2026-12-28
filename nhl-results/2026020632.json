@@ -1,6 +1,6 @@
 {
   "gameId": "2026020632",
-  "fetchedAt": "2026-12-28T17:28:47.805022+00:00",
+  "fetchedAt": "2026-12-28T18:24:48.544887+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020632,
@@ -251,7 +251,7 @@
           "teamTotals": {
             "record": "20-18-3",
             "gaa": 3.634146,
-            "savePctg": 0.879254,
+            "savePctg": 0.879352,
             "shutouts": 0,
             "gamesPlayed": 41
           },
@@ -1476,12 +1476,12 @@
             "wins": 10,
             "losses": 6,
             "otLosses": 1,
-            "shotsAgainst": 491,
+            "shotsAgainst": 492,
             "goalsAgainst": 56,
             "goalsAgainstAvg": 3.366284,
-            "savePctg": 0.885947,
+            "savePctg": 0.886179,
             "shutouts": 0,
-            "saves": 435,
+            "saves": 436,
             "toi": "998:08"
           }
         ]
