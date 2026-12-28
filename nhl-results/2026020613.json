@@ -1,6 +1,6 @@
 {
   "gameId": "2026020613",
-  "fetchedAt": "2026-12-27T23:42:34.065662+00:00",
+  "fetchedAt": "2026-12-28T00:15:44.746352+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020613,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-05:00",
     "venueTimezone": "US/Eastern",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -62,7 +62,7 @@
         "fr": "d'Edmonton"
       },
       "score": 1,
-      "sog": 7,
+      "sog": 15,
       "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/EDM_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/edm/20262027/edm-radio.m3u8"
@@ -81,7 +81,7 @@
         "fr": "de Columbus"
       },
       "score": 1,
-      "sog": 12,
+      "sog": 13,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/cbj/20262027/cbj-radio.m3u8"
@@ -96,56 +96,56 @@
         "awayTeam": {
           "forwards": [
             {
-              "playerId": 8477934,
+              "playerId": 8482703,
               "name": {
-                "default": "L. Draisaitl"
+                "default": "C. Dach"
               },
-              "sweaterNumber": 29,
+              "sweaterNumber": 34,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8477934.png",
-              "totalSOI": 347
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482703.png",
+              "totalSOI": 437
             },
             {
-              "playerId": 8478402,
+              "playerId": 8476454,
               "name": {
-                "default": "C. McDavid"
+                "default": "R. Nugent-Hopkins"
               },
-              "sweaterNumber": 97,
+              "sweaterNumber": 93,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8478402.png",
-              "totalSOI": 405
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8476454.png",
+              "totalSOI": 414
             },
             {
-              "playerId": 8481617,
+              "playerId": 8478472,
               "name": {
-                "default": "V. Podkolzin"
+                "default": "M. Joseph"
               },
-              "sweaterNumber": 92,
+              "sweaterNumber": 21,
               "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8481617.png",
-              "totalSOI": 321
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8478472.png",
+              "totalSOI": 447
+            },
+            {
+              "playerId": 8477953,
+              "name": {
+                "default": "K. Kapanen"
+              },
+              "sweaterNumber": 42,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8477953.png",
+              "totalSOI": 455
             }
           ],
           "defensemen": [
             {
-              "playerId": 8475218,
+              "playerId": 8478854,
               "name": {
-                "default": "M. Ekholm"
+                "default": "R. Shea"
               },
-              "sweaterNumber": 14,
+              "sweaterNumber": 6,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8475218.png",
-              "totalSOI": 419
-            },
-            {
-              "playerId": 8480803,
-              "name": {
-                "default": "E. Bouchard"
-              },
-              "sweaterNumber": 2,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8480803.png",
-              "totalSOI": 345
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8478854.png",
+              "totalSOI": 652
             }
           ],
           "goalies": [
@@ -157,7 +157,7 @@
               "sweaterNumber": 27,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482221.png",
-              "totalSOI": 1120
+              "totalSOI": 1823
             }
           ],
           "penaltyBox": []
@@ -165,59 +165,60 @@
         "homeTeam": {
           "forwards": [
             {
-              "playerId": 8477501,
+              "playerId": 8482660,
               "name": {
-                "default": "V. Nichushkin",
-                "cs": "V. Ničuškin",
-                "fi": "V. Nitshushkin",
-                "sk": "V. Ničuškin"
+                "default": "K. Johnson"
               },
-              "sweaterNumber": 43,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8477501.png",
-              "totalSOI": 399
+              "sweaterNumber": 91,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482660.png",
+              "totalSOI": 469
             },
             {
-              "playerId": 8475745,
+              "playerId": 8480806,
               "name": {
-                "default": "C. Coyle"
+                "default": "I. Lundestrom",
+                "cs": "I. Lundeström",
+                "fi": "I. Lundeström",
+                "sk": "I. Lundeström",
+                "sv": "I. Lundeström"
               },
-              "sweaterNumber": 3,
+              "sweaterNumber": 21,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475745.png",
-              "totalSOI": 332
-            },
-            {
-              "playerId": 8477497,
-              "name": {
-                "default": "S. Monahan"
-              },
-              "sweaterNumber": 23,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8477497.png",
-              "totalSOI": 367
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8480806.png",
+              "totalSOI": 450
             }
           ],
           "defensemen": [
             {
-              "playerId": 8476923,
+              "playerId": 8479371,
               "name": {
-                "default": "D. Severson"
+                "default": "D. Fabbro"
               },
-              "sweaterNumber": 78,
+              "sweaterNumber": 15,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8476923.png",
-              "totalSOI": 380
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8479371.png",
+              "totalSOI": 399
             },
             {
-              "playerId": 8478460,
+              "playerId": 8475790,
               "name": {
-                "default": "Z. Werenski"
+                "default": "E. Gudbranson"
               },
-              "sweaterNumber": 8,
+              "sweaterNumber": 44,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478460.png",
-              "totalSOI": 355
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475790.png",
+              "totalSOI": 375
+            },
+            {
+              "playerId": 8478500,
+              "name": {
+                "default": "I. Provorov"
+              },
+              "sweaterNumber": 9,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478500.png",
+              "totalSOI": 748
             }
           ],
           "goalies": [
@@ -229,7 +230,7 @@
               "sweaterNumber": 33,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475660.png",
-              "totalSOI": 1120
+              "totalSOI": 1823
             }
           ],
           "penaltyBox": []
@@ -331,6 +332,12 @@
                 "default": "CBJ"
               },
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482720.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/edm-cbj-knies-scores-ppg-against-devon-levi-6410227378112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/edm-cbj-knies-marque-un-but-en-a-n-contre-devon-levi-6410226679112",
+              "highlightClip": 6410227378112,
+              "highlightClipFr": 6410226679112,
+              "discreteClip": 6410226677112,
+              "discreteClipFr": 6410227082112,
               "goalsToDate": 12,
               "awayScore": 1,
               "homeScore": 1,
@@ -372,6 +379,14 @@
               "isHome": true
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": []
         }
       ],
       "threeStars": [],
@@ -438,13 +453,21 @@
               "descKey": "high-sticking"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": []
         }
       ]
     },
     "clock": {
-      "timeRemaining": "00:23",
-      "secondsRemaining": 23,
-      "running": true,
+      "timeRemaining": "09:37",
+      "secondsRemaining": 577,
+      "running": false,
       "inIntermission": false
     }
   }
