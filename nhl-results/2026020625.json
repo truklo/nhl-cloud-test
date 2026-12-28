@@ -1,6 +1,6 @@
 {
   "gameId": "2026020625",
-  "fetchedAt": "2026-12-28T16:31:50.864574+00:00",
+  "fetchedAt": "2026-12-28T17:28:44.634970+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020625,
@@ -510,30 +510,6 @@
             "hits": 34
           },
           {
-            "playerId": 8484798,
-            "teamId": 23,
-            "sweaterNumber": 8,
-            "name": {
-              "default": "Z. Buium"
-            },
-            "position": "D",
-            "gamesPlayed": 29,
-            "goals": 3,
-            "assists": 7,
-            "points": 10,
-            "plusMinus": -9,
-            "pim": 8,
-            "avgPoints": 0.34,
-            "avgTimeOnIce": "22:09",
-            "gameWinningGoals": 0,
-            "shots": 26,
-            "shootingPctg": 0.115385,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 28,
-            "hits": 9
-          },
-          {
             "playerId": 8474563,
             "teamId": 26,
             "sweaterNumber": 8,
@@ -556,6 +532,30 @@
             "powerPlayGoals": 0,
             "blockedShots": 54,
             "hits": 50
+          },
+          {
+            "playerId": 8484798,
+            "teamId": 23,
+            "sweaterNumber": 8,
+            "name": {
+              "default": "Z. Buium"
+            },
+            "position": "D",
+            "gamesPlayed": 29,
+            "goals": 3,
+            "assists": 7,
+            "points": 10,
+            "plusMinus": -9,
+            "pim": 8,
+            "avgPoints": 0.34,
+            "avgTimeOnIce": "22:09",
+            "gameWinningGoals": 0,
+            "shots": 26,
+            "shootingPctg": 0.115385,
+            "faceoffWinningPctg": 0.0,
+            "powerPlayGoals": 0,
+            "blockedShots": 28,
+            "hits": 9
           },
           {
             "playerId": 8477960,
@@ -990,6 +990,15 @@
             "hits": 43
           },
           {
+            "playerId": 8480851,
+            "teamId": 23,
+            "sweaterNumber": 44,
+            "name": {
+              "default": "A. Thomas"
+            },
+            "position": "C"
+          },
+          {
             "playerId": 8479998,
             "teamId": 26,
             "sweaterNumber": 44,
@@ -1014,13 +1023,28 @@
             "hits": 59
           },
           {
-            "playerId": 8480851,
-            "teamId": 23,
-            "sweaterNumber": 44,
+            "playerId": 8481732,
+            "teamId": 26,
+            "sweaterNumber": 47,
             "name": {
-              "default": "A. Thomas"
+              "default": "A. Lee"
             },
-            "position": "C"
+            "position": "L",
+            "gamesPlayed": 34,
+            "goals": 5,
+            "assists": 4,
+            "points": 9,
+            "plusMinus": 1,
+            "pim": 11,
+            "avgPoints": 0.26,
+            "avgTimeOnIce": "10:53",
+            "gameWinningGoals": 1,
+            "shots": 30,
+            "shootingPctg": 0.166667,
+            "faceoffWinningPctg": 0.2,
+            "powerPlayGoals": 0,
+            "blockedShots": 15,
+            "hits": 60
           },
           {
             "playerId": 8481032,
@@ -1045,30 +1069,6 @@
             "powerPlayGoals": 1,
             "blockedShots": 6,
             "hits": 123
-          },
-          {
-            "playerId": 8481732,
-            "teamId": 26,
-            "sweaterNumber": 47,
-            "name": {
-              "default": "A. Lee"
-            },
-            "position": "L",
-            "gamesPlayed": 34,
-            "goals": 5,
-            "assists": 4,
-            "points": 9,
-            "plusMinus": 1,
-            "pim": 11,
-            "avgPoints": 0.26,
-            "avgTimeOnIce": "10:53",
-            "gameWinningGoals": 1,
-            "shots": 30,
-            "shootingPctg": 0.166667,
-            "faceoffWinningPctg": 0.2,
-            "powerPlayGoals": 0,
-            "blockedShots": 15,
-            "hits": 60
           },
           {
             "playerId": 8480075,
@@ -1294,6 +1294,15 @@
             "powerPlayGoals": 0,
             "blockedShots": 11,
             "hits": 6
+          },
+          {
+            "playerId": 8482922,
+            "teamId": 26,
+            "sweaterNumber": 78,
+            "name": {
+              "default": "K. Kirsanov"
+            },
+            "position": "D"
           },
           {
             "playerId": 8482726,
