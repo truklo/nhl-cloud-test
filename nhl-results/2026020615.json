@@ -1,7 +1,7 @@
 {
   "gameId": "2026020615",
-  "fetchedAt": "2026-12-28T01:29:58.076484+00:00",
-  "gameState": "LIVE",
+  "fetchedAt": "2026-12-28T02:32:34.301992+00:00",
+  "gameState": "CRIT",
   "landing": {
     "id": 2026020615,
     "season": 20262027,
@@ -20,7 +20,7 @@
     "venueUTCOffset": "-05:00",
     "venueTimezone": "America/Montreal",
     "periodDescriptor": {
-      "number": 2,
+      "number": 3,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -47,7 +47,7 @@
         "sequenceNumber": 331
       }
     ],
-    "gameState": "LIVE",
+    "gameState": "CRIT",
     "gameScheduleState": "OK",
     "awayTeam": {
       "id": 25,
@@ -63,7 +63,7 @@
         "fr": "de Dallas"
       },
       "score": 2,
-      "sog": 13,
+      "sog": 17,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/dal/20262027/dal-radio.m3u8"
@@ -81,8 +81,8 @@
         "default": "Montréal",
         "fr": "de Montréal"
       },
-      "score": 1,
-      "sog": 13,
+      "score": 2,
+      "sog": 26,
       "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/mtl/20262027/mtl-radio.m3u8",
@@ -98,56 +98,56 @@
         "awayTeam": {
           "forwards": [
             {
-              "playerId": 8473994,
+              "playerId": 8476278,
               "name": {
-                "default": "J. Benn"
+                "default": "C. Blackwell"
               },
-              "sweaterNumber": 14,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8473994.png",
-              "totalSOI": 596
-            },
-            {
-              "playerId": 8481641,
-              "name": {
-                "default": "J. Kiviranta"
-              },
-              "sweaterNumber": 22,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8481641.png",
-              "totalSOI": 490
-            },
-            {
-              "playerId": 8482740,
-              "name": {
-                "default": "W. Johnston"
-              },
-              "sweaterNumber": 53,
+              "sweaterNumber": 15,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8482740.png",
-              "totalSOI": 697
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8476278.png",
+              "totalSOI": 614
+            },
+            {
+              "playerId": 8480840,
+              "name": {
+                "default": "O. Bäck"
+              },
+              "sweaterNumber": 10,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480840.png",
+              "totalSOI": 863
+            },
+            {
+              "playerId": 8479351,
+              "name": {
+                "default": "S. Steel"
+              },
+              "sweaterNumber": 18,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8479351.png",
+              "totalSOI": 987
             }
           ],
           "defensemen": [
             {
-              "playerId": 8478476,
+              "playerId": 8481581,
               "name": {
-                "default": "K. Capobianco"
+                "default": "T. Harley"
               },
-              "sweaterNumber": 20,
+              "sweaterNumber": 55,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8478476.png",
-              "totalSOI": 246
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8481581.png",
+              "totalSOI": 1214
             },
             {
-              "playerId": 8480878,
+              "playerId": 8474574,
               "name": {
-                "default": "N. Lundkvist"
+                "default": "T. Myers"
               },
-              "sweaterNumber": 5,
+              "sweaterNumber": 57,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480878.png",
-              "totalSOI": 569
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8474574.png",
+              "totalSOI": 843
             }
           ],
           "goalies": [
@@ -159,7 +159,7 @@
               "sweaterNumber": 29,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8479979.png",
-              "totalSOI": 1963
+              "totalSOI": 3465
             }
           ],
           "penaltyBox": []
@@ -174,7 +174,7 @@
               "sweaterNumber": 24,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8476479.png",
-              "totalSOI": 381
+              "totalSOI": 820
             },
             {
               "playerId": 8482775,
@@ -184,7 +184,7 @@
               "sweaterNumber": 91,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482775.png",
-              "totalSOI": 531
+              "totalSOI": 1045
             },
             {
               "playerId": 8480074,
@@ -194,7 +194,7 @@
               "sweaterNumber": 85,
               "positionCode": "L",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8480074.png",
-              "totalSOI": 560
+              "totalSOI": 1058
             }
           ],
           "defensemen": [
@@ -206,17 +206,17 @@
               "sweaterNumber": 45,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8478851.png",
-              "totalSOI": 490
+              "totalSOI": 1002
             },
             {
-              "playerId": 8482964,
+              "playerId": 8476875,
               "name": {
-                "default": "A. Xhekaj"
+                "default": "M. Matheson"
               },
-              "sweaterNumber": 72,
+              "sweaterNumber": 8,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482964.png",
-              "totalSOI": 473
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8476875.png",
+              "totalSOI": 1292
             }
           ],
           "goalies": [
@@ -228,7 +228,7 @@
               "sweaterNumber": 32,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8484170.png",
-              "totalSOI": 1963
+              "totalSOI": 3465
             }
           ],
           "penaltyBox": []
@@ -451,6 +451,79 @@
               "isHome": false
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 729,
+              "strength": "ev",
+              "playerId": 8476981,
+              "firstName": {
+                "default": "Josh"
+              },
+              "lastName": {
+                "default": "Anderson"
+              },
+              "name": {
+                "default": "J. Anderson"
+              },
+              "teamAbbrev": {
+                "default": "MTL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8476981.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/dal-mtl-anderson-scores-goal-against-jake-oettinger-6410232691112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/dal-mtl-anderson-marque-un-but-contre-jake-oettinger-6410232601112",
+              "highlightClip": 6410232691112,
+              "highlightClipFr": 6410232601112,
+              "discreteClip": 6410232868112,
+              "discreteClipFr": 6410232112112,
+              "goalsToDate": 9,
+              "awayScore": 2,
+              "homeScore": 2,
+              "timeInPeriod": "06:02",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8478851,
+                  "firstName": {
+                    "default": "Alexandre"
+                  },
+                  "lastName": {
+                    "default": "Carrier"
+                  },
+                  "name": {
+                    "default": "A. Carrier"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 45
+                },
+                {
+                  "playerId": 8476479,
+                  "firstName": {
+                    "default": "Phillip"
+                  },
+                  "lastName": {
+                    "default": "Danault"
+                  },
+                  "name": {
+                    "default": "P. Danault"
+                  },
+                  "assistsToDate": 7,
+                  "sweaterNumber": 24
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020615/ev729.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -569,13 +642,104 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "penalties": []
+          "penalties": [
+            {
+              "timeInPeriod": "14:20",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Arttu"
+                },
+                "lastName": {
+                  "default": "Hyry"
+                },
+                "sweaterNumber": 25
+              },
+              "teamAbbrev": {
+                "default": "DAL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Oliver"
+                },
+                "lastName": {
+                  "default": "Kapanen"
+                },
+                "sweaterNumber": 91
+              },
+              "descKey": "holding"
+            },
+            {
+              "timeInPeriod": "16:54",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Mike"
+                },
+                "lastName": {
+                  "default": "Matheson"
+                },
+                "sweaterNumber": 8
+              },
+              "teamAbbrev": {
+                "default": "MTL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Arttu"
+                },
+                "lastName": {
+                  "default": "Hyry"
+                },
+                "sweaterNumber": 25
+              },
+              "descKey": "interference"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "02:41",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Lian"
+                },
+                "lastName": {
+                  "default": "Bichsel"
+                },
+                "sweaterNumber": 6
+              },
+              "teamAbbrev": {
+                "default": "DAL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Brett"
+                },
+                "lastName": {
+                  "default": "Berard"
+                },
+                "sweaterNumber": 37
+              },
+              "descKey": "interference"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "06:18",
-      "secondsRemaining": 378,
+      "timeRemaining": "01:19",
+      "secondsRemaining": 79,
       "running": true,
       "inIntermission": false
     }
