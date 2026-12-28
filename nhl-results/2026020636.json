@@ -1,6 +1,6 @@
 {
   "gameId": "2026020636",
-  "fetchedAt": "2026-12-28T20:20:30.918055+00:00",
+  "fetchedAt": "2026-12-28T21:20:08.471811+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020636,
@@ -1442,6 +1442,25 @@
         "contextLabel": "regular_season",
         "contextSeason": 20262027,
         "goalies": [
+          {
+            "playerId": 8476316,
+            "teamId": 24,
+            "sweaterNumber": 31,
+            "name": {
+              "default": "L. Brossoit"
+            },
+            "gamesPlayed": 8,
+            "wins": 5,
+            "losses": 2,
+            "otLosses": 1,
+            "shotsAgainst": 200,
+            "goalsAgainst": 26,
+            "goalsAgainstAvg": 3.284441,
+            "savePctg": 0.87,
+            "shutouts": 1,
+            "saves": 174,
+            "toi": "474:58"
+          },
           {
             "playerId": 8480843,
             "teamId": 24,

@@ -1,6 +1,6 @@
 {
   "gameId": "2026020632",
-  "fetchedAt": "2026-12-28T20:20:30.721189+00:00",
+  "fetchedAt": "2026-12-28T21:20:08.150037+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020632,
@@ -1354,30 +1354,6 @@
             "powerPlayGoals": 4,
             "blockedShots": 23,
             "hits": 9
-          },
-          {
-            "playerId": 8484994,
-            "teamId": 28,
-            "sweaterNumber": 92,
-            "name": {
-              "default": "I. Chernyshov"
-            },
-            "position": "L",
-            "gamesPlayed": 11,
-            "goals": 2,
-            "assists": 2,
-            "points": 4,
-            "plusMinus": 1,
-            "pim": 2,
-            "avgPoints": 0.36,
-            "avgTimeOnIce": "13:34",
-            "gameWinningGoals": 1,
-            "shots": 12,
-            "shootingPctg": 0.166667,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 7,
-            "hits": 6
           },
           {
             "playerId": 8481167,
