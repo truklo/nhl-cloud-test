@@ -1,6 +1,6 @@
 {
   "gameId": "2026020629",
-  "fetchedAt": "2026-12-29T20:54:25.660617+00:00",
+  "fetchedAt": "2026-12-29T21:51:51.876756+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020629,
@@ -1156,6 +1156,15 @@
             "powerPlayGoals": 0,
             "blockedShots": 33,
             "hits": 20
+          },
+          {
+            "playerId": 8483459,
+            "teamId": 17,
+            "sweaterNumber": 70,
+            "name": {
+              "default": "D. James"
+            },
+            "position": "L"
           },
           {
             "playerId": 8480802,
