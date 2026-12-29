@@ -1,6 +1,6 @@
 {
   "gameId": "2026020626",
-  "fetchedAt": "2026-12-29T15:58:05.279469+00:00",
+  "fetchedAt": "2026-12-29T16:58:55.430214+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020626,
@@ -861,6 +861,30 @@
             "hits": 5
           },
           {
+            "playerId": 8483686,
+            "teamId": 8,
+            "sweaterNumber": 42,
+            "name": {
+              "default": "A. Engstrom"
+            },
+            "position": "D",
+            "gamesPlayed": 25,
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
+            "plusMinus": 7,
+            "pim": 6,
+            "avgPoints": 0.08,
+            "avgTimeOnIce": "12:33",
+            "gameWinningGoals": 0,
+            "shots": 18,
+            "shootingPctg": 0.055556,
+            "faceoffWinningPctg": 0.0,
+            "powerPlayGoals": 0,
+            "blockedShots": 12,
+            "hits": 8
+          },
+          {
             "playerId": 8477501,
             "teamId": 29,
             "sweaterNumber": 43,
@@ -1006,6 +1030,30 @@
             "powerPlayGoals": 0,
             "blockedShots": 17,
             "hits": 50
+          },
+          {
+            "playerId": 8484403,
+            "teamId": 8,
+            "sweaterNumber": 63,
+            "name": {
+              "default": "F. Xhekaj"
+            },
+            "position": "L",
+            "gamesPlayed": 18,
+            "goals": 2,
+            "assists": 2,
+            "points": 4,
+            "plusMinus": 0,
+            "pim": 51,
+            "avgPoints": 0.22,
+            "avgTimeOnIce": "7:53",
+            "gameWinningGoals": 0,
+            "shots": 22,
+            "shootingPctg": 0.090909,
+            "faceoffWinningPctg": 0.409091,
+            "powerPlayGoals": 0,
+            "blockedShots": 6,
+            "hits": 63
           },
           {
             "playerId": 8484220,
