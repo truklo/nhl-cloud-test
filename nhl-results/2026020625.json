@@ -1,7 +1,7 @@
 {
   "gameId": "2026020625",
-  "fetchedAt": "2026-12-29T02:57:21.838987+00:00",
-  "gameState": "LIVE",
+  "fetchedAt": "2026-12-29T05:07:05.017752+00:00",
+  "gameState": "CRIT",
   "landing": {
     "id": 2026020625,
     "season": 20262027,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-07:00",
     "venueTimezone": "America/Vancouver",
     "periodDescriptor": {
-      "number": 1,
+      "number": 3,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -39,7 +39,7 @@
         "sequenceNumber": 202
       }
     ],
-    "gameState": "LIVE",
+    "gameState": "CRIT",
     "gameScheduleState": "OK",
     "awayTeam": {
       "id": 26,
@@ -54,8 +54,8 @@
         "default": "Los Angeles",
         "fr": "de Los Angeles"
       },
-      "score": 1,
-      "sog": 4,
+      "score": 3,
+      "sog": 27,
       "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/lak/20262027/lak-radio.m3u8"
@@ -73,8 +73,8 @@
         "default": "Vancouver",
         "fr": "de Vancouver"
       },
-      "score": 0,
-      "sog": 1,
+      "score": 2,
+      "sog": 17,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/van/20262027/van-radio.m3u8"
@@ -96,7 +96,7 @@
               "sweaterNumber": 22,
               "positionCode": "L",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8477942.png",
-              "totalSOI": 93
+              "totalSOI": 818
             },
             {
               "playerId": 8482124,
@@ -106,7 +106,7 @@
               "sweaterNumber": 55,
               "positionCode": "R",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482124.png",
-              "totalSOI": 97
+              "totalSOI": 1074
             },
             {
               "playerId": 8475692,
@@ -116,29 +116,29 @@
               "sweaterNumber": 36,
               "positionCode": "R",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8475692.png",
-              "totalSOI": 96
+              "totalSOI": 838
             }
           ],
           "defensemen": [
             {
-              "playerId": 8476979,
+              "playerId": 8475208,
               "name": {
-                "default": "E. Gustafsson"
+                "default": "B. Dumoulin"
               },
-              "sweaterNumber": 64,
+              "sweaterNumber": 2,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476979.png",
-              "totalSOI": 150
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8475208.png",
+              "totalSOI": 946
             },
             {
-              "playerId": 8482730,
+              "playerId": 8476879,
               "name": {
-                "default": "B. Clarke"
+                "default": "C. Ceci"
               },
-              "sweaterNumber": 92,
+              "sweaterNumber": 5,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482730.png",
-              "totalSOI": 156
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476879.png",
+              "totalSOI": 1002
             }
           ],
           "goalies": [
@@ -150,7 +150,7 @@
               "sweaterNumber": 31,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476341.png",
-              "totalSOI": 428
+              "totalSOI": 3304
             }
           ],
           "penaltyBox": []
@@ -158,60 +158,56 @@
         "homeTeam": {
           "forwards": [
             {
-              "playerId": 8478444,
+              "playerId": 8481024,
               "name": {
-                "default": "B. Boeser"
+                "default": "L. Karlsson"
               },
-              "sweaterNumber": 6,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8478444.png",
-              "totalSOI": 66
-            },
-            {
-              "playerId": 8482079,
-              "name": {
-                "default": "M. Rossi"
-              },
-              "sweaterNumber": 23,
+              "sweaterNumber": 94,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8482079.png",
-              "totalSOI": 61
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8481024.png",
+              "totalSOI": 865
             },
             {
-              "playerId": 8483499,
+              "playerId": 8484406,
               "name": {
-                "default": "L. Ohgren",
-                "cs": "L. Öhgren",
-                "fi": "L. Öhgren",
-                "sk": "L. Öhgren",
-                "sv": "L. Öhgren"
+                "default": "T. Mueller"
               },
-              "sweaterNumber": 92,
+              "sweaterNumber": 39,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8484406.png",
+              "totalSOI": 982
+            },
+            {
+              "playerId": 8482055,
+              "name": {
+                "default": "D. O'Connor"
+              },
+              "sweaterNumber": 18,
               "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483499.png",
-              "totalSOI": 79
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8482055.png",
+              "totalSOI": 825
             }
           ],
           "defensemen": [
             {
-              "playerId": 8479425,
+              "playerId": 8484240,
               "name": {
-                "default": "F. Hronek"
+                "default": "T. Willander"
               },
-              "sweaterNumber": 17,
+              "sweaterNumber": 5,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8479425.png",
-              "totalSOI": 181
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8484240.png",
+              "totalSOI": 1003
             },
             {
-              "playerId": 8483678,
+              "playerId": 8483467,
               "name": {
-                "default": "E. Pettersson"
+                "default": "K. Kudryavtsev"
               },
-              "sweaterNumber": 25,
+              "sweaterNumber": 59,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483678.png",
-              "totalSOI": 186
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483467.png",
+              "totalSOI": 834
             }
           ],
           "goalies": [
@@ -223,7 +219,7 @@
               "sweaterNumber": 32,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480947.png",
-              "totalSOI": 428
+              "totalSOI": 3304
             }
           ],
           "penaltyBox": []
@@ -257,6 +253,12 @@
                 "default": "LAK"
               },
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/lak-van-panarin-scores-goal-against-kevin-lankinen-6410265562112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/lak-van-panarin-marque-un-but-contre-kevin-lankinen-6410265561112",
+              "highlightClip": 6410265562112,
+              "highlightClipFr": 6410265561112,
+              "discreteClip": 6410266718112,
+              "discreteClipFr": 6410267300112,
               "goalsToDate": 15,
               "awayScore": 1,
               "homeScore": 0,
@@ -299,6 +301,279 @@
               "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020625/ev93.json",
               "homeTeamDefendingSide": "right",
               "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 154,
+              "strength": "ev",
+              "playerId": 8483499,
+              "firstName": {
+                "default": "Liam"
+              },
+              "lastName": {
+                "default": "Ohgren",
+                "cs": "Öhgren",
+                "fi": "Öhgren",
+                "sk": "Öhgren",
+                "sv": "Öhgren"
+              },
+              "name": {
+                "default": "L. Ohgren",
+                "cs": "L. Öhgren",
+                "fi": "L. Öhgren",
+                "sk": "L. Öhgren",
+                "sv": "L. Öhgren"
+              },
+              "teamAbbrev": {
+                "default": "VAN"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483499.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/lak-van-ohgren-scores-goal-against-anton-forsberg-6410266046112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/lak-van-ohgren-marque-un-but-contre-anton-forsberg-6410267308112",
+              "highlightClip": 6410266046112,
+              "highlightClipFr": 6410267308112,
+              "discreteClip": 6410266045112,
+              "discreteClipFr": 6410267501112,
+              "goalsToDate": 10,
+              "awayScore": 1,
+              "homeScore": 1,
+              "timeInPeriod": "07:32",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8478444,
+                  "firstName": {
+                    "default": "Brock"
+                  },
+                  "lastName": {
+                    "default": "Boeser"
+                  },
+                  "name": {
+                    "default": "B. Boeser"
+                  },
+                  "assistsToDate": 24,
+                  "sweaterNumber": 6
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020625/ev154.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 373,
+              "strength": "ev",
+              "playerId": 8482055,
+              "firstName": {
+                "default": "Drew"
+              },
+              "lastName": {
+                "default": "O'Connor"
+              },
+              "name": {
+                "default": "D. O'Connor"
+              },
+              "teamAbbrev": {
+                "default": "VAN"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8482055.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/lak-van-o-connor-scores-goal-against-anton-forsberg-6410266940112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/lak-van-o-connor-marque-un-but-contre-anton-forsberg-6410267034112",
+              "highlightClip": 6410266940112,
+              "highlightClipFr": 6410267034112,
+              "discreteClip": 6410266342112,
+              "discreteClipFr": 6410268008112,
+              "goalsToDate": 6,
+              "awayScore": 1,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "VAN"
+              },
+              "timeInPeriod": "16:59",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8481024,
+                  "firstName": {
+                    "default": "Linus"
+                  },
+                  "lastName": {
+                    "default": "Karlsson"
+                  },
+                  "name": {
+                    "default": "L. Karlsson"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 94
+                },
+                {
+                  "playerId": 8484240,
+                  "firstName": {
+                    "default": "Tom"
+                  },
+                  "lastName": {
+                    "default": "Willander"
+                  },
+                  "name": {
+                    "default": "T. Willander"
+                  },
+                  "assistsToDate": 6,
+                  "sweaterNumber": 5
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020625/ev373.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": []
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 815,
+              "strength": "ev",
+              "playerId": 8477960,
+              "firstName": {
+                "default": "Adrian"
+              },
+              "lastName": {
+                "default": "Kempe"
+              },
+              "name": {
+                "default": "A. Kempe"
+              },
+              "teamAbbrev": {
+                "default": "LAK"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8477960.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/lak-van-kempe-scores-goal-against-kevin-lankinen-6410269438112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/lak-van-kempe-marque-un-but-contre-kevin-lankinen-6410267281112",
+              "highlightClip": 6410269438112,
+              "highlightClipFr": 6410267281112,
+              "discreteClip": 6410267964112,
+              "discreteClipFr": 6410267280112,
+              "goalsToDate": 16,
+              "awayScore": 2,
+              "homeScore": 2,
+              "timeInPeriod": "03:19",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8475692,
+                  "firstName": {
+                    "default": "Mats"
+                  },
+                  "lastName": {
+                    "default": "Zuccarello"
+                  },
+                  "name": {
+                    "default": "M. Zuccarello"
+                  },
+                  "assistsToDate": 6,
+                  "sweaterNumber": 36
+                },
+                {
+                  "playerId": 8482155,
+                  "firstName": {
+                    "default": "Alex"
+                  },
+                  "lastName": {
+                    "default": "Laferriere"
+                  },
+                  "name": {
+                    "default": "A. Laferriere"
+                  },
+                  "assistsToDate": 22,
+                  "sweaterNumber": 14
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020625/ev815.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 931,
+              "strength": "ev",
+              "playerId": 8474563,
+              "firstName": {
+                "default": "Drew"
+              },
+              "lastName": {
+                "default": "Doughty"
+              },
+              "name": {
+                "default": "D. Doughty"
+              },
+              "teamAbbrev": {
+                "default": "LAK"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8474563.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/lak-van-doughty-scores-goal-against-kevin-lankinen-6410268661112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/lak-van-doughty-marque-un-but-contre-kevin-lankinen-6410269832112",
+              "highlightClip": 6410268661112,
+              "highlightClipFr": 6410269832112,
+              "discreteClip": 6410269529112,
+              "discreteClipFr": 6410269249112,
+              "goalsToDate": 2,
+              "awayScore": 3,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "LAK"
+              },
+              "timeInPeriod": "11:11",
+              "shotType": "slap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8476441,
+                  "firstName": {
+                    "default": "Joel"
+                  },
+                  "lastName": {
+                    "default": "Edmundson"
+                  },
+                  "name": {
+                    "default": "J. Edmundson"
+                  },
+                  "assistsToDate": 6,
+                  "sweaterNumber": 6
+                },
+                {
+                  "playerId": 8475287,
+                  "firstName": {
+                    "default": "Erik"
+                  },
+                  "lastName": {
+                    "default": "Haula"
+                  },
+                  "name": {
+                    "default": "E. Haula"
+                  },
+                  "assistsToDate": 11,
+                  "sweaterNumber": 56
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020625/ev931.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
             }
           ]
         }
@@ -311,14 +586,273 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "penalties": []
+          "penalties": [
+            {
+              "timeInPeriod": "18:13",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Erik"
+                },
+                "lastName": {
+                  "default": "Haula"
+                },
+                "sweaterNumber": 56
+              },
+              "teamAbbrev": {
+                "default": "LAK"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Jacob"
+                },
+                "lastName": {
+                  "default": "Quillan"
+                },
+                "sweaterNumber": 62
+              },
+              "descKey": "roughing",
+              "servedBy": {
+                "default": "M. Zuccarello"
+              }
+            },
+            {
+              "timeInPeriod": "18:13",
+              "type": "MAJ",
+              "duration": 5,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Jacob"
+                },
+                "lastName": {
+                  "default": "Quillan"
+                },
+                "sweaterNumber": 62
+              },
+              "teamAbbrev": {
+                "default": "VAN"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Erik"
+                },
+                "lastName": {
+                  "default": "Haula"
+                },
+                "sweaterNumber": 56
+              },
+              "descKey": "fighting"
+            },
+            {
+              "timeInPeriod": "18:13",
+              "type": "MAJ",
+              "duration": 5,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Erik"
+                },
+                "lastName": {
+                  "default": "Haula"
+                },
+                "sweaterNumber": 56
+              },
+              "teamAbbrev": {
+                "default": "LAK"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Jacob"
+                },
+                "lastName": {
+                  "default": "Quillan"
+                },
+                "sweaterNumber": 62
+              },
+              "descKey": "fighting"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "07:34",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Tom"
+                },
+                "lastName": {
+                  "default": "Willander"
+                },
+                "sweaterNumber": 5
+              },
+              "teamAbbrev": {
+                "default": "VAN"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Joel"
+                },
+                "lastName": {
+                  "default": "Armia"
+                },
+                "sweaterNumber": 40
+              },
+              "descKey": "hooking"
+            },
+            {
+              "timeInPeriod": "19:25",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Drew"
+                },
+                "lastName": {
+                  "default": "O'Connor"
+                },
+                "sweaterNumber": 18
+              },
+              "teamAbbrev": {
+                "default": "VAN"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Erik"
+                },
+                "lastName": {
+                  "default": "Gustafsson"
+                },
+                "sweaterNumber": 64
+              },
+              "descKey": "unsportsmanlike-conduct",
+              "servedBy": {
+                "default": "J. Lekkerimäki"
+              }
+            },
+            {
+              "timeInPeriod": "19:25",
+              "type": "MAJ",
+              "duration": 5,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Erik"
+                },
+                "lastName": {
+                  "default": "Gustafsson"
+                },
+                "sweaterNumber": 64
+              },
+              "teamAbbrev": {
+                "default": "LAK"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Drew"
+                },
+                "lastName": {
+                  "default": "O'Connor"
+                },
+                "sweaterNumber": 18
+              },
+              "descKey": "fighting"
+            },
+            {
+              "timeInPeriod": "19:25",
+              "type": "MAJ",
+              "duration": 5,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Drew"
+                },
+                "lastName": {
+                  "default": "O'Connor"
+                },
+                "sweaterNumber": 18
+              },
+              "teamAbbrev": {
+                "default": "VAN"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Erik"
+                },
+                "lastName": {
+                  "default": "Gustafsson"
+                },
+                "sweaterNumber": 64
+              },
+              "descKey": "fighting"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "01:11",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Mats"
+                },
+                "lastName": {
+                  "default": "Zuccarello"
+                },
+                "sweaterNumber": 36
+              },
+              "teamAbbrev": {
+                "default": "LAK"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Filip"
+                },
+                "lastName": {
+                  "default": "Hronek"
+                },
+                "sweaterNumber": 17
+              },
+              "descKey": "tripping"
+            },
+            {
+              "timeInPeriod": "11:51",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Drew"
+                },
+                "lastName": {
+                  "default": "Doughty"
+                },
+                "sweaterNumber": 8
+              },
+              "teamAbbrev": {
+                "default": "LAK"
+              },
+              "descKey": "delaying-game-puck-over-glass"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "12:28",
-      "secondsRemaining": 748,
-      "running": false,
+      "timeRemaining": "03:49",
+      "secondsRemaining": 229,
+      "running": true,
       "inIntermission": false
     }
   }
