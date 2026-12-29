@@ -1,6 +1,6 @@
 {
   "gameId": "2026020632",
-  "fetchedAt": "2026-12-29T19:04:56.868417+00:00",
+  "fetchedAt": "2026-12-29T19:58:41.414124+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020632,
@@ -1258,30 +1258,6 @@
             "powerPlayGoals": 1,
             "blockedShots": 19,
             "hits": 19
-          },
-          {
-            "playerId": 8482747,
-            "teamId": 20,
-            "sweaterNumber": 78,
-            "name": {
-              "default": "B. Othmann"
-            },
-            "position": "L",
-            "gamesPlayed": 9,
-            "goals": 1,
-            "assists": 1,
-            "points": 2,
-            "plusMinus": 0,
-            "pim": 7,
-            "avgPoints": 0.22,
-            "avgTimeOnIce": "9:34",
-            "gameWinningGoals": 0,
-            "shots": 11,
-            "shootingPctg": 0.090909,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 4,
-            "hits": 21
           },
           {
             "playerId": 8478874,
