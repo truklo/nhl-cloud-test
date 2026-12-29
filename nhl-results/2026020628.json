@@ -1,6 +1,6 @@
 {
   "gameId": "2026020628",
-  "fetchedAt": "2026-12-29T17:54:53.214278+00:00",
+  "fetchedAt": "2026-12-29T19:04:56.546104+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020628,
@@ -219,7 +219,7 @@
           "teamTotals": {
             "record": "20-14-5",
             "gaa": 3.0,
-            "savePctg": 0.882648,
+            "savePctg": 0.882766,
             "shutouts": 0,
             "gamesPlayed": 39
           },
@@ -250,7 +250,7 @@
               "seasonPoints": 30,
               "record": "13-10-4",
               "gaa": 2.57,
-              "savePctg": 0.896,
+              "savePctg": 0.897,
               "shutouts": 0
             },
             {
@@ -427,7 +427,7 @@
             "shootingPctg": 0.117647,
             "faceoffWinningPctg": 0.5625,
             "powerPlayGoals": 0,
-            "blockedShots": 5,
+            "blockedShots": 4,
             "hits": 38
           },
           {
@@ -477,6 +477,30 @@
             "powerPlayGoals": 0,
             "blockedShots": 25,
             "hits": 27
+          },
+          {
+            "playerId": 8483752,
+            "teamId": 14,
+            "sweaterNumber": 17,
+            "name": {
+              "default": "D. James"
+            },
+            "position": "C",
+            "gamesPlayed": 10,
+            "goals": 0,
+            "assists": 2,
+            "points": 2,
+            "plusMinus": 0,
+            "pim": 4,
+            "avgPoints": 0.2,
+            "avgTimeOnIce": "13:21",
+            "gameWinningGoals": 0,
+            "shots": 15,
+            "shootingPctg": 0.0,
+            "faceoffWinningPctg": 0.402062,
+            "powerPlayGoals": 0,
+            "blockedShots": 1,
+            "hits": 21
           },
           {
             "playerId": 8480835,
@@ -1502,12 +1526,12 @@
             "wins": 13,
             "losses": 10,
             "otLosses": 4,
-            "shotsAgainst": 666,
+            "shotsAgainst": 667,
             "goalsAgainst": 69,
             "goalsAgainstAvg": 2.571083,
-            "savePctg": 0.896396,
+            "savePctg": 0.896552,
             "shutouts": 0,
-            "saves": 597,
+            "saves": 598,
             "toi": "1610:13"
           },
           {
