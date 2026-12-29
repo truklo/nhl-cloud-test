@@ -1,6 +1,6 @@
 {
   "gameId": "2026020630",
-  "fetchedAt": "2026-12-29T14:59:03.151420+00:00",
+  "fetchedAt": "2026-12-29T15:58:05.382104+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020630,
@@ -477,15 +477,6 @@
             "hits": 54
           },
           {
-            "playerId": 8481019,
-            "teamId": 5,
-            "sweaterNumber": 13,
-            "name": {
-              "default": "D. Gustafsson"
-            },
-            "position": "C"
-          },
-          {
             "playerId": 8481582,
             "teamId": 5,
             "sweaterNumber": 14,
@@ -944,15 +935,6 @@
             "powerPlayGoals": 0,
             "blockedShots": 8,
             "hits": 70
-          },
-          {
-            "playerId": 8485019,
-            "teamId": 5,
-            "sweaterNumber": 44,
-            "name": {
-              "default": "C. Pietila"
-            },
-            "position": "D"
           },
           {
             "playerId": 8481481,
