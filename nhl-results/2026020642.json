@@ -1,6 +1,6 @@
 {
   "gameId": "2026020642",
-  "fetchedAt": "2026-12-30T14:59:53.317348+00:00",
+  "fetchedAt": "2026-12-30T15:57:48.874583+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020642,
@@ -502,8 +502,8 @@
             "avgPoints": 1.1,
             "avgTimeOnIce": "21:06",
             "gameWinningGoals": 3,
-            "shots": 89,
-            "shootingPctg": 0.235955,
+            "shots": 90,
+            "shootingPctg": 0.233333,
             "faceoffWinningPctg": 0.589178,
             "powerPlayGoals": 2,
             "blockedShots": 27,
@@ -603,7 +603,7 @@
             "faceoffWinningPctg": 0.5,
             "powerPlayGoals": 2,
             "blockedShots": 22,
-            "hits": 77
+            "hits": 76
           },
           {
             "playerId": 8476393,
@@ -723,7 +723,7 @@
             "faceoffWinningPctg": 0.525373,
             "powerPlayGoals": 2,
             "blockedShots": 15,
-            "hits": 95
+            "hits": 96
           },
           {
             "playerId": 8481056,
@@ -773,30 +773,6 @@
             "powerPlayGoals": 0,
             "blockedShots": 4,
             "hits": 21
-          },
-          {
-            "playerId": 8484759,
-            "teamId": 9,
-            "sweaterNumber": 26,
-            "name": {
-              "default": "C. Yakemchuk"
-            },
-            "position": "D",
-            "gamesPlayed": 16,
-            "goals": 1,
-            "assists": 2,
-            "points": 3,
-            "plusMinus": -5,
-            "pim": 6,
-            "avgPoints": 0.19,
-            "avgTimeOnIce": "17:30",
-            "gameWinningGoals": 1,
-            "shots": 23,
-            "shootingPctg": 0.043478,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 1,
-            "blockedShots": 15,
-            "hits": 2
           },
           {
             "playerId": 8482667,
@@ -1442,12 +1418,12 @@
             "wins": 19,
             "losses": 5,
             "otLosses": 1,
-            "shotsAgainst": 611,
+            "shotsAgainst": 612,
             "goalsAgainst": 44,
             "goalsAgainstAvg": 1.800061,
-            "savePctg": 0.927987,
+            "savePctg": 0.928105,
             "shutouts": 1,
-            "saves": 567,
+            "saves": 568,
             "toi": "1466:37"
           },
           {
