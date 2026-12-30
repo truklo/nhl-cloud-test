@@ -1,6 +1,6 @@
 {
   "gameId": "2026020634",
-  "fetchedAt": "2026-12-30T02:30:36.209696+00:00",
+  "fetchedAt": "2026-12-30T03:34:58.461536+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020634,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-07:00",
     "venueTimezone": "America/Denver",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -61,8 +61,8 @@
         "default": "New Jersey",
         "fr": "du New Jersey"
       },
-      "score": 0,
-      "sog": 6,
+      "score": 2,
+      "sog": 12,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/njd/20262027/njd-radio.m3u8"
@@ -80,8 +80,8 @@
         "default": "Utah",
         "fr": "de l'Utah"
       },
-      "score": 0,
-      "sog": 6,
+      "score": 1,
+      "sog": 20,
       "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/uta/20262027/uta-radio.m3u8"
@@ -96,6 +96,26 @@
         "awayTeam": {
           "forwards": [
             {
+              "playerId": 8479407,
+              "name": {
+                "default": "J. Bratt"
+              },
+              "sweaterNumber": 63,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8479407.png",
+              "totalSOI": 433
+            },
+            {
+              "playerId": 8480003,
+              "name": {
+                "default": "J. Boqvist"
+              },
+              "sweaterNumber": 70,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8480003.png",
+              "totalSOI": 277
+            },
+            {
               "playerId": 8479996,
               "name": {
                 "default": "C. Glass"
@@ -103,49 +123,19 @@
               "sweaterNumber": 12,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8479996.png",
-              "totalSOI": 140
-            },
-            {
-              "playerId": 8477015,
-              "name": {
-                "default": "C. Brown"
-              },
-              "sweaterNumber": 16,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8477015.png",
-              "totalSOI": 169
-            },
-            {
-              "playerId": 8478414,
-              "name": {
-                "default": "T. Meier"
-              },
-              "sweaterNumber": 28,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8478414.png",
-              "totalSOI": 126
-            },
-            {
-              "playerId": 8476474,
-              "name": {
-                "default": "S. Noesen"
-              },
-              "sweaterNumber": 11,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8476474.png",
-              "totalSOI": 112
+              "totalSOI": 388
             }
           ],
           "defensemen": [
             {
-              "playerId": 8478399,
+              "playerId": 8480990,
               "name": {
-                "default": "J. Siegenthaler"
+                "default": "D. Chisholm"
               },
-              "sweaterNumber": 71,
+              "sweaterNumber": 47,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8478399.png",
-              "totalSOI": 200
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8480990.png",
+              "totalSOI": 598
             },
             {
               "playerId": 8476462,
@@ -155,33 +145,54 @@
               "sweaterNumber": 7,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8476462.png",
-              "totalSOI": 198
+              "totalSOI": 784
             }
           ],
-          "goalies": [],
+          "goalies": [
+            {
+              "playerId": 8476945,
+              "name": {
+                "default": "C. Hellebuyck"
+              },
+              "sweaterNumber": 37,
+              "positionCode": "G",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8476945.png",
+              "totalSOI": 1972
+            }
+          ],
           "penaltyBox": []
         },
         "homeTeam": {
           "forwards": [
             {
-              "playerId": 8483431,
+              "playerId": 8479343,
               "name": {
-                "default": "L. Cooley"
+                "default": "C. Keller"
               },
-              "sweaterNumber": 92,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8483431.png",
-              "totalSOI": 145
+              "sweaterNumber": 9,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8479343.png",
+              "totalSOI": 605
             },
             {
-              "playerId": 8475314,
+              "playerId": 8477951,
               "name": {
-                "default": "A. Lee"
+                "default": "N. Schmaltz"
               },
-              "sweaterNumber": 72,
+              "sweaterNumber": 8,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477951.png",
+              "totalSOI": 673
+            },
+            {
+              "playerId": 8478474,
+              "name": {
+                "default": "L. Crouse"
+              },
+              "sweaterNumber": 67,
               "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8475314.png",
-              "totalSOI": 133
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8478474.png",
+              "totalSOI": 428
             }
           ],
           "defensemen": [
@@ -193,17 +204,7 @@
               "sweaterNumber": 6,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8478507.png",
-              "totalSOI": 256
-            },
-            {
-              "playerId": 8477346,
-              "name": {
-                "default": "M. Weegar"
-              },
-              "sweaterNumber": 52,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477346.png",
-              "totalSOI": 238
+              "totalSOI": 679
             },
             {
               "playerId": 8477220,
@@ -213,7 +214,7 @@
               "sweaterNumber": 88,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477220.png",
-              "totalSOI": 189
+              "totalSOI": 495
             }
           ],
           "goalies": [
@@ -225,7 +226,7 @@
               "sweaterNumber": 70,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8478872.png",
-              "totalSOI": 670
+              "totalSOI": 1972
             }
           ],
           "penaltyBox": []
@@ -238,7 +239,215 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "goals": []
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 220,
+              "strength": "ev",
+              "playerId": 8480002,
+              "firstName": {
+                "default": "Nico"
+              },
+              "lastName": {
+                "default": "Hischier"
+              },
+              "name": {
+                "default": "N. Hischier"
+              },
+              "teamAbbrev": {
+                "default": "NJD"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8480002.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/njd-uta-hischier-scores-goal-against-karel-vejmelka-6410298293112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-uta-hischier-marque-un-but-contre-karel-vejmelka-6410298896112",
+              "highlightClip": 6410298293112,
+              "highlightClipFr": 6410298896112,
+              "discreteClip": 6410299955112,
+              "discreteClipFr": 6410298288112,
+              "goalsToDate": 20,
+              "awayScore": 1,
+              "homeScore": 0,
+              "leadingTeamAbbrev": {
+                "default": "NJD"
+              },
+              "timeInPeriod": "11:37",
+              "shotType": "slap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8482146,
+                  "firstName": {
+                    "default": "Luke"
+                  },
+                  "lastName": {
+                    "default": "Evangelista"
+                  },
+                  "name": {
+                    "default": "L. Evangelista"
+                  },
+                  "assistsToDate": 20,
+                  "sweaterNumber": 77
+                },
+                {
+                  "playerId": 8481721,
+                  "firstName": {
+                    "default": "Arseny"
+                  },
+                  "lastName": {
+                    "default": "Gritsyuk"
+                  },
+                  "name": {
+                    "default": "A. Gritsyuk"
+                  },
+                  "assistsToDate": 22,
+                  "sweaterNumber": 81
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020634/ev220.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": false
+            },
+            {
+              "situationCode": "1541",
+              "eventId": 416,
+              "strength": "sh",
+              "playerId": 8483431,
+              "firstName": {
+                "default": "Logan"
+              },
+              "lastName": {
+                "default": "Cooley"
+              },
+              "name": {
+                "default": "L. Cooley"
+              },
+              "teamAbbrev": {
+                "default": "UTA"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8483431.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/njd-uta-cooley-scores-shg-against-connor-hellebuyck-6410301175112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-uta-cooley-marque-un-but-en-i-n-contre-connor-hellebuyck-6410300199112",
+              "highlightClip": 6410301175112,
+              "highlightClipFr": 6410300199112,
+              "discreteClip": 6410300380112,
+              "discreteClipFr": 6410299707112,
+              "goalsToDate": 19,
+              "awayScore": 1,
+              "homeScore": 1,
+              "timeInPeriod": "18:22",
+              "shotType": "backhand",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8477220,
+                  "firstName": {
+                    "default": "Nate"
+                  },
+                  "lastName": {
+                    "default": "Schmidt"
+                  },
+                  "name": {
+                    "default": "N. Schmidt"
+                  },
+                  "assistsToDate": 5,
+                  "sweaterNumber": 88
+                },
+                {
+                  "playerId": 8476389,
+                  "firstName": {
+                    "default": "Vincent"
+                  },
+                  "lastName": {
+                    "default": "Trocheck"
+                  },
+                  "name": {
+                    "default": "V. Trocheck"
+                  },
+                  "assistsToDate": 13,
+                  "sweaterNumber": 16
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020634/ev416.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 254,
+              "strength": "ev",
+              "playerId": 8482146,
+              "firstName": {
+                "default": "Luke"
+              },
+              "lastName": {
+                "default": "Evangelista"
+              },
+              "name": {
+                "default": "L. Evangelista"
+              },
+              "teamAbbrev": {
+                "default": "NJD"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482146.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/njd-uta-evangelista-scores-goal-against-karel-vejmelka-6410303554112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-uta-evangelista-marque-un-but-contre-karel-vejmelka-6410301999112",
+              "highlightClip": 6410303554112,
+              "highlightClipFr": 6410301999112,
+              "discreteClip": 6410303063112,
+              "discreteClipFr": 6410303252112,
+              "goalsToDate": 9,
+              "awayScore": 2,
+              "homeScore": 1,
+              "leadingTeamAbbrev": {
+                "default": "NJD"
+              },
+              "timeInPeriod": "04:39",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8480192,
+                  "firstName": {
+                    "default": "Johnathan"
+                  },
+                  "lastName": {
+                    "default": "Kovacevic"
+                  },
+                  "name": {
+                    "default": "J. Kovacevic"
+                  },
+                  "assistsToDate": 3,
+                  "sweaterNumber": 8
+                },
+                {
+                  "playerId": 8481559,
+                  "firstName": {
+                    "default": "Jack"
+                  },
+                  "lastName": {
+                    "default": "Hughes"
+                  },
+                  "name": {
+                    "default": "J. Hughes"
+                  },
+                  "assistsToDate": 34,
+                  "sweaterNumber": 86
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020634/ev254.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -249,14 +458,201 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "penalties": []
+          "penalties": [
+            {
+              "timeInPeriod": "13:05",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Brenden"
+                },
+                "lastName": {
+                  "default": "Dillon"
+                },
+                "sweaterNumber": 5
+              },
+              "teamAbbrev": {
+                "default": "NJD"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Lawson"
+                },
+                "lastName": {
+                  "default": "Crouse"
+                },
+                "sweaterNumber": 67
+              },
+              "descKey": "tripping"
+            },
+            {
+              "timeInPeriod": "15:27",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Jack"
+                },
+                "lastName": {
+                  "default": "McBain"
+                },
+                "sweaterNumber": 22
+              },
+              "teamAbbrev": {
+                "default": "UTA"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Anton"
+                },
+                "lastName": {
+                  "default": "Silaev"
+                },
+                "sweaterNumber": 52
+              },
+              "descKey": "boarding",
+              "servedBy": {
+                "default": "Yegor Borikov"
+              }
+            },
+            {
+              "timeInPeriod": "15:27",
+              "type": "MAJ",
+              "duration": 5,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Jack"
+                },
+                "lastName": {
+                  "default": "McBain"
+                },
+                "sweaterNumber": 22
+              },
+              "teamAbbrev": {
+                "default": "UTA"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Johnathan"
+                },
+                "lastName": {
+                  "default": "Kovacevic"
+                },
+                "sweaterNumber": 8
+              },
+              "descKey": "fighting"
+            },
+            {
+              "timeInPeriod": "15:27",
+              "type": "MAJ",
+              "duration": 5,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Johnathan"
+                },
+                "lastName": {
+                  "default": "Kovacevic"
+                },
+                "sweaterNumber": 8
+              },
+              "teamAbbrev": {
+                "default": "NJD"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Jack"
+                },
+                "lastName": {
+                  "default": "McBain"
+                },
+                "sweaterNumber": 22
+              },
+              "descKey": "fighting"
+            },
+            {
+              "timeInPeriod": "17:31",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Andrew"
+                },
+                "lastName": {
+                  "default": "Peeke"
+                },
+                "sweaterNumber": 20
+              },
+              "teamAbbrev": {
+                "default": "UTA"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Timo"
+                },
+                "lastName": {
+                  "default": "Meier"
+                },
+                "sweaterNumber": 28
+              },
+              "descKey": "roughing"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "07:26",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Dougie"
+                },
+                "lastName": {
+                  "default": "Hamilton"
+                },
+                "sweaterNumber": 7
+              },
+              "teamAbbrev": {
+                "default": "NJD"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Kailer"
+                },
+                "lastName": {
+                  "default": "Yamamoto"
+                },
+                "sweaterNumber": 56
+              },
+              "descKey": "tripping"
+            },
+            {
+              "timeInPeriod": "08:54",
+              "type": "BEN",
+              "duration": 2,
+              "teamAbbrev": {
+                "default": "NJD"
+              },
+              "descKey": "too-many-men-on-the-ice",
+              "servedBy": {
+                "default": "A. Mantha"
+              }
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "08:50",
-      "secondsRemaining": 530,
-      "running": false,
+      "timeRemaining": "06:16",
+      "secondsRemaining": 376,
+      "running": true,
       "inIntermission": false
     }
   }
