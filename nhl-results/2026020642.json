@@ -1,6 +1,6 @@
 {
   "gameId": "2026020642",
-  "fetchedAt": "2026-12-30T16:56:54.699524+00:00",
+  "fetchedAt": "2026-12-30T17:52:58.100436+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020642,
@@ -259,7 +259,7 @@
           "teamTotals": {
             "record": "15-21-3",
             "gaa": 3.615385,
-            "savePctg": 0.870642,
+            "savePctg": 0.870761,
             "shutouts": 2,
             "gamesPlayed": 39
           },

@@ -1,6 +1,6 @@
 {
   "gameId": "2026020643",
-  "fetchedAt": "2026-12-30T16:56:54.732460+00:00",
+  "fetchedAt": "2026-12-30T17:52:58.175078+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020643,
@@ -1188,8 +1188,8 @@
             "avgPoints": 0.77,
             "avgTimeOnIce": "14:12",
             "gameWinningGoals": 3,
-            "shots": 63,
-            "shootingPctg": 0.111111,
+            "shots": 64,
+            "shootingPctg": 0.109375,
             "faceoffWinningPctg": 0.714286,
             "powerPlayGoals": 1,
             "blockedShots": 8,
