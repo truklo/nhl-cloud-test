@@ -1,7 +1,7 @@
 {
   "gameId": "2026020634",
-  "fetchedAt": "2026-12-30T04:38:47.251391+00:00",
-  "gameState": "CRIT",
+  "fetchedAt": "2026-12-30T05:37:07.346857+00:00",
+  "gameState": "OFF",
   "landing": {
     "id": 2026020634,
     "season": 20262027,
@@ -46,7 +46,7 @@
         "sequenceNumber": 424
       }
     ],
-    "gameState": "CRIT",
+    "gameState": "OFF",
     "gameScheduleState": "OK",
     "awayTeam": {
       "id": 1,
@@ -64,8 +64,7 @@
       "score": 2,
       "sog": 17,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-      "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg",
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/njd/20262027/njd-radio.m3u8"
+      "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg"
     },
     "homeTeam": {
       "id": 68,
@@ -81,10 +80,9 @@
         "fr": "de l'Utah"
       },
       "score": 5,
-      "sog": 34,
+      "sog": 33,
       "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-      "darkLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/uta/20262027/uta-radio.m3u8"
+      "darkLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg"
     },
     "shootoutInUse": true,
     "maxPeriods": 5,
@@ -92,149 +90,6 @@
     "otInUse": true,
     "tiesInUse": false,
     "summary": {
-      "iceSurface": {
-        "awayTeam": {
-          "forwards": [
-            {
-              "playerId": 8480002,
-              "name": {
-                "default": "N. Hischier"
-              },
-              "sweaterNumber": 13,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8480002.png",
-              "totalSOI": 1163
-            },
-            {
-              "playerId": 8482146,
-              "name": {
-                "default": "L. Evangelista"
-              },
-              "sweaterNumber": 77,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482146.png",
-              "totalSOI": 978
-            },
-            {
-              "playerId": 8481721,
-              "name": {
-                "default": "A. Gritsyuk"
-              },
-              "sweaterNumber": 81,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8481721.png",
-              "totalSOI": 1002
-            }
-          ],
-          "defensemen": [
-            {
-              "playerId": 8475455,
-              "name": {
-                "default": "B. Dillon"
-              },
-              "sweaterNumber": 5,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8475455.png",
-              "totalSOI": 1099
-            },
-            {
-              "playerId": 8478399,
-              "name": {
-                "default": "J. Siegenthaler"
-              },
-              "sweaterNumber": 71,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8478399.png",
-              "totalSOI": 1472
-            }
-          ],
-          "goalies": [
-            {
-              "playerId": 8476945,
-              "name": {
-                "default": "C. Hellebuyck"
-              },
-              "sweaterNumber": 37,
-              "positionCode": "G",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8476945.png",
-              "totalSOI": 3455
-            }
-          ],
-          "penaltyBox": []
-        },
-        "homeTeam": {
-          "forwards": [
-            {
-              "playerId": 8480849,
-              "name": {
-                "default": "B. Hayton"
-              },
-              "sweaterNumber": 27,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8480849.png",
-              "totalSOI": 685
-            },
-            {
-              "playerId": 8480855,
-              "name": {
-                "default": "J. McBain"
-              },
-              "sweaterNumber": 22,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8480855.png",
-              "totalSOI": 669
-            },
-            {
-              "playerId": 8478831,
-              "name": {
-                "default": "K. Stenlund"
-              },
-              "sweaterNumber": 82,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8478831.png",
-              "totalSOI": 675
-            }
-          ],
-          "defensemen": [
-            {
-              "playerId": 8477346,
-              "name": {
-                "default": "M. Weegar"
-              },
-              "sweaterNumber": 52,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477346.png",
-              "totalSOI": 1083
-            },
-            {
-              "playerId": 8479410,
-              "name": {
-                "default": "M. Sergachev",
-                "cs": "M. Sergačov",
-                "fi": "M. Sergatshov",
-                "sk": "M. Sergačov"
-              },
-              "sweaterNumber": 98,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8479410.png",
-              "totalSOI": 1302
-            }
-          ],
-          "goalies": [
-            {
-              "playerId": 8478872,
-              "name": {
-                "default": "K. Vejmelka"
-              },
-              "sweaterNumber": 70,
-              "positionCode": "G",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8478872.png",
-              "totalSOI": 3455
-            }
-          ],
-          "penaltyBox": []
-        }
-      },
       "scoring": [
         {
           "periodDescriptor": {
@@ -612,6 +467,8 @@
               "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-uta-lee-marque-un-but-contre-connor-hellebuyck-6410304551112",
               "highlightClip": 6410305409112,
               "highlightClipFr": 6410304551112,
+              "discreteClip": 6410306304112,
+              "discreteClipFr": 6410305903112,
               "goalsToDate": 8,
               "awayScore": 2,
               "homeScore": 4,
@@ -659,6 +516,12 @@
                 "default": "UTA"
               },
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8482699.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/dylan-guenther-with-a-goal-vs-new-jersey-devils-6410305904112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/dylan-guenther-with-a-but-vs-les-devils-du-new-jersey-6410306306112",
+              "highlightClip": 6410305904112,
+              "highlightClipFr": 6410306306112,
+              "discreteClip": 6410305319112,
+              "discreteClipFr": 6410305218112,
               "goalsToDate": 12,
               "awayScore": 2,
               "homeScore": 5,
@@ -698,13 +561,57 @@
                   "sweaterNumber": 52
                 }
               ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020634/ev1067.json",
               "homeTeamDefendingSide": "left",
               "isHome": true
             }
           ]
         }
       ],
-      "threeStars": [],
+      "threeStars": [
+        {
+          "star": 1,
+          "playerId": 8476389,
+          "teamAbbrev": "UTA",
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8476389.png",
+          "name": {
+            "default": "V. Trocheck"
+          },
+          "sweaterNo": 16,
+          "position": "C",
+          "goals": 0,
+          "assists": 3,
+          "points": 3
+        },
+        {
+          "star": 2,
+          "playerId": 8483431,
+          "teamAbbrev": "UTA",
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8483431.png",
+          "name": {
+            "default": "L. Cooley"
+          },
+          "sweaterNo": 92,
+          "position": "C",
+          "goals": 1,
+          "assists": 1,
+          "points": 2
+        },
+        {
+          "star": 3,
+          "playerId": 8475314,
+          "teamAbbrev": "UTA",
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8475314.png",
+          "name": {
+            "default": "A. Lee"
+          },
+          "sweaterNo": 72,
+          "position": "L",
+          "goals": 1,
+          "assists": 1,
+          "points": 2
+        }
+      ],
       "penalties": [
         {
           "periodDescriptor": {
@@ -934,16 +841,1075 @@
                 "sweaterNumber": 27
               },
               "descKey": "high-sticking"
+            },
+            {
+              "timeInPeriod": "19:04",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Mikhail",
+                  "cs": "Michail",
+                  "fi": "Mihail",
+                  "sk": "Michail"
+                },
+                "lastName": {
+                  "default": "Sergachev",
+                  "cs": "Sergačov",
+                  "fi": "Sergatshov",
+                  "sk": "Sergačov"
+                },
+                "sweaterNumber": 98
+              },
+              "teamAbbrev": {
+                "default": "UTA"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Arseny"
+                },
+                "lastName": {
+                  "default": "Gritsyuk"
+                },
+                "sweaterNumber": 81
+              },
+              "descKey": "roughing"
+            },
+            {
+              "timeInPeriod": "19:04",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Arseny"
+                },
+                "lastName": {
+                  "default": "Gritsyuk"
+                },
+                "sweaterNumber": 81
+              },
+              "teamAbbrev": {
+                "default": "NJD"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Mikhail",
+                  "cs": "Michail",
+                  "fi": "Mihail",
+                  "sk": "Michail"
+                },
+                "lastName": {
+                  "default": "Sergachev",
+                  "cs": "Sergačov",
+                  "fi": "Sergatshov",
+                  "sk": "Sergačov"
+                },
+                "sweaterNumber": 98
+              },
+              "descKey": "roughing"
             }
           ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "01:39",
-      "secondsRemaining": 99,
-      "running": true,
+      "timeRemaining": "00:00",
+      "secondsRemaining": 0,
+      "running": false,
       "inIntermission": false
+    }
+  },
+  "boxscore": {
+    "id": 2026020634,
+    "season": 20262027,
+    "gameType": 2,
+    "limitedScoring": false,
+    "gameDate": "2026-12-29",
+    "venue": {
+      "default": "Delta Center"
+    },
+    "venueLocation": {
+      "default": "Salt Lake City"
+    },
+    "startTimeUTC": "2026-12-30T02:00:00Z",
+    "easternUTCOffset": "-05:00",
+    "venueUTCOffset": "-07:00",
+    "tvBroadcasts": [
+      {
+        "id": 783,
+        "market": "H",
+        "countryCode": "US",
+        "network": "Mammoth+",
+        "sequenceNumber": 210
+      },
+      {
+        "id": 558,
+        "market": "H",
+        "countryCode": "US",
+        "network": "Utah16",
+        "sequenceNumber": 394
+      },
+      {
+        "id": 409,
+        "market": "A",
+        "countryCode": "US",
+        "network": "MSGSN",
+        "sequenceNumber": 424
+      }
+    ],
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "periodDescriptor": {
+      "number": 3,
+      "periodType": "REG",
+      "maxRegulationPeriods": 3
+    },
+    "regPeriods": 3,
+    "awayTeam": {
+      "id": 1,
+      "commonName": {
+        "default": "Devils"
+      },
+      "abbrev": "NJD",
+      "score": 2,
+      "sog": 17,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+      "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg",
+      "placeName": {
+        "default": "New Jersey"
+      },
+      "placeNameWithPreposition": {
+        "default": "New Jersey",
+        "fr": "du New Jersey"
+      }
+    },
+    "homeTeam": {
+      "id": 68,
+      "commonName": {
+        "default": "Mammoth"
+      },
+      "abbrev": "UTA",
+      "score": 5,
+      "sog": 33,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+      "darkLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
+      "placeName": {
+        "default": "Utah"
+      },
+      "placeNameWithPreposition": {
+        "default": "Utah",
+        "fr": "de l'Utah"
+      }
+    },
+    "clock": {
+      "timeRemaining": "00:00",
+      "secondsRemaining": 0,
+      "running": false,
+      "inIntermission": false
+    },
+    "playerByGameStats": {
+      "awayTeam": {
+        "forwards": [
+          {
+            "playerId": 8476474,
+            "sweaterNumber": 11,
+            "name": {
+              "default": "S. Noesen"
+            },
+            "position": "R",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 0,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "06:21",
+            "blockedShots": 0,
+            "shifts": 9,
+            "giveaways": 0,
+            "takeaways": 1
+          },
+          {
+            "playerId": 8479996,
+            "sweaterNumber": 12,
+            "name": {
+              "default": "C. Glass"
+            },
+            "position": "C",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 0,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 1,
+            "faceoffWinningPctg": 0.583333,
+            "toi": "13:35",
+            "blockedShots": 0,
+            "shifts": 21,
+            "giveaways": 0,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8480002,
+            "sweaterNumber": 13,
+            "name": {
+              "default": "N. Hischier"
+            },
+            "position": "C",
+            "goals": 1,
+            "assists": 0,
+            "points": 1,
+            "plusMinus": -2,
+            "pim": 0,
+            "hits": 1,
+            "powerPlayGoals": 0,
+            "sog": 3,
+            "faceoffWinningPctg": 0.684211,
+            "toi": "20:16",
+            "blockedShots": 0,
+            "shifts": 25,
+            "giveaways": 1,
+            "takeaways": 1
+          },
+          {
+            "playerId": 8477015,
+            "sweaterNumber": 16,
+            "name": {
+              "default": "C. Brown"
+            },
+            "position": "R",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -4,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 2,
+            "faceoffWinningPctg": 0.0,
+            "toi": "18:04",
+            "blockedShots": 1,
+            "shifts": 23,
+            "giveaways": 2,
+            "takeaways": 1
+          },
+          {
+            "playerId": 8478542,
+            "sweaterNumber": 17,
+            "name": {
+              "default": "E. Rodrigues"
+            },
+            "position": "C",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 0,
+            "hits": 1,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.428571,
+            "toi": "11:13",
+            "blockedShots": 0,
+            "shifts": 16,
+            "giveaways": 0,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8478414,
+            "sweaterNumber": 28,
+            "name": {
+              "default": "T. Meier"
+            },
+            "position": "R",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 0,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 1,
+            "faceoffWinningPctg": 0.333333,
+            "toi": "15:41",
+            "blockedShots": 1,
+            "shifts": 20,
+            "giveaways": 0,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8477511,
+            "sweaterNumber": 39,
+            "name": {
+              "default": "A. Mantha"
+            },
+            "position": "R",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 0,
+            "hits": 2,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "11:09",
+            "blockedShots": 1,
+            "shifts": 14,
+            "giveaways": 1,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8479407,
+            "sweaterNumber": 63,
+            "name": {
+              "default": "J. Bratt"
+            },
+            "position": "L",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 0,
+            "hits": 1,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "15:03",
+            "blockedShots": 0,
+            "shifts": 21,
+            "giveaways": 0,
+            "takeaways": 1
+          },
+          {
+            "playerId": 8480003,
+            "sweaterNumber": 70,
+            "name": {
+              "default": "J. Boqvist"
+            },
+            "position": "C",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 0,
+            "pim": 0,
+            "hits": 3,
+            "powerPlayGoals": 0,
+            "sog": 2,
+            "faceoffWinningPctg": 0.0,
+            "toi": "10:40",
+            "blockedShots": 0,
+            "shifts": 16,
+            "giveaways": 0,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8482146,
+            "sweaterNumber": 77,
+            "name": {
+              "default": "L. Evangelista"
+            },
+            "position": "R",
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
+            "plusMinus": 1,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 3,
+            "faceoffWinningPctg": 0.0,
+            "toi": "17:11",
+            "blockedShots": 0,
+            "shifts": 20,
+            "giveaways": 2,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8481721,
+            "sweaterNumber": 81,
+            "name": {
+              "default": "A. Gritsyuk"
+            },
+            "position": "R",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": -1,
+            "pim": 2,
+            "hits": 3,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "17:35",
+            "blockedShots": 0,
+            "shifts": 23,
+            "giveaways": 2,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8481559,
+            "sweaterNumber": 86,
+            "name": {
+              "default": "J. Hughes"
+            },
+            "position": "C",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": -2,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 1,
+            "faceoffWinningPctg": 0.571429,
+            "toi": "18:16",
+            "blockedShots": 3,
+            "shifts": 22,
+            "giveaways": 4,
+            "takeaways": 0
+          }
+        ],
+        "defense": [
+          {
+            "playerId": 8475455,
+            "sweaterNumber": 5,
+            "name": {
+              "default": "B. Dillon"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 4,
+            "hits": 3,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "19:12",
+            "blockedShots": 2,
+            "shifts": 26,
+            "giveaways": 2,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8476462,
+            "sweaterNumber": 7,
+            "name": {
+              "default": "D. Hamilton"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 2,
+            "hits": 1,
+            "powerPlayGoals": 0,
+            "sog": 4,
+            "faceoffWinningPctg": 0.0,
+            "toi": "23:53",
+            "blockedShots": 0,
+            "shifts": 30,
+            "giveaways": 4,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8480192,
+            "sweaterNumber": 8,
+            "name": {
+              "default": "J. Kovacevic"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": -1,
+            "pim": 5,
+            "hits": 1,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "22:00",
+            "blockedShots": 3,
+            "shifts": 27,
+            "giveaways": 1,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8480990,
+            "sweaterNumber": 47,
+            "name": {
+              "default": "D. Chisholm"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 0,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "19:19",
+            "blockedShots": 1,
+            "shifts": 25,
+            "giveaways": 0,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8484987,
+            "sweaterNumber": 52,
+            "name": {
+              "default": "A. Silaev"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 0,
+            "pim": 0,
+            "hits": 1,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "06:11",
+            "blockedShots": 1,
+            "shifts": 7,
+            "giveaways": 1,
+            "takeaways": 1
+          },
+          {
+            "playerId": 8478399,
+            "sweaterNumber": 71,
+            "name": {
+              "default": "J. Siegenthaler"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 0,
+            "hits": 4,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "25:25",
+            "blockedShots": 0,
+            "shifts": 28,
+            "giveaways": 2,
+            "takeaways": 0
+          }
+        ],
+        "goalies": [
+          {
+            "playerId": 8474596,
+            "sweaterNumber": 34,
+            "name": {
+              "default": "J. Allen"
+            },
+            "position": "G",
+            "evenStrengthShotsAgainst": "0/0",
+            "powerPlayShotsAgainst": "0/0",
+            "shorthandedShotsAgainst": "0/0",
+            "saveShotsAgainst": "0/0",
+            "evenStrengthGoalsAgainst": 0,
+            "powerPlayGoalsAgainst": 0,
+            "shorthandedGoalsAgainst": 0,
+            "pim": 0,
+            "goalsAgainst": 0,
+            "toi": "00:00",
+            "starter": false,
+            "shotsAgainst": 0,
+            "saves": 0
+          },
+          {
+            "playerId": 8476945,
+            "sweaterNumber": 37,
+            "name": {
+              "default": "C. Hellebuyck"
+            },
+            "position": "G",
+            "evenStrengthShotsAgainst": "23/27",
+            "powerPlayShotsAgainst": "5/5",
+            "shorthandedShotsAgainst": "0/1",
+            "saveShotsAgainst": "28/33",
+            "savePctg": 0.848485,
+            "evenStrengthGoalsAgainst": 4,
+            "powerPlayGoalsAgainst": 0,
+            "shorthandedGoalsAgainst": 1,
+            "pim": 0,
+            "goalsAgainst": 5,
+            "toi": "60:00",
+            "starter": true,
+            "decision": "L",
+            "shotsAgainst": 33,
+            "saves": 28
+          }
+        ]
+      },
+      "homeTeam": {
+        "forwards": [
+          {
+            "playerId": 8477951,
+            "sweaterNumber": 8,
+            "name": {
+              "default": "N. Schmaltz"
+            },
+            "position": "C",
+            "goals": 1,
+            "assists": 0,
+            "points": 1,
+            "plusMinus": 0,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 5,
+            "faceoffWinningPctg": 0.461538,
+            "toi": "17:43",
+            "blockedShots": 1,
+            "shifts": 19,
+            "giveaways": 0,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8479343,
+            "sweaterNumber": 9,
+            "name": {
+              "default": "C. Keller"
+            },
+            "position": "R",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": 1,
+            "pim": 0,
+            "hits": 1,
+            "powerPlayGoals": 0,
+            "sog": 3,
+            "faceoffWinningPctg": 0.0,
+            "toi": "16:40",
+            "blockedShots": 0,
+            "shifts": 19,
+            "giveaways": 0,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8482699,
+            "sweaterNumber": 11,
+            "name": {
+              "default": "D. Guenther"
+            },
+            "position": "R",
+            "goals": 1,
+            "assists": 0,
+            "points": 1,
+            "plusMinus": 1,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 4,
+            "faceoffWinningPctg": 0.0,
+            "toi": "19:12",
+            "blockedShots": 0,
+            "shifts": 22,
+            "giveaways": 3,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8476389,
+            "sweaterNumber": 16,
+            "name": {
+              "default": "V. Trocheck"
+            },
+            "position": "C",
+            "goals": 0,
+            "assists": 3,
+            "points": 3,
+            "plusMinus": 3,
+            "pim": 0,
+            "hits": 3,
+            "powerPlayGoals": 0,
+            "sog": 1,
+            "faceoffWinningPctg": 0.5,
+            "toi": "18:01",
+            "blockedShots": 0,
+            "shifts": 22,
+            "giveaways": 0,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8480855,
+            "sweaterNumber": 22,
+            "name": {
+              "default": "J. McBain"
+            },
+            "position": "C",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 7,
+            "hits": 2,
+            "powerPlayGoals": 0,
+            "sog": 2,
+            "faceoffWinningPctg": 0.5,
+            "toi": "11:59",
+            "blockedShots": 1,
+            "shifts": 17,
+            "giveaways": 0,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8480849,
+            "sweaterNumber": 27,
+            "name": {
+              "default": "B. Hayton"
+            },
+            "position": "C",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 1,
+            "faceoffWinningPctg": 0.7,
+            "toi": "12:18",
+            "blockedShots": 0,
+            "shifts": 20,
+            "giveaways": 0,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8479977,
+            "sweaterNumber": 56,
+            "name": {
+              "default": "K. Yamamoto"
+            },
+            "position": "R",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 0,
+            "pim": 0,
+            "hits": 3,
+            "powerPlayGoals": 0,
+            "sog": 2,
+            "faceoffWinningPctg": 0.0,
+            "toi": "14:33",
+            "blockedShots": 0,
+            "shifts": 21,
+            "giveaways": 1,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8485594,
+            "sweaterNumber": 65,
+            "name": {
+              "default": "Y. Borikov"
+            },
+            "position": "R",
+            "goals": 1,
+            "assists": 0,
+            "points": 1,
+            "plusMinus": 1,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 2,
+            "faceoffWinningPctg": 0.0,
+            "toi": "13:59",
+            "blockedShots": 0,
+            "shifts": 20,
+            "giveaways": 1,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8478474,
+            "sweaterNumber": 67,
+            "name": {
+              "default": "L. Crouse"
+            },
+            "position": "L",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 1,
+            "pim": 0,
+            "hits": 7,
+            "powerPlayGoals": 0,
+            "sog": 1,
+            "faceoffWinningPctg": 0.666667,
+            "toi": "12:35",
+            "blockedShots": 0,
+            "shifts": 19,
+            "giveaways": 1,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8475314,
+            "sweaterNumber": 72,
+            "name": {
+              "default": "A. Lee"
+            },
+            "position": "L",
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
+            "plusMinus": 2,
+            "pim": 0,
+            "hits": 2,
+            "powerPlayGoals": 0,
+            "sog": 3,
+            "faceoffWinningPctg": 0.0,
+            "toi": "13:29",
+            "blockedShots": 1,
+            "shifts": 20,
+            "giveaways": 0,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8478831,
+            "sweaterNumber": 82,
+            "name": {
+              "default": "K. Stenlund"
+            },
+            "position": "C",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.4,
+            "toi": "12:08",
+            "blockedShots": 0,
+            "shifts": 19,
+            "giveaways": 1,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8483431,
+            "sweaterNumber": 92,
+            "name": {
+              "default": "L. Cooley"
+            },
+            "position": "C",
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
+            "plusMinus": 2,
+            "pim": 0,
+            "hits": 1,
+            "powerPlayGoals": 0,
+            "sog": 3,
+            "faceoffWinningPctg": 0.2,
+            "toi": "19:38",
+            "blockedShots": 0,
+            "shifts": 24,
+            "giveaways": 0,
+            "takeaways": 1
+          }
+        ],
+        "defense": [
+          {
+            "playerId": 8478507,
+            "sweaterNumber": 6,
+            "name": {
+              "default": "J. Marino"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 0,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 1,
+            "faceoffWinningPctg": 0.0,
+            "toi": "21:42",
+            "blockedShots": 0,
+            "shifts": 26,
+            "giveaways": 4,
+            "takeaways": 1
+          },
+          {
+            "playerId": 8479369,
+            "sweaterNumber": 20,
+            "name": {
+              "default": "A. Peeke"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": 2,
+            "pim": 2,
+            "hits": 1,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "15:04",
+            "blockedShots": 1,
+            "shifts": 22,
+            "giveaways": 1,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8484386,
+            "sweaterNumber": 26,
+            "name": {
+              "default": "D. Simashev"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 2,
+            "pim": 0,
+            "hits": 4,
+            "powerPlayGoals": 0,
+            "sog": 4,
+            "faceoffWinningPctg": 0.0,
+            "toi": "17:21",
+            "blockedShots": 0,
+            "shifts": 25,
+            "giveaways": 1,
+            "takeaways": 1
+          },
+          {
+            "playerId": 8477346,
+            "sweaterNumber": 52,
+            "name": {
+              "default": "M. Weegar"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": 0,
+            "pim": 0,
+            "hits": 0,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "18:57",
+            "blockedShots": 1,
+            "shifts": 28,
+            "giveaways": 1,
+            "takeaways": 0
+          },
+          {
+            "playerId": 8477220,
+            "sweaterNumber": 88,
+            "name": {
+              "default": "N. Schmidt"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": 1,
+            "pim": 0,
+            "hits": 2,
+            "powerPlayGoals": 0,
+            "sog": 1,
+            "faceoffWinningPctg": 0.0,
+            "toi": "17:10",
+            "blockedShots": 2,
+            "shifts": 24,
+            "giveaways": 0,
+            "takeaways": 1
+          },
+          {
+            "playerId": 8479410,
+            "sweaterNumber": 98,
+            "name": {
+              "default": "M. Sergachev",
+              "cs": "M. Sergačov",
+              "fi": "M. Sergatshov",
+              "sk": "M. Sergačov"
+            },
+            "position": "D",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 1,
+            "pim": 2,
+            "hits": 1,
+            "powerPlayGoals": 0,
+            "sog": 0,
+            "faceoffWinningPctg": 0.0,
+            "toi": "22:35",
+            "blockedShots": 0,
+            "shifts": 28,
+            "giveaways": 0,
+            "takeaways": 0
+          }
+        ],
+        "goalies": [
+          {
+            "playerId": 8482657,
+            "sweaterNumber": 33,
+            "name": {
+              "default": "S. Cossa"
+            },
+            "position": "G",
+            "evenStrengthShotsAgainst": "0/0",
+            "powerPlayShotsAgainst": "0/0",
+            "shorthandedShotsAgainst": "0/0",
+            "saveShotsAgainst": "0/0",
+            "evenStrengthGoalsAgainst": 0,
+            "powerPlayGoalsAgainst": 0,
+            "shorthandedGoalsAgainst": 0,
+            "pim": 0,
+            "goalsAgainst": 0,
+            "toi": "00:00",
+            "starter": false,
+            "shotsAgainst": 0,
+            "saves": 0
+          },
+          {
+            "playerId": 8478872,
+            "sweaterNumber": 70,
+            "name": {
+              "default": "K. Vejmelka"
+            },
+            "position": "G",
+            "evenStrengthShotsAgainst": "14/16",
+            "powerPlayShotsAgainst": "1/1",
+            "shorthandedShotsAgainst": "0/0",
+            "saveShotsAgainst": "15/17",
+            "savePctg": 0.882353,
+            "evenStrengthGoalsAgainst": 2,
+            "powerPlayGoalsAgainst": 0,
+            "shorthandedGoalsAgainst": 0,
+            "pim": 0,
+            "goalsAgainst": 2,
+            "toi": "60:00",
+            "starter": true,
+            "decision": "W",
+            "shotsAgainst": 17,
+            "saves": 15
+          }
+        ]
+      }
+    },
+    "gameOutcome": {
+      "lastPeriodType": "REG"
     }
   }
 }
