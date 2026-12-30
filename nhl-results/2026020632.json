@@ -1,6 +1,6 @@
 {
   "gameId": "2026020632",
-  "fetchedAt": "2026-12-30T01:25:56.375960+00:00",
+  "fetchedAt": "2026-12-30T02:30:36.139232+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020632,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-06:00",
     "venueTimezone": "America/Edmonton",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -54,8 +54,8 @@
         "default": "San Jose",
         "fr": "de San Jose"
       },
-      "score": 0,
-      "sog": 0,
+      "score": 1,
+      "sog": 9,
       "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/sjs/20262027/sjs-radio.m3u8"
@@ -73,8 +73,8 @@
         "default": "Calgary",
         "fr": "de Calgary"
       },
-      "score": 1,
-      "sog": 4,
+      "score": 4,
+      "sog": 17,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/cgy/20262027/cgy-radio.m3u8"
@@ -89,56 +89,56 @@
         "awayTeam": {
           "forwards": [
             {
-              "playerId": 8480848,
+              "playerId": 8480748,
               "name": {
-                "default": "T. Dellandrea"
+                "default": "K. Sherwood"
               },
-              "sweaterNumber": 10,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8480848.png",
-              "totalSOI": 51
+              "sweaterNumber": 44,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8480748.png",
+              "totalSOI": 505
             },
             {
-              "playerId": 8476624,
+              "playerId": 8475726,
               "name": {
-                "default": "B. Goodrow"
+                "default": "T. Toffoli"
               },
-              "sweaterNumber": 23,
+              "sweaterNumber": 73,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8476624.png",
-              "totalSOI": 32
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8475726.png",
+              "totalSOI": 434
             },
             {
-              "playerId": 8480825,
+              "playerId": 8477505,
               "name": {
-                "default": "P. Giles"
+                "default": "A. Wennberg"
               },
-              "sweaterNumber": 54,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8480825.png",
-              "totalSOI": 45
+              "sweaterNumber": 21,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8477505.png",
+              "totalSOI": 533
             }
           ],
           "defensemen": [
             {
-              "playerId": 8480891,
+              "playerId": 8484152,
               "name": {
-                "default": "M. Kesselring"
+                "default": "L. Cagnoni"
               },
-              "sweaterNumber": 7,
+              "sweaterNumber": 42,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8480891.png",
-              "totalSOI": 122
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484152.png",
+              "totalSOI": 722
             },
             {
-              "playerId": 8476885,
+              "playerId": 8477498,
               "name": {
-                "default": "J. Trouba"
+                "default": "D. Nurse"
               },
-              "sweaterNumber": 65,
+              "sweaterNumber": 25,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8476885.png",
-              "totalSOI": 122
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8477498.png",
+              "totalSOI": 666
             }
           ],
           "goalies": [
@@ -150,7 +150,7 @@
               "sweaterNumber": 1,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8477480.png",
-              "totalSOI": 402
+              "totalSOI": 1816
             }
           ],
           "penaltyBox": []
@@ -158,59 +158,58 @@
         "homeTeam": {
           "forwards": [
             {
-              "playerId": 8482679,
+              "playerId": 8484860,
               "name": {
-                "default": "M. Coronato"
+                "default": "M. Gridin"
               },
-              "sweaterNumber": 27,
+              "sweaterNumber": 92,
               "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8482679.png",
-              "totalSOI": 81
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484860.png",
+              "totalSOI": 430
             },
             {
-              "playerId": 8474150,
+              "playerId": 8481028,
               "name": {
-                "default": "M. Backlund"
+                "default": "M. Pospisil",
+                "cs": "M. Pospíšil",
+                "sk": "M. Pospíšil"
               },
-              "sweaterNumber": 11,
+              "sweaterNumber": 76,
               "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8474150.png",
-              "totalSOI": 93
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481028.png",
+              "totalSOI": 459
             },
             {
-              "playerId": 8481068,
+              "playerId": 8476456,
               "name": {
-                "default": "Y. Sharangovich",
-                "cs": "J. Šarangovič",
-                "fi": "J. Sharanhovitsh",
-                "sk": "J. Šarangovič"
+                "default": "J. Huberdeau"
               },
-              "sweaterNumber": 17,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481068.png",
-              "totalSOI": 102
+              "sweaterNumber": 10,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8476456.png",
+              "totalSOI": 434
             }
           ],
           "defensemen": [
             {
-              "playerId": 8484768,
+              "playerId": 8480727,
               "name": {
-                "default": "Z. Parekh"
+                "default": "Z. Whitecloud"
               },
-              "sweaterNumber": 19,
+              "sweaterNumber": 28,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484768.png",
-              "totalSOI": 129
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480727.png",
+              "totalSOI": 721
             },
             {
-              "playerId": 8478136,
+              "playerId": 8477810,
               "name": {
-                "default": "J. Middleton"
+                "default": "J. Hanley"
               },
-              "sweaterNumber": 55,
+              "sweaterNumber": 44,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8478136.png",
-              "totalSOI": 105
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8477810.png",
+              "totalSOI": 515
             }
           ],
           "goalies": [
@@ -222,7 +221,7 @@
               "sweaterNumber": 32,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481692.png",
-              "totalSOI": 402
+              "totalSOI": 1806
             }
           ],
           "penaltyBox": []
@@ -306,6 +305,284 @@
               "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020632/ev67.json",
               "homeTeamDefendingSide": "right",
               "isHome": true
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 287,
+              "strength": "ev",
+              "playerId": 8484154,
+              "firstName": {
+                "default": "Jonathan"
+              },
+              "lastName": {
+                "default": "Castagna"
+              },
+              "name": {
+                "default": "J. Castagna"
+              },
+              "teamAbbrev": {
+                "default": "CGY"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484154.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/jonathan-castagna-with-a-goal-vs-san-jose-sharks-6410298705112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/jonathan-castagna-with-a-but-vs-les-sharks-de-san-jose-6410296177112",
+              "highlightClip": 6410298705112,
+              "highlightClipFr": 6410296177112,
+              "discreteClip": 6410296178112,
+              "discreteClipFr": 6410298709112,
+              "goalsToDate": 5,
+              "awayScore": 0,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "CGY"
+              },
+              "timeInPeriod": "13:31",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8480797,
+                  "firstName": {
+                    "default": "Joel"
+                  },
+                  "lastName": {
+                    "default": "Farabee"
+                  },
+                  "name": {
+                    "default": "J. Farabee"
+                  },
+                  "assistsToDate": 17,
+                  "sweaterNumber": 86
+                },
+                {
+                  "playerId": 8478136,
+                  "firstName": {
+                    "default": "Jake",
+                    "cs": "Jacob",
+                    "de": "Jacob",
+                    "es": "Jacob",
+                    "fi": "Jacob",
+                    "sk": "Jacob",
+                    "sv": "Jacob"
+                  },
+                  "lastName": {
+                    "default": "Middleton"
+                  },
+                  "name": {
+                    "default": "J. Middleton"
+                  },
+                  "assistsToDate": 6,
+                  "sweaterNumber": 55
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020632/ev287.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 639,
+              "strength": "ev",
+              "playerId": 8482679,
+              "firstName": {
+                "default": "Matt"
+              },
+              "lastName": {
+                "default": "Coronato"
+              },
+              "name": {
+                "default": "M. Coronato"
+              },
+              "teamAbbrev": {
+                "default": "CGY"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8482679.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/matt-coronato-with-a-goal-vs-san-jose-sharks-6410299165112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/matt-coronato-with-a-but-vs-les-sharks-de-san-jose-6410299164112",
+              "highlightClip": 6410299165112,
+              "highlightClipFr": 6410299164112,
+              "discreteClip": 6410300017112,
+              "discreteClipFr": 6410299920112,
+              "goalsToDate": 9,
+              "awayScore": 0,
+              "homeScore": 3,
+              "leadingTeamAbbrev": {
+                "default": "CGY"
+              },
+              "timeInPeriod": "06:57",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8474150,
+                  "firstName": {
+                    "default": "Mikael"
+                  },
+                  "lastName": {
+                    "default": "Backlund"
+                  },
+                  "name": {
+                    "default": "M. Backlund"
+                  },
+                  "assistsToDate": 10,
+                  "sweaterNumber": 11
+                },
+                {
+                  "playerId": 8483495,
+                  "firstName": {
+                    "default": "Simon",
+                    "cs": "Šimon",
+                    "sk": "Šimon"
+                  },
+                  "lastName": {
+                    "default": "Nemec"
+                  },
+                  "name": {
+                    "default": "S. Nemec",
+                    "cs": "Š. Nemec",
+                    "sk": "Š. Nemec"
+                  },
+                  "assistsToDate": 16,
+                  "sweaterNumber": 71
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020632/ev639.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 658,
+              "strength": "ev",
+              "playerId": 8484860,
+              "firstName": {
+                "default": "Matvei"
+              },
+              "lastName": {
+                "default": "Gridin"
+              },
+              "name": {
+                "default": "M. Gridin"
+              },
+              "teamAbbrev": {
+                "default": "CGY"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484860.png",
+              "goalsToDate": 9,
+              "awayScore": 0,
+              "homeScore": 4,
+              "leadingTeamAbbrev": {
+                "default": "CGY"
+              },
+              "timeInPeriod": "08:40",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8481028,
+                  "firstName": {
+                    "default": "Martin"
+                  },
+                  "lastName": {
+                    "default": "Pospisil",
+                    "cs": "Pospíšil",
+                    "sk": "Pospíšil"
+                  },
+                  "name": {
+                    "default": "M. Pospisil",
+                    "cs": "M. Pospíšil",
+                    "sk": "M. Pospíšil"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 76
+                },
+                {
+                  "playerId": 8476456,
+                  "firstName": {
+                    "default": "Jonathan"
+                  },
+                  "lastName": {
+                    "default": "Huberdeau"
+                  },
+                  "name": {
+                    "default": "J. Huberdeau"
+                  },
+                  "assistsToDate": 4,
+                  "sweaterNumber": 10
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020632/ev658.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 680,
+              "strength": "ev",
+              "playerId": 8484227,
+              "firstName": {
+                "default": "Will"
+              },
+              "lastName": {
+                "default": "Smith"
+              },
+              "name": {
+                "default": "W. Smith"
+              },
+              "teamAbbrev": {
+                "default": "SJS"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484227.png",
+              "goalsToDate": 19,
+              "awayScore": 1,
+              "homeScore": 4,
+              "leadingTeamAbbrev": {
+                "default": "CGY"
+              },
+              "timeInPeriod": "10:16",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8486103,
+                  "firstName": {
+                    "default": "Ivar"
+                  },
+                  "lastName": {
+                    "default": "Stenberg"
+                  },
+                  "name": {
+                    "default": "I. Stenberg"
+                  },
+                  "assistsToDate": 19,
+                  "sweaterNumber": 41
+                },
+                {
+                  "playerId": 8477498,
+                  "firstName": {
+                    "default": "Darnell"
+                  },
+                  "lastName": {
+                    "default": "Nurse"
+                  },
+                  "name": {
+                    "default": "D. Nurse"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 25
+                }
+              ],
+              "homeTeamDefendingSide": "left",
+              "isHome": false
             }
           ]
         }
@@ -318,13 +595,104 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "penalties": []
+          "penalties": [
+            {
+              "timeInPeriod": "11:27",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Joel"
+                },
+                "lastName": {
+                  "default": "Hanley"
+                },
+                "sweaterNumber": 44
+              },
+              "teamAbbrev": {
+                "default": "CGY"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Macklin"
+                },
+                "lastName": {
+                  "default": "Celebrini"
+                },
+                "sweaterNumber": 71
+              },
+              "descKey": "tripping"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "01:08",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Adam"
+                },
+                "lastName": {
+                  "default": "Gaudette"
+                },
+                "sweaterNumber": 81
+              },
+              "teamAbbrev": {
+                "default": "SJS"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Matt"
+                },
+                "lastName": {
+                  "default": "Coronato"
+                },
+                "sweaterNumber": 27
+              },
+              "descKey": "slashing"
+            },
+            {
+              "timeInPeriod": "02:42",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Joel"
+                },
+                "lastName": {
+                  "default": "Farabee"
+                },
+                "sweaterNumber": 86
+              },
+              "teamAbbrev": {
+                "default": "CGY"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Michael"
+                },
+                "lastName": {
+                  "default": "Kesselring"
+                },
+                "sweaterNumber": 7
+              },
+              "descKey": "cross-checking"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "12:55",
-      "secondsRemaining": 775,
+      "timeRemaining": "09:12",
+      "secondsRemaining": 552,
       "running": true,
       "inIntermission": false
     }

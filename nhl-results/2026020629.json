@@ -1,6 +1,6 @@
 {
   "gameId": "2026020629",
-  "fetchedAt": "2026-12-30T01:25:56.288387+00:00",
+  "fetchedAt": "2026-12-30T02:30:35.781500+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020629,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-05:00",
     "venueTimezone": "America/New_York",
     "periodDescriptor": {
-      "number": 2,
+      "number": 3,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -54,8 +54,8 @@
         "default": "Detroit",
         "fr": "de Detroit"
       },
-      "score": 2,
-      "sog": 12,
+      "score": 3,
+      "sog": 21,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/det/20262027/det-radio.m3u8"
@@ -73,8 +73,8 @@
         "default": "New York",
         "fr": "de New York"
       },
-      "score": 4,
-      "sog": 16,
+      "score": 5,
+      "sog": 22,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/nyr/20262027/nyr-radio.m3u8"
@@ -89,26 +89,6 @@
         "awayTeam": {
           "forwards": [
             {
-              "playerId": 8482078,
-              "name": {
-                "default": "L. Raymond"
-              },
-              "sweaterNumber": 23,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482078.png",
-              "totalSOI": 404
-            },
-            {
-              "playerId": 8477429,
-              "name": {
-                "default": "A. Copp"
-              },
-              "sweaterNumber": 18,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477429.png",
-              "totalSOI": 505
-            },
-            {
               "playerId": 8483464,
               "name": {
                 "default": "M. Kasper"
@@ -116,10 +96,20 @@
               "sweaterNumber": 92,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8483464.png",
-              "totalSOI": 515
+              "totalSOI": 969
             }
           ],
           "defensemen": [
+            {
+              "playerId": 8475279,
+              "name": {
+                "default": "B. Chiarot"
+              },
+              "sweaterNumber": 8,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8475279.png",
+              "totalSOI": 750
+            },
             {
               "playerId": 8482762,
               "name": {
@@ -128,17 +118,27 @@
               "sweaterNumber": 77,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482762.png",
-              "totalSOI": 582
+              "totalSOI": 1244
             },
             {
-              "playerId": 8475753,
+              "playerId": 8481607,
               "name": {
-                "default": "J. Faulk"
+                "default": "A. Johansson"
               },
-              "sweaterNumber": 72,
+              "sweaterNumber": 20,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8475753.png",
-              "totalSOI": 510
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481607.png",
+              "totalSOI": 1029
+            },
+            {
+              "playerId": 8483679,
+              "name": {
+                "default": "A. Johansson"
+              },
+              "sweaterNumber": 42,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8483679.png",
+              "totalSOI": 639
             }
           ],
           "goalies": [
@@ -150,7 +150,7 @@
               "sweaterNumber": 80,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8480193.png",
-              "totalSOI": 1607
+              "totalSOI": 3061
             }
           ],
           "penaltyBox": []
@@ -158,47 +158,27 @@
         "homeTeam": {
           "forwards": [
             {
-              "playerId": 8475765,
+              "playerId": 8484210,
               "name": {
-                "default": "V. Tarasenko"
+                "default": "G. Perreault"
               },
-              "sweaterNumber": 91,
+              "sweaterNumber": 94,
               "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475765.png",
-              "totalSOI": 390
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8484210.png",
+              "totalSOI": 1006
             },
             {
-              "playerId": 8480802,
+              "playerId": 8482109,
               "name": {
-                "default": "R. McLeod"
+                "default": "A. Lafrenière"
               },
-              "sweaterNumber": 71,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480802.png",
-              "totalSOI": 398
-            },
-            {
-              "playerId": 8482157,
-              "name": {
-                "default": "W. Cuylle"
-              },
-              "sweaterNumber": 50,
+              "sweaterNumber": 13,
               "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482157.png",
-              "totalSOI": 388
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482109.png",
+              "totalSOI": 1101
             }
           ],
           "defensemen": [
-            {
-              "playerId": 8479323,
-              "name": {
-                "default": "A. Fox"
-              },
-              "sweaterNumber": 23,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
-              "totalSOI": 717
-            },
             {
               "playerId": 8478882,
               "name": {
@@ -207,7 +187,27 @@
               "sweaterNumber": 44,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8478882.png",
-              "totalSOI": 442
+              "totalSOI": 1052
+            },
+            {
+              "playerId": 8477969,
+              "name": {
+                "default": "M. Pettersson"
+              },
+              "sweaterNumber": 26,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477969.png",
+              "totalSOI": 1121
+            },
+            {
+              "playerId": 8481525,
+              "name": {
+                "default": "M. Robertson"
+              },
+              "sweaterNumber": 29,
+              "positionCode": "D",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481525.png",
+              "totalSOI": 627
             }
           ],
           "goalies": [
@@ -219,7 +219,7 @@
               "sweaterNumber": 33,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482193.png",
-              "totalSOI": 1607
+              "totalSOI": 3072
             }
           ],
           "penaltyBox": []
@@ -534,6 +534,12 @@
                 "default": "NYR"
               },
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482109.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/det-nyr-lafreniere-scores-ppg-against-daniil-tarasov-6410297337112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/det-nyr-lafreniere-marque-un-but-en-a-n-contre-daniil-tarasov-6410296428112",
+              "highlightClip": 6410297337112,
+              "highlightClipFr": 6410296428112,
+              "discreteClip": 6410295954112,
+              "discreteClipFr": 6410296639112,
               "goalsToDate": 18,
               "awayScore": 1,
               "homeScore": 4,
@@ -595,6 +601,12 @@
                 "default": "DET"
               },
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484160.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/det-nyr-danielson-scores-goal-against-dylan-garand-6410295962112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/det-nyr-danielson-marque-un-but-contre-dylan-garand-6410296349112",
+              "highlightClip": 6410295962112,
+              "highlightClipFr": 6410296349112,
+              "discreteClip": 6410296432112,
+              "discreteClipFr": 6410295556112,
               "goalsToDate": 1,
               "awayScore": 2,
               "homeScore": 4,
@@ -608,8 +620,151 @@
               "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020629/ev571.json",
               "homeTeamDefendingSide": "left",
               "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 585,
+              "strength": "ev",
+              "playerId": 8475765,
+              "firstName": {
+                "default": "Vladimir"
+              },
+              "lastName": {
+                "default": "Tarasenko"
+              },
+              "name": {
+                "default": "V. Tarasenko"
+              },
+              "teamAbbrev": {
+                "default": "NYR"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475765.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/det-nyr-tarasenko-scores-goal-against-daniil-tarasov-6410295966112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/det-nyr-tarasenko-marque-un-but-contre-daniil-tarasov-6410295563112",
+              "highlightClip": 6410295966112,
+              "highlightClipFr": 6410295563112,
+              "discreteClip": 6410297425112,
+              "discreteClipFr": 6410296555112,
+              "goalsToDate": 4,
+              "goalInGame": 2,
+              "awayScore": 2,
+              "homeScore": 5,
+              "leadingTeamAbbrev": {
+                "default": "NYR"
+              },
+              "timeInPeriod": "07:21",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8480802,
+                  "firstName": {
+                    "default": "Ryan"
+                  },
+                  "lastName": {
+                    "default": "McLeod"
+                  },
+                  "name": {
+                    "default": "R. McLeod"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 71
+                },
+                {
+                  "playerId": 8482157,
+                  "firstName": {
+                    "default": "Will"
+                  },
+                  "lastName": {
+                    "default": "Cuylle"
+                  },
+                  "name": {
+                    "default": "W. Cuylle"
+                  },
+                  "assistsToDate": 12,
+                  "sweaterNumber": 50
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020629/ev585.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 594,
+              "strength": "ev",
+              "playerId": 8479337,
+              "firstName": {
+                "default": "Alex"
+              },
+              "lastName": {
+                "default": "DeBrincat"
+              },
+              "name": {
+                "default": "A. DeBrincat"
+              },
+              "teamAbbrev": {
+                "default": "DET"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8479337.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/det-nyr-debrincat-scores-goal-against-dylan-garand-6410296375112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/det-nyr-debrincat-marque-un-but-contre-dylan-garand-6410295976112",
+              "highlightClip": 6410296375112,
+              "highlightClipFr": 6410295976112,
+              "discreteClip": 6410296067112,
+              "discreteClipFr": 6410297241112,
+              "goalsToDate": 15,
+              "awayScore": 3,
+              "homeScore": 5,
+              "leadingTeamAbbrev": {
+                "default": "NYR"
+              },
+              "timeInPeriod": "08:07",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8484794,
+                  "firstName": {
+                    "default": "Michael"
+                  },
+                  "lastName": {
+                    "default": "Brandsegg-Nygård"
+                  },
+                  "name": {
+                    "default": "M. Brandsegg-Nygård"
+                  },
+                  "assistsToDate": 11,
+                  "sweaterNumber": 28
+                },
+                {
+                  "playerId": 8484471,
+                  "firstName": {
+                    "default": "Emmitt"
+                  },
+                  "lastName": {
+                    "default": "Finnie"
+                  },
+                  "name": {
+                    "default": "E. Finnie"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 58
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020629/ev594.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": false
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": []
         }
       ],
       "threeStars": [],
@@ -710,14 +865,158 @@
                 "sweaterNumber": 13
               },
               "descKey": "hooking"
+            },
+            {
+              "timeInPeriod": "11:49",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Will"
+                },
+                "lastName": {
+                  "default": "Cuylle"
+                },
+                "sweaterNumber": 50
+              },
+              "teamAbbrev": {
+                "default": "NYR"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Lucas"
+                },
+                "lastName": {
+                  "default": "Raymond"
+                },
+                "sweaterNumber": 23
+              },
+              "descKey": "high-sticking"
+            },
+            {
+              "timeInPeriod": "15:42",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Will"
+                },
+                "lastName": {
+                  "default": "Cuylle"
+                },
+                "sweaterNumber": 50
+              },
+              "teamAbbrev": {
+                "default": "NYR"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Simon"
+                },
+                "lastName": {
+                  "default": "Edvinsson"
+                },
+                "sweaterNumber": 77
+              },
+              "descKey": "tripping"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "06:05",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Kirby"
+                },
+                "lastName": {
+                  "default": "Dach"
+                },
+                "sweaterNumber": 17
+              },
+              "teamAbbrev": {
+                "default": "DET"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Max"
+                },
+                "lastName": {
+                  "default": "Sasson"
+                },
+                "sweaterNumber": 63
+              },
+              "descKey": "holding"
+            },
+            {
+              "timeInPeriod": "08:51",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Noah"
+                },
+                "lastName": {
+                  "default": "Laba"
+                },
+                "sweaterNumber": 42
+              },
+              "teamAbbrev": {
+                "default": "NYR"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Ben"
+                },
+                "lastName": {
+                  "default": "Chiarot"
+                },
+                "sweaterNumber": 8
+              },
+              "descKey": "roughing"
+            },
+            {
+              "timeInPeriod": "08:51",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Ben"
+                },
+                "lastName": {
+                  "default": "Chiarot"
+                },
+                "sweaterNumber": 8
+              },
+              "teamAbbrev": {
+                "default": "DET"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Noah"
+                },
+                "lastName": {
+                  "default": "Laba"
+                },
+                "sweaterNumber": 42
+              },
+              "descKey": "roughing"
             }
           ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "13:13",
-      "secondsRemaining": 793,
+      "timeRemaining": "08:43",
+      "secondsRemaining": 523,
       "running": false,
       "inIntermission": false
     }
