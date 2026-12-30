@@ -1,6 +1,6 @@
 {
   "gameId": "2026020639",
-  "fetchedAt": "2026-12-30T20:53:22.966607+00:00",
+  "fetchedAt": "2026-12-30T21:51:15.345579+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020639,
@@ -1014,30 +1014,6 @@
             "powerPlayGoals": 0,
             "blockedShots": 33,
             "hits": 27
-          },
-          {
-            "playerId": 8479368,
-            "teamId": 22,
-            "sweaterNumber": 46,
-            "name": {
-              "default": "M. Jones"
-            },
-            "position": "L",
-            "gamesPlayed": 16,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plusMinus": -8,
-            "pim": 12,
-            "avgPoints": 0.0,
-            "avgTimeOnIce": "7:47",
-            "gameWinningGoals": 0,
-            "shots": 8,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 0.5,
-            "powerPlayGoals": 0,
-            "blockedShots": 3,
-            "hits": 37
           },
           {
             "playerId": 8480355,
