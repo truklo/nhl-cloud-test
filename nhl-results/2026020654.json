@@ -1,6 +1,6 @@
 {
   "gameId": "2026020654",
-  "fetchedAt": "2026-12-31T15:00:05.118661+00:00",
+  "fetchedAt": "2026-12-31T15:57:09.388593+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020654,
@@ -1139,6 +1139,30 @@
             "powerPlayGoals": 2,
             "blockedShots": 6,
             "hits": 8
+          },
+          {
+            "playerId": 8483478,
+            "teamId": 30,
+            "sweaterNumber": 61,
+            "name": {
+              "default": "R. Lorenz"
+            },
+            "position": "L",
+            "gamesPlayed": 7,
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
+            "plusMinus": -3,
+            "pim": 15,
+            "avgPoints": 0.29,
+            "avgTimeOnIce": "8:28",
+            "gameWinningGoals": 0,
+            "shots": 3,
+            "shootingPctg": 0.333333,
+            "faceoffWinningPctg": 0.0,
+            "powerPlayGoals": 0,
+            "blockedShots": 3,
+            "hits": 9
           },
           {
             "playerId": 8474578,
