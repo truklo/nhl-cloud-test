@@ -1,6 +1,6 @@
 {
   "gameId": "2026020646",
-  "fetchedAt": "2026-12-31T20:51:02.837005+00:00",
+  "fetchedAt": "2026-12-31T21:48:06.877194+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020646,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-08:00",
     "venueTimezone": "US/Pacific",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -75,8 +75,8 @@
         "default": "St. Louis",
         "fr": "de St. Louis"
       },
-      "score": 1,
-      "sog": 7,
+      "score": 3,
+      "sog": 24,
       "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/STL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/stl/20262027/stl-radio.m3u8"
@@ -95,7 +95,7 @@
         "fr": "de Vegas"
       },
       "score": 2,
-      "sog": 8,
+      "sog": 13,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/vgk/20262027/vgk-radio.m3u8"
@@ -325,6 +325,138 @@
               "isHome": true
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1541",
+              "eventId": 528,
+              "strength": "pp",
+              "playerId": 8481598,
+              "firstName": {
+                "default": "Philip"
+              },
+              "lastName": {
+                "default": "Broberg"
+              },
+              "name": {
+                "default": "P. Broberg"
+              },
+              "teamAbbrev": {
+                "default": "STL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8481598.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/stl-vgk-broberg-scores-ppg-against-carter-hart-6410364069112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/stl-vgk-broberg-marque-un-but-en-a-n-contre-carter-hart-6410364266112",
+              "highlightClip": 6410364069112,
+              "highlightClipFr": 6410364266112,
+              "discreteClip": 6410364356112,
+              "discreteClipFr": 6410362222112,
+              "goalsToDate": 9,
+              "awayScore": 2,
+              "homeScore": 2,
+              "timeInPeriod": "04:09",
+              "shotType": "slap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8483516,
+                  "firstName": {
+                    "default": "Jimmy"
+                  },
+                  "lastName": {
+                    "default": "Snuggerud"
+                  },
+                  "name": {
+                    "default": "J. Snuggerud"
+                  },
+                  "assistsToDate": 14,
+                  "sweaterNumber": 21
+                },
+                {
+                  "playerId": 8480023,
+                  "firstName": {
+                    "default": "Robert"
+                  },
+                  "lastName": {
+                    "default": "Thomas"
+                  },
+                  "name": {
+                    "default": "R. Thomas"
+                  },
+                  "assistsToDate": 34,
+                  "sweaterNumber": 18
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020646/ev528.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 690,
+              "strength": "ev",
+              "playerId": 8482077,
+              "firstName": {
+                "default": "Dylan"
+              },
+              "lastName": {
+                "default": "Holloway"
+              },
+              "name": {
+                "default": "D. Holloway"
+              },
+              "teamAbbrev": {
+                "default": "STL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8482077.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/stl-vgk-holloway-scores-goal-against-carter-hart-6410364606112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/stl-vgk-holloway-marque-un-but-contre-carter-hart-6410364909112",
+              "highlightClip": 6410364606112,
+              "highlightClipFr": 6410364909112,
+              "discreteClip": 6410363436112,
+              "discreteClipFr": 6410365288112,
+              "goalsToDate": 14,
+              "awayScore": 3,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "STL"
+              },
+              "timeInPeriod": "12:39",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8477402,
+                  "firstName": {
+                    "default": "Pavel"
+                  },
+                  "lastName": {
+                    "default": "Buchnevich",
+                    "cs": "Bučněvič",
+                    "fi": "Butshnevitsh",
+                    "sk": "Bučněvič"
+                  },
+                  "name": {
+                    "default": "P. Buchnevich",
+                    "cs": "P. Bučněvič",
+                    "fi": "P. Butshnevitsh",
+                    "sk": "P. Bučněvič"
+                  },
+                  "assistsToDate": 14,
+                  "sweaterNumber": 89
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020646/ev690.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": false
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -336,12 +468,102 @@
             "maxRegulationPeriods": 3
           },
           "penalties": []
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "02:50",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Shea"
+                },
+                "lastName": {
+                  "default": "Theodore"
+                },
+                "sweaterNumber": 27
+              },
+              "teamAbbrev": {
+                "default": "VGK"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Otto"
+                },
+                "lastName": {
+                  "default": "Stenberg"
+                },
+                "sweaterNumber": 28
+              },
+              "descKey": "high-sticking"
+            },
+            {
+              "timeInPeriod": "06:06",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Noah"
+                },
+                "lastName": {
+                  "default": "Hanifin"
+                },
+                "sweaterNumber": 15
+              },
+              "teamAbbrev": {
+                "default": "VGK"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Otto"
+                },
+                "lastName": {
+                  "default": "Stenberg"
+                },
+                "sweaterNumber": 28
+              },
+              "descKey": "cross-checking"
+            },
+            {
+              "timeInPeriod": "07:59",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Justin"
+                },
+                "lastName": {
+                  "default": "Barron"
+                },
+                "sweaterNumber": 72
+              },
+              "teamAbbrev": {
+                "default": "STL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Jack"
+                },
+                "lastName": {
+                  "default": "Eichel"
+                },
+                "sweaterNumber": 9
+              },
+              "descKey": "tripping"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "10:42",
-      "secondsRemaining": 642,
+      "timeRemaining": "13:19",
+      "secondsRemaining": 799,
       "running": false,
       "inIntermission": true
     }
