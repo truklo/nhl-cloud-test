@@ -1,6 +1,6 @@
 {
   "gameId": "2026020639",
-  "fetchedAt": "2026-12-31T01:44:11.566930+00:00",
+  "fetchedAt": "2026-12-31T02:31:24.267599+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020639,
@@ -55,7 +55,7 @@
         "fr": "d'Edmonton"
       },
       "score": 2,
-      "sog": 7,
+      "sog": 19,
       "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/EDM_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/edm/20262027/edm-radio.m3u8"
@@ -74,7 +74,7 @@
         "fr": "de Boston"
       },
       "score": 1,
-      "sog": 9,
+      "sog": 22,
       "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/BOS_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/bos/20262027/bos-radio.m3u8"
@@ -87,149 +87,15 @@
     "summary": {
       "iceSurface": {
         "awayTeam": {
-          "forwards": [
-            {
-              "playerId": 8477934,
-              "name": {
-                "default": "L. Draisaitl"
-              },
-              "sweaterNumber": 29,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8477934.png",
-              "totalSOI": 388
-            },
-            {
-              "playerId": 8478402,
-              "name": {
-                "default": "C. McDavid"
-              },
-              "sweaterNumber": 97,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8478402.png",
-              "totalSOI": 465
-            },
-            {
-              "playerId": 8481617,
-              "name": {
-                "default": "V. Podkolzin"
-              },
-              "sweaterNumber": 92,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8481617.png",
-              "totalSOI": 314
-            }
-          ],
-          "defensemen": [
-            {
-              "playerId": 8475218,
-              "name": {
-                "default": "M. Ekholm"
-              },
-              "sweaterNumber": 14,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8475218.png",
-              "totalSOI": 454
-            },
-            {
-              "playerId": 8480803,
-              "name": {
-                "default": "E. Bouchard"
-              },
-              "sweaterNumber": 2,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8480803.png",
-              "totalSOI": 450
-            }
-          ],
-          "goalies": [
-            {
-              "playerId": 8482221,
-              "name": {
-                "default": "D. Levi"
-              },
-              "sweaterNumber": 27,
-              "positionCode": "G",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482221.png",
-              "totalSOI": 1200
-            }
-          ],
+          "forwards": [],
+          "defensemen": [],
+          "goalies": [],
           "penaltyBox": []
         },
         "homeTeam": {
-          "forwards": [
-            {
-              "playerId": 8477956,
-              "name": {
-                "default": "D. Pastrnak",
-                "cs": "D. Pastrňák",
-                "sk": "D. Pastrňák"
-              },
-              "sweaterNumber": 88,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8477956.png",
-              "totalSOI": 441
-            },
-            {
-              "playerId": 8482175,
-              "name": {
-                "default": "J. Peterka"
-              },
-              "sweaterNumber": 10,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482175.png",
-              "totalSOI": 353
-            },
-            {
-              "playerId": 8478401,
-              "name": {
-                "default": "P. Zacha"
-              },
-              "sweaterNumber": 18,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8478401.png",
-              "totalSOI": 398
-            }
-          ],
-          "defensemen": [
-            {
-              "playerId": 8479325,
-              "name": {
-                "default": "C. McAvoy"
-              },
-              "sweaterNumber": 73,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8479325.png",
-              "totalSOI": 478
-            },
-            {
-              "playerId": 8481219,
-              "name": {
-                "default": "J. Aspirot"
-              },
-              "sweaterNumber": 45,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8481219.png",
-              "totalSOI": 353
-            }
-          ],
-          "goalies": [
-            {
-              "playerId": 8480022,
-              "name": {
-                "default": "M. DiPietro",
-                "cs": "M. Dipietro",
-                "de": "M. Dipietro",
-                "es": "M. Dipietro",
-                "fi": "M. Dipietro",
-                "sk": "M. Dipietro",
-                "sv": "M. Dipietro"
-              },
-              "sweaterNumber": 30,
-              "positionCode": "G",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8480022.png",
-              "totalSOI": 1200
-            }
-          ],
+          "forwards": [],
+          "defensemen": [],
+          "goalies": [],
           "penaltyBox": []
         }
       },
@@ -539,15 +405,227 @@
             "periodType": "REG",
             "maxRegulationPeriods": 3
           },
-          "penalties": []
+          "penalties": [
+            {
+              "timeInPeriod": "05:15",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Connor"
+                },
+                "lastName": {
+                  "default": "Clifton"
+                },
+                "sweaterNumber": 75
+              },
+              "teamAbbrev": {
+                "default": "BOS"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Mathieu"
+                },
+                "lastName": {
+                  "default": "Joseph"
+                },
+                "sweaterNumber": 21
+              },
+              "descKey": "roughing"
+            },
+            {
+              "timeInPeriod": "05:15",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Mathieu"
+                },
+                "lastName": {
+                  "default": "Joseph"
+                },
+                "sweaterNumber": 21
+              },
+              "teamAbbrev": {
+                "default": "EDM"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Connor"
+                },
+                "lastName": {
+                  "default": "Clifton"
+                },
+                "sweaterNumber": 75
+              },
+              "descKey": "roughing"
+            },
+            {
+              "timeInPeriod": "11:02",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Tanner"
+                },
+                "lastName": {
+                  "default": "Jeannot"
+                },
+                "sweaterNumber": 84
+              },
+              "teamAbbrev": {
+                "default": "BOS"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Justin"
+                },
+                "lastName": {
+                  "default": "Brazeau"
+                },
+                "sweaterNumber": 15
+              },
+              "descKey": "interference"
+            },
+            {
+              "timeInPeriod": "13:34",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Connor"
+                },
+                "lastName": {
+                  "default": "Murphy"
+                },
+                "sweaterNumber": 5
+              },
+              "teamAbbrev": {
+                "default": "EDM"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Marat"
+                },
+                "lastName": {
+                  "default": "Khusnutdinov",
+                  "cs": "Chusnutdinov",
+                  "fi": "Husnutdinov",
+                  "sk": "Chusnutdinov"
+                },
+                "sweaterNumber": 92
+              },
+              "descKey": "interference"
+            },
+            {
+              "timeInPeriod": "19:13",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Jonathan"
+                },
+                "lastName": {
+                  "default": "Aspirot"
+                },
+                "sweaterNumber": 45
+              },
+              "teamAbbrev": {
+                "default": "BOS"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Colton"
+                },
+                "lastName": {
+                  "default": "Dach"
+                },
+                "sweaterNumber": 34
+              },
+              "descKey": "roughing",
+              "servedBy": {
+                "default": "C. Mittelstadt"
+              }
+            },
+            {
+              "timeInPeriod": "19:13",
+              "type": "MAJ",
+              "duration": 5,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Jonathan"
+                },
+                "lastName": {
+                  "default": "Aspirot"
+                },
+                "sweaterNumber": 45
+              },
+              "teamAbbrev": {
+                "default": "BOS"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Colton"
+                },
+                "lastName": {
+                  "default": "Dach"
+                },
+                "sweaterNumber": 34
+              },
+              "descKey": "fighting"
+            },
+            {
+              "timeInPeriod": "19:13",
+              "type": "MAJ",
+              "duration": 5,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Colton"
+                },
+                "lastName": {
+                  "default": "Dach"
+                },
+                "sweaterNumber": 34
+              },
+              "teamAbbrev": {
+                "default": "EDM"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Jonathan"
+                },
+                "lastName": {
+                  "default": "Aspirot"
+                },
+                "sweaterNumber": 45
+              },
+              "descKey": "fighting"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "19:44",
-      "secondsRemaining": 1184,
+      "timeRemaining": "13:17",
+      "secondsRemaining": 797,
       "running": false,
-      "inIntermission": false
+      "inIntermission": true
+    },
+    "situation": {
+      "homeTeam": {
+        "abbrev": "BOS",
+        "strength": 4
+      },
+      "awayTeam": {
+        "abbrev": "EDM",
+        "situationDescriptions": [
+          "PP"
+        ],
+        "strength": 5
+      },
+      "situationCode": "1541",
+      "timeRemaining": "01:13",
+      "secondsRemaining": 73
     }
   }
 }
