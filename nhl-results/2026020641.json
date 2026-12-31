@@ -1,7 +1,7 @@
 {
   "gameId": "2026020641",
-  "fetchedAt": "2026-12-31T04:37:47.030545+00:00",
-  "gameState": "LIVE",
+  "fetchedAt": "2026-12-31T05:36:15.645194+00:00",
+  "gameState": "CRIT",
   "landing": {
     "id": 2026020641,
     "season": 20262027,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-08:00",
     "venueTimezone": "America/Los_Angeles",
     "periodDescriptor": {
-      "number": 2,
+      "number": 3,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -39,7 +39,7 @@
         "sequenceNumber": 202
       }
     ],
-    "gameState": "LIVE",
+    "gameState": "CRIT",
     "gameScheduleState": "OK",
     "awayTeam": {
       "id": 10,
@@ -55,7 +55,7 @@
         "fr": "de Toronto"
       },
       "score": 2,
-      "sog": 21,
+      "sog": 29,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/tor/20262027/tor-radio.m3u8"
@@ -73,8 +73,8 @@
         "default": "Los Angeles",
         "fr": "de Los Angeles"
       },
-      "score": 1,
-      "sog": 11,
+      "score": 3,
+      "sog": 22,
       "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/lak/20262027/lak-radio.m3u8"
@@ -89,6 +89,18 @@
         "awayTeam": {
           "forwards": [
             {
+              "playerId": 8476927,
+              "name": {
+                "default": "T. Blueger",
+                "cs": "T. Blugers",
+                "sk": "T. Blugers"
+              },
+              "sweaterNumber": 73,
+              "positionCode": "C",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476927.png",
+              "totalSOI": 669
+            },
+            {
               "playerId": 8479318,
               "name": {
                 "default": "A. Matthews"
@@ -96,7 +108,7 @@
               "sweaterNumber": 34,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8479318.png",
-              "totalSOI": 772
+              "totalSOI": 1296
             },
             {
               "playerId": 8476925,
@@ -106,20 +118,20 @@
               "sweaterNumber": 15,
               "positionCode": "C",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476925.png",
-              "totalSOI": 552
+              "totalSOI": 885
+            },
+            {
+              "playerId": 8484158,
+              "name": {
+                "default": "E. Cowan"
+              },
+              "sweaterNumber": 53,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484158.png",
+              "totalSOI": 1027
             }
           ],
           "defensemen": [
-            {
-              "playerId": 8476853,
-              "name": {
-                "default": "M. Rielly"
-              },
-              "sweaterNumber": 44,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476853.png",
-              "totalSOI": 778
-            },
             {
               "playerId": 8478178,
               "name": {
@@ -128,39 +140,24 @@
               "sweaterNumber": 43,
               "positionCode": "D",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8478178.png",
-              "totalSOI": 939
+              "totalSOI": 1311
             }
           ],
-          "goalies": [
-            {
-              "playerId": 8475683,
-              "name": {
-                "default": "S. Bobrovsky",
-                "cs": "S. Bobrovskij",
-                "fi": "S. Bobrovski",
-                "sk": "S. Bobrovskij"
-              },
-              "sweaterNumber": 72,
-              "positionCode": "G",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8475683.png",
-              "totalSOI": 2182
-            }
-          ],
-          "penaltyBox": [
-            {
-              "playerId": 8486067,
-              "name": {
-                "default": "G. McKenna"
-              },
-              "sweaterNumber": 92,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8486067.png",
-              "secondsRemaining": 63
-            }
-          ]
+          "goalies": [],
+          "penaltyBox": []
         },
         "homeTeam": {
           "forwards": [
+            {
+              "playerId": 8477960,
+              "name": {
+                "default": "A. Kempe"
+              },
+              "sweaterNumber": 9,
+              "positionCode": "R",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8477960.png",
+              "totalSOI": 1106
+            },
             {
               "playerId": 8482155,
               "name": {
@@ -169,39 +166,39 @@
               "sweaterNumber": 14,
               "positionCode": "R",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png",
-              "totalSOI": 779
+              "totalSOI": 1248
             },
             {
-              "playerId": 8478550,
+              "playerId": 8475287,
               "name": {
-                "default": "A. Panarin"
+                "default": "E. Haula"
               },
-              "sweaterNumber": 10,
+              "sweaterNumber": 56,
               "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
-              "totalSOI": 715
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8475287.png",
+              "totalSOI": 934
             }
           ],
           "defensemen": [
             {
-              "playerId": 8482730,
+              "playerId": 8474563,
               "name": {
-                "default": "B. Clarke"
+                "default": "D. Doughty"
               },
-              "sweaterNumber": 92,
+              "sweaterNumber": 8,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482730.png",
-              "totalSOI": 796
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8474563.png",
+              "totalSOI": 1244
             },
             {
-              "playerId": 8476979,
+              "playerId": 8476441,
               "name": {
-                "default": "E. Gustafsson"
+                "default": "J. Edmundson"
               },
-              "sweaterNumber": 64,
+              "sweaterNumber": 6,
               "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476979.png",
-              "totalSOI": 616
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476441.png",
+              "totalSOI": 1256
             }
           ],
           "goalies": [
@@ -213,21 +210,10 @@
               "sweaterNumber": 31,
               "positionCode": "G",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476341.png",
-              "totalSOI": 2182
+              "totalSOI": 3519
             }
           ],
-          "penaltyBox": [
-            {
-              "playerId": 8475692,
-              "name": {
-                "default": "M. Zuccarello"
-              },
-              "sweaterNumber": 36,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8475692.png",
-              "secondsRemaining": 49
-            }
-          ]
+          "penaltyBox": []
         }
       },
       "scoring": [
@@ -405,6 +391,12 @@
                 "default": "LAK"
               },
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/tor-lak-laferriere-scores-goal-against-sergei-bobrovsky-6410342096112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-lak-laferriere-marque-un-but-contre-sergei-bobrovsky-6410343969112",
+              "highlightClip": 6410342096112,
+              "highlightClipFr": 6410343969112,
+              "discreteClip": 6410342790112,
+              "discreteClipFr": 6410342416112,
               "goalsToDate": 16,
               "awayScore": 2,
               "homeScore": 1,
@@ -434,6 +426,119 @@
               ],
               "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020641/ev696.json",
               "homeTeamDefendingSide": "left",
+              "isHome": true
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 835,
+              "strength": "ev",
+              "playerId": 8482155,
+              "firstName": {
+                "default": "Alex"
+              },
+              "lastName": {
+                "default": "Laferriere"
+              },
+              "name": {
+                "default": "A. Laferriere"
+              },
+              "teamAbbrev": {
+                "default": "LAK"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/tor-lak-laferriere-scores-goal-against-sergei-bobrovsky-6410343613112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-lak-laferriere-marque-un-but-contre-sergei-bobrovsky-6410342837112",
+              "highlightClip": 6410343613112,
+              "highlightClipFr": 6410342837112,
+              "discreteClip": 6410344387112,
+              "discreteClipFr": 6410343321112,
+              "goalsToDate": 17,
+              "goalInGame": 2,
+              "awayScore": 2,
+              "homeScore": 2,
+              "timeInPeriod": "04:23",
+              "shotType": "tip-in",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8475208,
+                  "firstName": {
+                    "default": "Brian"
+                  },
+                  "lastName": {
+                    "default": "Dumoulin"
+                  },
+                  "name": {
+                    "default": "B. Dumoulin"
+                  },
+                  "assistsToDate": 10,
+                  "sweaterNumber": 2
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020641/ev835.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 967,
+              "strength": "ev",
+              "playerId": 8476469,
+              "firstName": {
+                "default": "Joel"
+              },
+              "lastName": {
+                "default": "Armia"
+              },
+              "name": {
+                "default": "J. Armia"
+              },
+              "teamAbbrev": {
+                "default": "LAK"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476469.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/tor-lak-armia-scores-goal-against-sergei-bobrovsky-6410344871112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-lak-armia-marque-un-but-contre-sergei-bobrovsky-6410344587112",
+              "highlightClip": 6410344871112,
+              "highlightClipFr": 6410344587112,
+              "discreteClip": 6410344323112,
+              "discreteClipFr": 6410344026112,
+              "goalsToDate": 6,
+              "awayScore": 2,
+              "homeScore": 3,
+              "leadingTeamAbbrev": {
+                "default": "LAK"
+              },
+              "timeInPeriod": "14:11",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8482730,
+                  "firstName": {
+                    "default": "Brandt"
+                  },
+                  "lastName": {
+                    "default": "Clarke"
+                  },
+                  "name": {
+                    "default": "B. Clarke"
+                  },
+                  "assistsToDate": 18,
+                  "sweaterNumber": 92
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020641/ev967.json",
+              "homeTeamDefendingSide": "right",
               "isHome": true
             }
           ]
@@ -624,27 +729,69 @@
               "descKey": "interference"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "06:42",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Jack"
+                },
+                "lastName": {
+                  "default": "Roslovic"
+                },
+                "sweaterNumber": 96
+              },
+              "teamAbbrev": {
+                "default": "TOR"
+              },
+              "descKey": "delaying-game-puck-over-glass"
+            },
+            {
+              "timeInPeriod": "18:22",
+              "type": "BEN",
+              "duration": 2,
+              "teamAbbrev": {
+                "default": "TOR"
+              },
+              "descKey": "too-many-men-on-the-ice",
+              "servedBy": {
+                "default": "B. Duhaime"
+              }
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "03:23",
-      "secondsRemaining": 203,
+      "timeRemaining": "01:21",
+      "secondsRemaining": 81,
       "running": false,
       "inIntermission": false
     },
     "situation": {
       "homeTeam": {
         "abbrev": "LAK",
-        "strength": 4
+        "situationDescriptions": [
+          "PP"
+        ],
+        "strength": 5
       },
       "awayTeam": {
         "abbrev": "TOR",
         "strength": 4
       },
-      "situationCode": "1441",
-      "timeRemaining": "00:49",
-      "secondsRemaining": 49
+      "situationCode": "1451",
+      "timeRemaining": "01:43",
+      "secondsRemaining": 103
     }
   }
 }
