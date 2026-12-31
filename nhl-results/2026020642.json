@@ -1,6 +1,6 @@
 {
   "gameId": "2026020642",
-  "fetchedAt": "2026-12-31T19:52:29.886988+00:00",
+  "fetchedAt": "2026-12-31T20:51:02.363739+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020642,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-05:00",
     "venueTimezone": "US/Eastern",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -62,7 +62,7 @@
         "fr": "de Pittsburgh"
       },
       "score": 0,
-      "sog": 5,
+      "sog": 13,
       "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/pit/20262027/pit-radio.m3u8"
@@ -81,8 +81,8 @@
         "default": "Ottawa",
         "fr": "d'Ottawa"
       },
-      "score": 3,
-      "sog": 9,
+      "score": 5,
+      "sog": 21,
       "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/OTT_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/ott/20262027/ott-radio.m3u8"
@@ -321,6 +321,149 @@
               "isHome": true
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 466,
+              "strength": "ev",
+              "playerId": 8481596,
+              "firstName": {
+                "default": "Shane"
+              },
+              "lastName": {
+                "default": "Pinto"
+              },
+              "name": {
+                "default": "S. Pinto"
+              },
+              "teamAbbrev": {
+                "default": "OTT"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8481596.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/pit-ott-pinto-scores-goal-against-arturs-silovs-6410361646112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/pit-ott-pinto-marque-un-but-contre-arturs-silovs-6410361930112",
+              "highlightClip": 6410361646112,
+              "highlightClipFr": 6410361930112,
+              "discreteClip": 6410359892112,
+              "discreteClipFr": 6410361056112,
+              "goalsToDate": 16,
+              "awayScore": 0,
+              "homeScore": 4,
+              "leadingTeamAbbrev": {
+                "default": "OTT"
+              },
+              "timeInPeriod": "01:51",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8480208,
+                  "firstName": {
+                    "default": "Drake"
+                  },
+                  "lastName": {
+                    "default": "Batherson"
+                  },
+                  "name": {
+                    "default": "D. Batherson"
+                  },
+                  "assistsToDate": 16,
+                  "sweaterNumber": 19
+                },
+                {
+                  "playerId": 8484321,
+                  "firstName": {
+                    "default": "Nikolas"
+                  },
+                  "lastName": {
+                    "default": "Matinpalo"
+                  },
+                  "name": {
+                    "default": "N. Matinpalo"
+                  },
+                  "assistsToDate": 7,
+                  "sweaterNumber": 33
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020642/ev466.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 671,
+              "strength": "ev",
+              "playerId": 8480188,
+              "firstName": {
+                "default": "Fabian"
+              },
+              "lastName": {
+                "default": "Zetterlund"
+              },
+              "name": {
+                "default": "F. Zetterlund"
+              },
+              "teamAbbrev": {
+                "default": "OTT"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8480188.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/fabian-zetterlund-with-a-goal-vs-pittsburgh-penguins-6410361092112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/fabian-zetterlund-with-a-but-vs-les-penguins-de-pittsburgh-6410362463112",
+              "highlightClip": 6410361092112,
+              "highlightClipFr": 6410362463112,
+              "discreteClip": 6410361866112,
+              "discreteClipFr": 6410360506112,
+              "goalsToDate": 4,
+              "awayScore": 0,
+              "homeScore": 5,
+              "leadingTeamAbbrev": {
+                "default": "OTT"
+              },
+              "timeInPeriod": "14:59",
+              "shotType": "backhand",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8481596,
+                  "firstName": {
+                    "default": "Shane"
+                  },
+                  "lastName": {
+                    "default": "Pinto"
+                  },
+                  "name": {
+                    "default": "S. Pinto"
+                  },
+                  "assistsToDate": 15,
+                  "sweaterNumber": 12
+                },
+                {
+                  "playerId": 8481606,
+                  "firstName": {
+                    "default": "Jordan"
+                  },
+                  "lastName": {
+                    "default": "Spence"
+                  },
+                  "name": {
+                    "default": "J. Spence"
+                  },
+                  "assistsToDate": 8,
+                  "sweaterNumber": 10
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020642/ev671.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -414,12 +557,48 @@
               "descKey": "holding"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "03:37",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Jake"
+                },
+                "lastName": {
+                  "default": "Sanderson"
+                },
+                "sweaterNumber": 85
+              },
+              "teamAbbrev": {
+                "default": "OTT"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Nick"
+                },
+                "lastName": {
+                  "default": "Robertson"
+                },
+                "sweaterNumber": 14
+              },
+              "descKey": "tripping"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "11:11",
-      "secondsRemaining": 671,
+      "timeRemaining": "06:15",
+      "secondsRemaining": 375,
       "running": false,
       "inIntermission": true
     }

@@ -1,6 +1,6 @@
 {
   "gameId": "2026020645",
-  "fetchedAt": "2026-12-31T19:52:29.958581+00:00",
+  "fetchedAt": "2026-12-31T20:51:02.723046+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020645,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-05:00",
     "venueTimezone": "US/Eastern",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -61,8 +61,8 @@
         "default": "Washington",
         "fr": "de Washington"
       },
-      "score": 2,
-      "sog": 7,
+      "score": 6,
+      "sog": 20,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/wsh/20262027/wsh-radio.m3u8"
@@ -80,8 +80,8 @@
         "default": "Columbus",
         "fr": "de Columbus"
       },
-      "score": 2,
-      "sog": 2,
+      "score": 3,
+      "sog": 7,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/cbj/20262027/cbj-radio.m3u8"
@@ -372,6 +372,351 @@
               "isHome": true
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 447,
+              "strength": "ev",
+              "playerId": 8471214,
+              "firstName": {
+                "default": "Alex",
+                "cs": "Alexandr",
+                "fi": "Aleksandr",
+                "sk": "Alexander"
+              },
+              "lastName": {
+                "default": "Ovechkin",
+                "cs": "Ovečkin",
+                "fi": "Ovetshkin",
+                "sk": "Ovečkin"
+              },
+              "name": {
+                "default": "A. Ovechkin",
+                "cs": "A. Ovečkin",
+                "fi": "A. Ovetshkin",
+                "sk": "A. Ovečkin"
+              },
+              "teamAbbrev": {
+                "default": "WSH"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8471214.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/wsh-cbj-ovechkin-scores-goal-against-cam-talbot-6410360572112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wsh-cbj-ovechkin-marque-un-but-contre-cam-talbot-6410362132112",
+              "highlightClip": 6410360572112,
+              "highlightClipFr": 6410362132112,
+              "discreteClip": 6410361641112,
+              "discreteClipFr": 6410360091112,
+              "goalsToDate": 4,
+              "awayScore": 3,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "WSH"
+              },
+              "timeInPeriod": "02:18",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8478440,
+                  "firstName": {
+                    "default": "Dylan"
+                  },
+                  "lastName": {
+                    "default": "Strome"
+                  },
+                  "name": {
+                    "default": "D. Strome"
+                  },
+                  "assistsToDate": 23,
+                  "sweaterNumber": 17
+                },
+                {
+                  "playerId": 8479576,
+                  "firstName": {
+                    "default": "Vincent"
+                  },
+                  "lastName": {
+                    "default": "Desharnais"
+                  },
+                  "name": {
+                    "default": "V. Desharnais"
+                  },
+                  "assistsToDate": 8,
+                  "sweaterNumber": 73
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020645/ev447.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 528,
+              "strength": "ev",
+              "playerId": 8481656,
+              "firstName": {
+                "default": "Aliaksei",
+                "cs": "Alexej",
+                "de": "Alexei",
+                "es": "Alexei",
+                "fi": "Aljaksei",
+                "sk": "Alexej"
+              },
+              "lastName": {
+                "default": "Protas"
+              },
+              "name": {
+                "default": "A. Protas"
+              },
+              "teamAbbrev": {
+                "default": "WSH"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8481656.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/wsh-cbj-protas-scores-goal-against-cam-talbot-6410362440112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wsh-cbj-protas-marque-un-but-contre-cam-talbot-6410361556112",
+              "highlightClip": 6410362440112,
+              "highlightClipFr": 6410361556112,
+              "discreteClip": 6410360970112,
+              "discreteClipFr": 6410360304112,
+              "goalsToDate": 8,
+              "awayScore": 4,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "WSH"
+              },
+              "timeInPeriod": "03:47",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8478911,
+                  "firstName": {
+                    "default": "Matt"
+                  },
+                  "lastName": {
+                    "default": "Roy"
+                  },
+                  "name": {
+                    "default": "M. Roy"
+                  },
+                  "assistsToDate": 10,
+                  "sweaterNumber": 3
+                },
+                {
+                  "playerId": 8479400,
+                  "firstName": {
+                    "default": "Pierre-Luc"
+                  },
+                  "lastName": {
+                    "default": "Dubois"
+                  },
+                  "name": {
+                    "default": "P. Dubois"
+                  },
+                  "assistsToDate": 14,
+                  "sweaterNumber": 80
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020645/ev528.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 568,
+              "strength": "ev",
+              "playerId": 8478440,
+              "firstName": {
+                "default": "Dylan"
+              },
+              "lastName": {
+                "default": "Strome"
+              },
+              "name": {
+                "default": "D. Strome"
+              },
+              "teamAbbrev": {
+                "default": "WSH"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8478440.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/wsh-cbj-strome-scores-goal-against-cam-talbot-6410362251112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wsh-cbj-strome-marque-un-but-contre-cam-talbot-6410362348112",
+              "highlightClip": 6410362251112,
+              "highlightClipFr": 6410362348112,
+              "discreteClip": 6410360788112,
+              "discreteClipFr": 6410360590112,
+              "goalsToDate": 9,
+              "awayScore": 5,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "WSH"
+              },
+              "timeInPeriod": "06:41",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8471214,
+                  "firstName": {
+                    "default": "Alex",
+                    "cs": "Alexandr",
+                    "fi": "Aleksandr",
+                    "sk": "Alexander"
+                  },
+                  "lastName": {
+                    "default": "Ovechkin",
+                    "cs": "Ovečkin",
+                    "fi": "Ovetshkin",
+                    "sk": "Ovečkin"
+                  },
+                  "name": {
+                    "default": "A. Ovechkin",
+                    "cs": "A. Ovečkin",
+                    "fi": "A. Ovetshkin",
+                    "sk": "A. Ovečkin"
+                  },
+                  "assistsToDate": 11,
+                  "sweaterNumber": 8
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020645/ev568.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 649,
+              "strength": "ev",
+              "playerId": 8482705,
+              "firstName": {
+                "default": "Cole"
+              },
+              "lastName": {
+                "default": "Sillinger"
+              },
+              "name": {
+                "default": "C. Sillinger"
+              },
+              "teamAbbrev": {
+                "default": "CBJ"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482705.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/wsh-cbj-sillinger-scores-goal-against-charlie-lindgren-6410360695112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wsh-cbj-sillinger-marque-un-but-contre-charlie-lindgren-6410360882112",
+              "highlightClip": 6410360695112,
+              "highlightClipFr": 6410360882112,
+              "discreteClip": 6410360807112,
+              "discreteClipFr": 6410362650112,
+              "goalsToDate": 10,
+              "awayScore": 5,
+              "homeScore": 3,
+              "leadingTeamAbbrev": {
+                "default": "WSH"
+              },
+              "timeInPeriod": "12:45",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8478856,
+                  "firstName": {
+                    "default": "Conor"
+                  },
+                  "lastName": {
+                    "default": "Garland"
+                  },
+                  "name": {
+                    "default": "C. Garland"
+                  },
+                  "assistsToDate": 7,
+                  "sweaterNumber": 83
+                },
+                {
+                  "playerId": 8484166,
+                  "firstName": {
+                    "default": "Adam"
+                  },
+                  "lastName": {
+                    "default": "Fantilli"
+                  },
+                  "name": {
+                    "default": "A. Fantilli"
+                  },
+                  "assistsToDate": 7,
+                  "sweaterNumber": 19
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020645/ev649.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": true
+            },
+            {
+              "situationCode": "1551",
+              "eventId": 695,
+              "strength": "ev",
+              "playerId": 8481656,
+              "firstName": {
+                "default": "Aliaksei",
+                "cs": "Alexej",
+                "de": "Alexei",
+                "es": "Alexei",
+                "fi": "Aljaksei",
+                "sk": "Alexej"
+              },
+              "lastName": {
+                "default": "Protas"
+              },
+              "name": {
+                "default": "A. Protas"
+              },
+              "teamAbbrev": {
+                "default": "WSH"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8481656.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/wsh-cbj-protas-scores-goal-against-jet-greaves-6410361702112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wsh-cbj-protas-marque-un-but-contre-jet-greaves-6410363248112",
+              "highlightClip": 6410361702112,
+              "highlightClipFr": 6410363248112,
+              "discreteClip": 6410362964112,
+              "discreteClipFr": 6410361998112,
+              "goalsToDate": 9,
+              "goalInGame": 2,
+              "awayScore": 6,
+              "homeScore": 3,
+              "leadingTeamAbbrev": {
+                "default": "WSH"
+              },
+              "timeInPeriod": "17:17",
+              "shotType": "wrist",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8479576,
+                  "firstName": {
+                    "default": "Vincent"
+                  },
+                  "lastName": {
+                    "default": "Desharnais"
+                  },
+                  "name": {
+                    "default": "V. Desharnais"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 73
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020645/ev695.json",
+              "homeTeamDefendingSide": "right",
+              "isHome": false
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -438,12 +783,48 @@
               "descKey": "high-sticking"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "04:06",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Martin"
+                },
+                "lastName": {
+                  "default": "Fehérváry"
+                },
+                "sweaterNumber": 42
+              },
+              "teamAbbrev": {
+                "default": "WSH"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Jack"
+                },
+                "lastName": {
+                  "default": "Williams"
+                },
+                "sweaterNumber": 92
+              },
+              "descKey": "interference"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "11:10",
-      "secondsRemaining": 670,
+      "timeRemaining": "09:31",
+      "secondsRemaining": 571,
       "running": false,
       "inIntermission": true
     }
