@@ -1,6 +1,6 @@
 {
   "gameId": "2026020646",
-  "fetchedAt": "2026-12-31T17:53:36.374381+00:00",
+  "fetchedAt": "2026-12-31T18:57:10.361645+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020646,
@@ -457,6 +457,30 @@
             "powerPlayGoals": 3,
             "blockedShots": 22,
             "hits": 13
+          },
+          {
+            "playerId": 8482125,
+            "teamId": 54,
+            "sweaterNumber": 10,
+            "name": {
+              "default": "A. Holtz"
+            },
+            "position": "R",
+            "gamesPlayed": 3,
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": -1,
+            "pim": 0,
+            "avgPoints": 0.33,
+            "avgTimeOnIce": "11:37",
+            "gameWinningGoals": 0,
+            "shots": 6,
+            "shootingPctg": 0.0,
+            "faceoffWinningPctg": 0.0,
+            "powerPlayGoals": 0,
+            "blockedShots": 0,
+            "hits": 1
           },
           {
             "playerId": 8480281,
