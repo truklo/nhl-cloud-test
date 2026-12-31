@@ -1,6 +1,6 @@
 {
   "gameId": "2026020645",
-  "fetchedAt": "2026-12-30T23:46:48.937154+00:00",
+  "fetchedAt": "2026-12-31T00:20:31.737277+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020645,
@@ -58,7 +58,7 @@
       },
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg",
-      "record": "21-15-0"
+      "record": "22-15-0"
     },
     "homeTeam": {
       "id": 29,
@@ -94,20 +94,20 @@
           {
             "category": "points",
             "awayLeader": {
-              "playerId": 8477949,
+              "playerId": 8484999,
               "name": {
-                "default": "A. Tuch"
+                "default": "I. Protas"
               },
               "firstName": {
-                "default": "Alex"
+                "default": "Ilya"
               },
               "lastName": {
-                "default": "Tuch"
+                "default": "Protas"
               },
-              "sweaterNumber": 89,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8477949.png",
-              "value": 4
+              "sweaterNumber": 62,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484999.png",
+              "value": 6
             },
             "homeLeader": {
               "playerId": 8482720,
@@ -142,7 +142,7 @@
               "sweaterNumber": 89,
               "positionCode": "R",
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8477949.png",
-              "value": 3
+              "value": 4
             },
             "homeLeader": {
               "playerId": 8482660,
@@ -164,20 +164,20 @@
           {
             "category": "assists",
             "awayLeader": {
-              "playerId": 8478440,
+              "playerId": 8484999,
               "name": {
-                "default": "D. Strome"
+                "default": "I. Protas"
               },
               "firstName": {
-                "default": "Dylan"
+                "default": "Ilya"
               },
               "lastName": {
-                "default": "Strome"
+                "default": "Protas"
               },
-              "sweaterNumber": 17,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8478440.png",
-              "value": 3
+              "sweaterNumber": 62,
+              "positionCode": "L",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484999.png",
+              "value": 4
             },
             "homeLeader": {
               "playerId": 8482720,
@@ -256,11 +256,11 @@
         },
         "awayTeam": {
           "teamTotals": {
-            "record": "21-15-0",
-            "gaa": 3.277778,
-            "savePctg": 0.871878,
+            "record": "22-15-0",
+            "gaa": 3.243243,
+            "savePctg": 0.872476,
             "shutouts": 3,
-            "gamesPlayed": 36
+            "gamesPlayed": 37
           },
           "leaders": [
             {
@@ -277,10 +277,10 @@
               "sweaterNumber": 48,
               "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8480313.png",
               "positionCode": "G",
-              "gamesPlayed": 29,
-              "seasonPoints": 34,
-              "record": "17-10-0",
-              "gaa": 2.78,
+              "gamesPlayed": 30,
+              "seasonPoints": 36,
+              "record": "18-10-0",
+              "gaa": 2.75,
               "savePctg": 0.893,
               "shutouts": 3
             },
@@ -368,21 +368,21 @@
               "default": "M. Roy"
             },
             "position": "D",
-            "gamesPlayed": 30,
+            "gamesPlayed": 31,
             "goals": 3,
             "assists": 9,
             "points": 12,
             "plusMinus": 5,
             "pim": 12,
-            "avgPoints": 0.4,
-            "avgTimeOnIce": "21:44",
+            "avgPoints": 0.39,
+            "avgTimeOnIce": "21:39",
             "gameWinningGoals": 0,
-            "shots": 41,
-            "shootingPctg": 0.073171,
+            "shots": 43,
+            "shootingPctg": 0.069767,
             "faceoffWinningPctg": 0.0,
             "powerPlayGoals": 0,
-            "blockedShots": 51,
-            "hits": 68
+            "blockedShots": 54,
+            "hits": 72
           },
           {
             "playerId": 8482705,
@@ -440,21 +440,21 @@
               "default": "J. Chychrun"
             },
             "position": "D",
-            "gamesPlayed": 25,
+            "gamesPlayed": 26,
             "goals": 4,
             "assists": 13,
             "points": 17,
-            "plusMinus": -5,
+            "plusMinus": -6,
             "pim": 24,
-            "avgPoints": 0.68,
-            "avgTimeOnIce": "23:20",
+            "avgPoints": 0.65,
+            "avgTimeOnIce": "23:13",
             "gameWinningGoals": 1,
-            "shots": 73,
-            "shootingPctg": 0.054795,
+            "shots": 76,
+            "shootingPctg": 0.052632,
             "faceoffWinningPctg": 0.0,
             "powerPlayGoals": 4,
-            "blockedShots": 41,
-            "hits": 15
+            "blockedShots": 43,
+            "hits": 16
           },
           {
             "playerId": 8471214,
@@ -467,21 +467,21 @@
               "sk": "A. Ovečkin"
             },
             "position": "L",
-            "gamesPlayed": 36,
+            "gamesPlayed": 37,
             "goals": 3,
             "assists": 10,
             "points": 13,
             "plusMinus": -1,
             "pim": 2,
-            "avgPoints": 0.36,
-            "avgTimeOnIce": "13:00",
+            "avgPoints": 0.35,
+            "avgTimeOnIce": "12:57",
             "gameWinningGoals": 1,
-            "shots": 60,
-            "shootingPctg": 0.05,
+            "shots": 62,
+            "shootingPctg": 0.048387,
             "faceoffWinningPctg": 0.0,
             "powerPlayGoals": 1,
             "blockedShots": 8,
-            "hits": 39
+            "hits": 41
           },
           {
             "playerId": 8478460,
@@ -515,21 +515,21 @@
               "default": "R. Leonard"
             },
             "position": "R",
-            "gamesPlayed": 36,
+            "gamesPlayed": 37,
             "goals": 14,
             "assists": 17,
             "points": 31,
             "plusMinus": -4,
             "pim": 31,
-            "avgPoints": 0.86,
-            "avgTimeOnIce": "14:41",
+            "avgPoints": 0.84,
+            "avgTimeOnIce": "14:47",
             "gameWinningGoals": 1,
-            "shots": 101,
-            "shootingPctg": 0.138614,
+            "shots": 105,
+            "shootingPctg": 0.133333,
             "faceoffWinningPctg": 1.0,
             "powerPlayGoals": 6,
             "blockedShots": 21,
-            "hits": 53
+            "hits": 54
           },
           {
             "playerId": 8478500,
@@ -611,18 +611,18 @@
               "default": "D. Strome"
             },
             "position": "C",
-            "gamesPlayed": 36,
+            "gamesPlayed": 37,
             "goals": 8,
             "assists": 22,
             "points": 30,
-            "plusMinus": -9,
+            "plusMinus": -10,
             "pim": 12,
-            "avgPoints": 0.83,
-            "avgTimeOnIce": "16:02",
+            "avgPoints": 0.81,
+            "avgTimeOnIce": "15:59",
             "gameWinningGoals": 2,
-            "shots": 70,
-            "shootingPctg": 0.114286,
-            "faceoffWinningPctg": 0.512871,
+            "shots": 71,
+            "shootingPctg": 0.112676,
+            "faceoffWinningPctg": 0.513462,
             "powerPlayGoals": 1,
             "blockedShots": 24,
             "hits": 8
@@ -687,21 +687,21 @@
               "default": "A. Protas"
             },
             "position": "L",
-            "gamesPlayed": 36,
-            "goals": 6,
-            "assists": 15,
-            "points": 21,
-            "plusMinus": 10,
+            "gamesPlayed": 37,
+            "goals": 7,
+            "assists": 16,
+            "points": 23,
+            "plusMinus": 12,
             "pim": 8,
-            "avgPoints": 0.58,
+            "avgPoints": 0.62,
             "avgTimeOnIce": "16:36",
             "gameWinningGoals": 2,
-            "shots": 72,
-            "shootingPctg": 0.083333,
+            "shots": 75,
+            "shootingPctg": 0.093333,
             "faceoffWinningPctg": 0.514286,
             "powerPlayGoals": 0,
-            "blockedShots": 15,
-            "hits": 22
+            "blockedShots": 16,
+            "hits": 24
           },
           {
             "playerId": 8476432,
@@ -783,21 +783,21 @@
               "default": "J. Kyrou"
             },
             "position": "R",
-            "gamesPlayed": 24,
+            "gamesPlayed": 25,
             "goals": 6,
             "assists": 10,
             "points": 16,
-            "plusMinus": -18,
-            "pim": 2,
-            "avgPoints": 0.67,
-            "avgTimeOnIce": "14:17",
+            "plusMinus": -20,
+            "pim": 4,
+            "avgPoints": 0.64,
+            "avgTimeOnIce": "14:09",
             "gameWinningGoals": 0,
-            "shots": 38,
-            "shootingPctg": 0.157895,
+            "shots": 39,
+            "shootingPctg": 0.153846,
             "faceoffWinningPctg": 0.333333,
             "powerPlayGoals": 2,
             "blockedShots": 7,
-            "hits": 7
+            "hits": 8
           },
           {
             "playerId": 8480043,
@@ -855,20 +855,20 @@
               "default": "J. Sourdif"
             },
             "position": "C",
-            "gamesPlayed": 34,
+            "gamesPlayed": 35,
             "goals": 5,
             "assists": 7,
             "points": 12,
-            "plusMinus": 2,
+            "plusMinus": 1,
             "pim": 20,
-            "avgPoints": 0.35,
-            "avgTimeOnIce": "13:32",
+            "avgPoints": 0.34,
+            "avgTimeOnIce": "13:29",
             "gameWinningGoals": 0,
             "shots": 47,
             "shootingPctg": 0.106383,
-            "faceoffWinningPctg": 0.519774,
+            "faceoffWinningPctg": 0.513661,
             "powerPlayGoals": 0,
-            "blockedShots": 10,
+            "blockedShots": 11,
             "hits": 49
           },
           {
@@ -879,21 +879,21 @@
               "default": "R. Sandin"
             },
             "position": "D",
-            "gamesPlayed": 9,
+            "gamesPlayed": 10,
             "goals": 2,
             "assists": 3,
             "points": 5,
             "plusMinus": -1,
             "pim": 2,
-            "avgPoints": 0.56,
-            "avgTimeOnIce": "20:33",
+            "avgPoints": 0.5,
+            "avgTimeOnIce": "20:25",
             "gameWinningGoals": 0,
             "shots": 8,
             "shootingPctg": 0.25,
             "faceoffWinningPctg": 0.0,
             "powerPlayGoals": 0,
             "blockedShots": 16,
-            "hits": 19
+            "hits": 20
           },
           {
             "playerId": 8480796,
@@ -903,21 +903,21 @@
               "default": "M. Fehérváry"
             },
             "position": "D",
-            "gamesPlayed": 36,
+            "gamesPlayed": 37,
             "goals": 0,
-            "assists": 9,
-            "points": 9,
-            "plusMinus": 1,
+            "assists": 10,
+            "points": 10,
+            "plusMinus": 3,
             "pim": 12,
-            "avgPoints": 0.25,
-            "avgTimeOnIce": "20:46",
+            "avgPoints": 0.27,
+            "avgTimeOnIce": "20:45",
             "gameWinningGoals": 0,
-            "shots": 17,
+            "shots": 21,
             "shootingPctg": 0.0,
             "faceoffWinningPctg": 0.0,
             "powerPlayGoals": 0,
-            "blockedShots": 70,
-            "hits": 65
+            "blockedShots": 71,
+            "hits": 71
           },
           {
             "playerId": 8477501,
@@ -954,21 +954,21 @@
               "default": "T. Wilson"
             },
             "position": "R",
-            "gamesPlayed": 36,
+            "gamesPlayed": 37,
             "goals": 5,
-            "assists": 9,
-            "points": 14,
-            "plusMinus": -3,
+            "assists": 10,
+            "points": 15,
+            "plusMinus": -1,
             "pim": 73,
-            "avgPoints": 0.39,
-            "avgTimeOnIce": "17:43",
+            "avgPoints": 0.41,
+            "avgTimeOnIce": "17:42",
             "gameWinningGoals": 0,
-            "shots": 57,
-            "shootingPctg": 0.087719,
+            "shots": 58,
+            "shootingPctg": 0.086207,
             "faceoffWinningPctg": 0.142857,
             "powerPlayGoals": 1,
-            "blockedShots": 30,
-            "hits": 81
+            "blockedShots": 31,
+            "hits": 83
           },
           {
             "playerId": 8475790,
@@ -1002,21 +1002,21 @@
               "default": "C. Hutson"
             },
             "position": "D",
-            "gamesPlayed": 36,
+            "gamesPlayed": 37,
             "goals": 14,
-            "assists": 20,
-            "points": 34,
-            "plusMinus": 7,
+            "assists": 21,
+            "points": 35,
+            "plusMinus": 8,
             "pim": 20,
-            "avgPoints": 0.94,
-            "avgTimeOnIce": "19:45",
+            "avgPoints": 0.95,
+            "avgTimeOnIce": "19:47",
             "gameWinningGoals": 2,
-            "shots": 87,
-            "shootingPctg": 0.16092,
+            "shots": 90,
+            "shootingPctg": 0.155556,
             "faceoffWinningPctg": 0.0,
             "powerPlayGoals": 4,
             "blockedShots": 21,
-            "hits": 38
+            "hits": 40
           },
           {
             "playerId": 8483573,
@@ -1050,21 +1050,21 @@
               "default": "I. Protas"
             },
             "position": "L",
-            "gamesPlayed": 36,
+            "gamesPlayed": 37,
             "goals": 7,
-            "assists": 13,
-            "points": 20,
-            "plusMinus": 2,
+            "assists": 15,
+            "points": 22,
+            "plusMinus": 3,
             "pim": 6,
-            "avgPoints": 0.56,
-            "avgTimeOnIce": "13:25",
+            "avgPoints": 0.59,
+            "avgTimeOnIce": "13:37",
             "gameWinningGoals": 1,
-            "shots": 44,
-            "shootingPctg": 0.159091,
-            "faceoffWinningPctg": 0.465753,
+            "shots": 46,
+            "shootingPctg": 0.152174,
+            "faceoffWinningPctg": 0.461017,
             "powerPlayGoals": 1,
-            "blockedShots": 17,
-            "hits": 18
+            "blockedShots": 18,
+            "hits": 19
           },
           {
             "playerId": 8483491,
@@ -1074,14 +1074,14 @@
               "default": "I. Miroshnichenko"
             },
             "position": "L",
-            "gamesPlayed": 13,
+            "gamesPlayed": 14,
             "goals": 2,
             "assists": 3,
             "points": 5,
-            "plusMinus": 4,
+            "plusMinus": 3,
             "pim": 8,
-            "avgPoints": 0.38,
-            "avgTimeOnIce": "9:42",
+            "avgPoints": 0.36,
+            "avgTimeOnIce": "9:32",
             "gameWinningGoals": 0,
             "shots": 17,
             "shootingPctg": 0.117647,
@@ -1098,21 +1098,21 @@
               "default": "A. Beauvillier"
             },
             "position": "R",
-            "gamesPlayed": 35,
+            "gamesPlayed": 36,
             "goals": 4,
             "assists": 7,
             "points": 11,
             "plusMinus": 1,
             "pim": 4,
             "avgPoints": 0.31,
-            "avgTimeOnIce": "12:21",
+            "avgTimeOnIce": "12:26",
             "gameWinningGoals": 0,
-            "shots": 38,
-            "shootingPctg": 0.105263,
-            "faceoffWinningPctg": 0.34375,
+            "shots": 42,
+            "shootingPctg": 0.095238,
+            "faceoffWinningPctg": 0.382353,
             "powerPlayGoals": 0,
             "blockedShots": 11,
-            "hits": 52
+            "hits": 53
           },
           {
             "playerId": 8479576,
@@ -1122,21 +1122,21 @@
               "default": "V. Desharnais"
             },
             "position": "D",
-            "gamesPlayed": 21,
+            "gamesPlayed": 22,
             "goals": 0,
             "assists": 7,
             "points": 7,
             "plusMinus": 16,
             "pim": 17,
-            "avgPoints": 0.33,
-            "avgTimeOnIce": "18:14",
+            "avgPoints": 0.32,
+            "avgTimeOnIce": "18:04",
             "gameWinningGoals": 0,
-            "shots": 8,
+            "shots": 9,
             "shootingPctg": 0.0,
             "faceoffWinningPctg": 0.0,
             "powerPlayGoals": 0,
             "blockedShots": 33,
-            "hits": 36
+            "hits": 40
           },
           {
             "playerId": 8476923,
@@ -1170,21 +1170,21 @@
               "default": "P. Dubois"
             },
             "position": "C",
-            "gamesPlayed": 31,
-            "goals": 8,
-            "assists": 12,
-            "points": 20,
-            "plusMinus": 2,
+            "gamesPlayed": 32,
+            "goals": 10,
+            "assists": 13,
+            "points": 23,
+            "plusMinus": 4,
             "pim": 28,
-            "avgPoints": 0.65,
-            "avgTimeOnIce": "16:44",
-            "gameWinningGoals": 2,
-            "shots": 46,
-            "shootingPctg": 0.173913,
-            "faceoffWinningPctg": 0.470468,
-            "powerPlayGoals": 2,
-            "blockedShots": 17,
-            "hits": 21
+            "avgPoints": 0.72,
+            "avgTimeOnIce": "16:48",
+            "gameWinningGoals": 3,
+            "shots": 49,
+            "shootingPctg": 0.204082,
+            "faceoffWinningPctg": 0.468627,
+            "powerPlayGoals": 3,
+            "blockedShots": 18,
+            "hits": 22
           },
           {
             "playerId": 8482451,
@@ -1246,21 +1246,21 @@
               "default": "A. Tuch"
             },
             "position": "R",
-            "gamesPlayed": 36,
-            "goals": 19,
+            "gamesPlayed": 37,
+            "goals": 20,
             "assists": 10,
-            "points": 29,
-            "plusMinus": 8,
+            "points": 30,
+            "plusMinus": 9,
             "pim": 8,
             "avgPoints": 0.81,
-            "avgTimeOnIce": "19:22",
+            "avgTimeOnIce": "19:25",
             "gameWinningGoals": 6,
-            "shots": 92,
-            "shootingPctg": 0.206522,
-            "faceoffWinningPctg": 0.371795,
+            "shots": 97,
+            "shootingPctg": 0.206186,
+            "faceoffWinningPctg": 0.352941,
             "powerPlayGoals": 2,
             "blockedShots": 35,
-            "hits": 37
+            "hits": 38
           },
           {
             "playerId": 8482720,
@@ -1433,17 +1433,17 @@
             "name": {
               "default": "L. Thompson"
             },
-            "gamesPlayed": 29,
-            "wins": 17,
+            "gamesPlayed": 30,
+            "wins": 18,
             "losses": 10,
             "otLosses": 0,
-            "shotsAgainst": 707,
-            "goalsAgainst": 76,
-            "goalsAgainstAvg": 2.776397,
-            "savePctg": 0.892504,
+            "shotsAgainst": 727,
+            "goalsAgainst": 78,
+            "goalsAgainstAvg": 2.750137,
+            "savePctg": 0.89271,
             "shutouts": 3,
-            "saves": 631,
-            "toi": "1642:25"
+            "saves": 649,
+            "toi": "1701:44"
           },
           {
             "playerId": 8475660,
