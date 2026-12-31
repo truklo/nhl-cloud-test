@@ -1,7 +1,7 @@
 {
   "gameId": "2026020644",
-  "fetchedAt": "2026-12-31T18:57:10.317639+00:00",
-  "gameState": "PRE",
+  "fetchedAt": "2026-12-31T19:52:29.927203+00:00",
+  "gameState": "LIVE",
   "landing": {
     "id": 2026020644,
     "season": 20262027,
@@ -18,6 +18,11 @@
     "easternUTCOffset": "-05:00",
     "venueUTCOffset": "-05:00",
     "venueTimezone": "US/Eastern",
+    "periodDescriptor": {
+      "number": 1,
+      "periodType": "REG",
+      "maxRegulationPeriods": 3
+    },
     "tvBroadcasts": [
       {
         "id": 131,
@@ -41,7 +46,7 @@
         "sequenceNumber": 223
       }
     ],
-    "gameState": "PRE",
+    "gameState": "LIVE",
     "gameScheduleState": "OK",
     "awayTeam": {
       "id": 8,
@@ -56,11 +61,12 @@
         "default": "Montréal",
         "fr": "de Montréal"
       },
+      "score": 1,
+      "sog": 6,
       "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/mtl/20262027/mtl-radio.m3u8",
-      "radioLinkFr": "https://d2igy0yla8zi0u.cloudfront.net/mtl/20262027/mtl-fr-radio.m3u8",
-      "record": "20-13-8"
+      "radioLinkFr": "https://d2igy0yla8zi0u.cloudfront.net/mtl/20262027/mtl-fr-radio.m3u8"
     },
     "homeTeam": {
       "id": 14,
@@ -75,1498 +81,284 @@
         "default": "Tampa Bay",
         "fr": "de Tampa Bay"
       },
+      "score": 1,
+      "sog": 9,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/tbl/20262027/tbl-radio.m3u8",
-      "record": "20-14-6"
+      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/tbl/20262027/tbl-radio.m3u8"
     },
     "shootoutInUse": true,
     "maxPeriods": 5,
     "regPeriods": 3,
     "otInUse": true,
     "tiesInUse": false,
-    "ticketsLink": "https://www.ticketmaster.com/event/0D0064F8CF9A9E3D?brand=nhl&wt.mc_id=NHL_LEAGUE_TBL_GAMECENTER_PREVIEW_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_TBL&utm_content=GAMECENTER_PREVIEW_GM21",
-    "ticketsLinkFr": "https://www.ticketmaster.com/event/0D0064F8CF9A9E3D?brand=nhl&wt.mc_id=NHL_LEAGUE_TBL_GAMECENTER_PREVIEW_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_TBL&utm_content=GAMECENTER_PREVIEW_GM21",
-    "matchup": {
-      "season": 20262027,
-      "gameType": 2,
-      "skaterComparison": {
-        "contextLabel": "last_5_games",
-        "contextSeason": 20262027,
-        "leaders": [
-          {
-            "category": "points",
-            "awayLeader": {
-              "playerId": 8483457,
-              "name": {
-                "default": "L. Hutson"
-              },
-              "firstName": {
-                "default": "Lane"
-              },
-              "lastName": {
-                "default": "Hutson"
-              },
-              "sweaterNumber": 48,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483457.png",
-              "value": 7
-            },
-            "homeLeader": {
-              "playerId": 8479705,
-              "name": {
-                "default": "J. Viel"
-              },
-              "firstName": {
-                "default": "Jeffrey"
-              },
-              "lastName": {
-                "default": "Viel"
-              },
-              "sweaterNumber": 25,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8479705.png",
-              "value": 4
-            }
-          },
-          {
-            "category": "goals",
-            "awayLeader": {
-              "playerId": 8482737,
-              "name": {
-                "default": "Z. Bolduc"
-              },
-              "firstName": {
-                "default": "Zachary"
-              },
-              "lastName": {
-                "default": "Bolduc"
-              },
-              "sweaterNumber": 76,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482737.png",
-              "value": 3
-            },
-            "homeLeader": {
-              "playerId": 8482518,
-              "name": {
-                "default": "L. Mercuri"
-              },
-              "firstName": {
-                "default": "Lucas"
-              },
-              "lastName": {
-                "default": "Mercuri"
-              },
-              "sweaterNumber": 11,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482518.png",
-              "value": 3
-            }
-          },
-          {
-            "category": "assists",
-            "awayLeader": {
-              "playerId": 8483457,
-              "name": {
-                "default": "L. Hutson"
-              },
-              "firstName": {
-                "default": "Lane"
-              },
-              "lastName": {
-                "default": "Hutson"
-              },
-              "sweaterNumber": 48,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483457.png",
-              "value": 6
-            },
-            "homeLeader": {
-              "playerId": 8479705,
-              "name": {
-                "default": "J. Viel"
-              },
-              "firstName": {
-                "default": "Jeffrey"
-              },
-              "lastName": {
-                "default": "Viel"
-              },
-              "sweaterNumber": 25,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8479705.png",
-              "value": 4
-            }
-          }
-        ]
-      },
-      "goalieComparison": {
-        "contextLabel": "regular_season",
-        "contextSeason": 20262027,
-        "homeTeam": {
-          "teamTotals": {
-            "record": "20-14-6",
-            "gaa": 3.025,
-            "savePctg": 0.882979,
-            "shutouts": 0,
-            "gamesPlayed": 40
-          },
-          "leaders": [
-            {
-              "playerId": 8483710,
-              "name": {
-                "default": "D. Hildeby"
-              },
-              "firstName": {
-                "default": "Dennis"
-              },
-              "lastName": {
-                "default": "Hildeby"
-              },
-              "sweaterNumber": 35,
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8483710.png",
-              "positionCode": "G",
-              "gamesPlayed": 13,
-              "seasonPoints": 16,
-              "record": "7-3-2",
-              "gaa": 2.98,
-              "savePctg": 0.887,
-              "shutouts": 0
-            },
-            {
-              "playerId": 8476883,
-              "name": {
-                "default": "A. Vasilevskiy",
-                "cs": "A. Vasilevskij",
-                "fi": "A. Vasilevski",
-                "sk": "A. Vasilevskij"
-              },
-              "firstName": {
-                "default": "Andrei",
-                "cs": "Andrej",
-                "sk": "Andrej"
-              },
-              "lastName": {
-                "default": "Vasilevskiy",
-                "cs": "Vasilevskij",
-                "fi": "Vasilevski",
-                "sk": "Vasilevskij"
-              },
-              "sweaterNumber": 88,
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8476883.png",
-              "positionCode": "G",
-              "gamesPlayed": 28,
-              "seasonPoints": 30,
-              "record": "13-10-4",
-              "gaa": 2.57,
-              "savePctg": 0.897,
-              "shutouts": 0
-            }
-          ]
-        },
+    "summary": {
+      "iceSurface": {
         "awayTeam": {
-          "teamTotals": {
-            "record": "20-13-8",
-            "gaa": 3.0,
-            "savePctg": 0.889488,
-            "shutouts": 2,
-            "gamesPlayed": 41
+          "forwards": [],
+          "defensemen": [],
+          "goalies": [],
+          "penaltyBox": []
+        },
+        "homeTeam": {
+          "forwards": [],
+          "defensemen": [],
+          "goalies": [],
+          "penaltyBox": []
+        }
+      },
+      "scoring": [
+        {
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
           },
-          "leaders": [
+          "goals": [
             {
-              "playerId": 8482487,
-              "name": {
-                "default": "J. Dobes"
-              },
+              "situationCode": "1541",
+              "eventId": 320,
+              "strength": "sh",
+              "playerId": 8477404,
               "firstName": {
-                "default": "Jakub"
+                "default": "Jake"
               },
               "lastName": {
-                "default": "Dobes"
+                "default": "Guentzel"
               },
-              "sweaterNumber": 75,
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482487.png",
-              "positionCode": "G",
-              "gamesPlayed": 17,
-              "seasonPoints": 17,
-              "record": "7-7-3",
-              "gaa": 3.22,
-              "savePctg": 0.876,
-              "shutouts": 0
+              "name": {
+                "default": "J. Guentzel"
+              },
+              "teamAbbrev": {
+                "default": "TBL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8477404.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/mtl-tbl-guentzel-scores-shg-against-jacob-fowler-6410359270112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/mtl-tbl-guentzel-marque-un-but-en-i-n-contre-jacob-fowler-6410360822112",
+              "highlightClip": 6410359270112,
+              "highlightClipFr": 6410360822112,
+              "discreteClip": 6410358292112,
+              "discreteClipFr": 6410361122112,
+              "goalsToDate": 20,
+              "awayScore": 0,
+              "homeScore": 1,
+              "leadingTeamAbbrev": {
+                "default": "TBL"
+              },
+              "timeInPeriod": "15:58",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8482655,
+                  "firstName": {
+                    "default": "J.J."
+                  },
+                  "lastName": {
+                    "default": "Moser"
+                  },
+                  "name": {
+                    "default": "J. Moser"
+                  },
+                  "assistsToDate": 5,
+                  "sweaterNumber": 90
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020644/ev320.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
             },
             {
-              "playerId": 8484170,
-              "name": {
-                "default": "J. Fowler"
-              },
+              "situationCode": "1551",
+              "eventId": 345,
+              "strength": "ev",
+              "playerId": 8484220,
               "firstName": {
-                "default": "Jacob"
+                "default": "David"
               },
               "lastName": {
-                "default": "Fowler"
+                "default": "Reinbacher"
               },
-              "sweaterNumber": 32,
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8484170.png",
-              "positionCode": "G",
-              "gamesPlayed": 24,
-              "seasonPoints": 31,
-              "record": "13-6-5",
-              "gaa": 2.59,
-              "savePctg": 0.906,
-              "shutouts": 2
+              "name": {
+                "default": "D. Reinbacher"
+              },
+              "teamAbbrev": {
+                "default": "MTL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8484220.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/mtl-tbl-reinbacher-scores-goal-against-andrei-vasilevskiy-6410360533112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/mtl-tbl-reinbacher-marque-un-but-contre-andrei-vasilevskiy-6410360724112",
+              "highlightClip": 6410360533112,
+              "highlightClipFr": 6410360724112,
+              "discreteClip": 6410360357112,
+              "discreteClipFr": 6410360255112,
+              "goalsToDate": 1,
+              "awayScore": 1,
+              "homeScore": 1,
+              "timeInPeriod": "17:59",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8482775,
+                  "firstName": {
+                    "default": "Oliver"
+                  },
+                  "lastName": {
+                    "default": "Kapanen"
+                  },
+                  "name": {
+                    "default": "O. Kapanen"
+                  },
+                  "assistsToDate": 8,
+                  "sweaterNumber": 91
+                },
+                {
+                  "playerId": 8476479,
+                  "firstName": {
+                    "default": "Phillip"
+                  },
+                  "lastName": {
+                    "default": "Danault"
+                  },
+                  "name": {
+                    "default": "P. Danault"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 24
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020644/ev345.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": false
             }
           ]
         }
+      ],
+      "threeStars": [],
+      "penalties": [
+        {
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "06:43",
+              "type": "BEN",
+              "duration": 2,
+              "teamAbbrev": {
+                "default": "MTL"
+              },
+              "descKey": "too-many-men-on-the-ice",
+              "servedBy": {
+                "default": "B. Berard"
+              }
+            },
+            {
+              "timeInPeriod": "15:01",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "John"
+                },
+                "lastName": {
+                  "default": "Carlson"
+                },
+                "sweaterNumber": 74
+              },
+              "teamAbbrev": {
+                "default": "TBL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Josh"
+                },
+                "lastName": {
+                  "default": "Anderson"
+                },
+                "sweaterNumber": 17
+              },
+              "descKey": "interference"
+            },
+            {
+              "timeInPeriod": "20:00",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Josh"
+                },
+                "lastName": {
+                  "default": "Anderson"
+                },
+                "sweaterNumber": 17
+              },
+              "teamAbbrev": {
+                "default": "MTL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Anthony"
+                },
+                "lastName": {
+                  "default": "Cirelli"
+                },
+                "sweaterNumber": 71
+              },
+              "descKey": "roughing"
+            },
+            {
+              "timeInPeriod": "20:00",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Anthony"
+                },
+                "lastName": {
+                  "default": "Cirelli"
+                },
+                "sweaterNumber": 71
+              },
+              "teamAbbrev": {
+                "default": "TBL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Josh"
+                },
+                "lastName": {
+                  "default": "Anderson"
+                },
+                "sweaterNumber": 17
+              },
+              "descKey": "roughing"
+            }
+          ]
+        }
+      ]
+    },
+    "clock": {
+      "timeRemaining": "09:07",
+      "secondsRemaining": 547,
+      "running": false,
+      "inIntermission": true
+    },
+    "situation": {
+      "homeTeam": {
+        "abbrev": "TBL",
+        "strength": 4
       },
-      "skaterSeasonStats": {
-        "contextLabel": "regular_season",
-        "contextSeason": 20262027,
-        "skaters": [
-          {
-            "playerId": 8476875,
-            "teamId": 8,
-            "sweaterNumber": 8,
-            "name": {
-              "default": "M. Matheson"
-            },
-            "position": "D",
-            "gamesPlayed": 18,
-            "goals": 2,
-            "assists": 6,
-            "points": 8,
-            "plusMinus": 3,
-            "pim": 10,
-            "avgPoints": 0.44,
-            "avgTimeOnIce": "23:49",
-            "gameWinningGoals": 0,
-            "shots": 30,
-            "shootingPctg": 0.066667,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 34,
-            "hits": 10
-          },
-          {
-            "playerId": 8482518,
-            "teamId": 14,
-            "sweaterNumber": 11,
-            "name": {
-              "default": "L. Mercuri"
-            },
-            "position": "C",
-            "gamesPlayed": 12,
-            "goals": 4,
-            "assists": 0,
-            "points": 4,
-            "plusMinus": 0,
-            "pim": 36,
-            "avgPoints": 0.33,
-            "avgTimeOnIce": "10:09",
-            "gameWinningGoals": 0,
-            "shots": 19,
-            "shootingPctg": 0.210526,
-            "faceoffWinningPctg": 0.565574,
-            "powerPlayGoals": 0,
-            "blockedShots": 5,
-            "hits": 42
-          },
-          {
-            "playerId": 8481540,
-            "teamId": 8,
-            "sweaterNumber": 13,
-            "name": {
-              "default": "C. Caufield"
-            },
-            "position": "R",
-            "gamesPlayed": 41,
-            "goals": 16,
-            "assists": 15,
-            "points": 31,
-            "plusMinus": 0,
-            "pim": 10,
-            "avgPoints": 0.76,
-            "avgTimeOnIce": "18:35",
-            "gameWinningGoals": 3,
-            "shots": 112,
-            "shootingPctg": 0.142857,
-            "faceoffWinningPctg": 0.625,
-            "powerPlayGoals": 3,
-            "blockedShots": 3,
-            "hits": 36
-          },
-          {
-            "playerId": 8480018,
-            "teamId": 8,
-            "sweaterNumber": 14,
-            "name": {
-              "default": "N. Suzuki"
-            },
-            "position": "C",
-            "gamesPlayed": 35,
-            "goals": 15,
-            "assists": 23,
-            "points": 38,
-            "plusMinus": 4,
-            "pim": 4,
-            "avgPoints": 1.09,
-            "avgTimeOnIce": "20:29",
-            "gameWinningGoals": 1,
-            "shots": 82,
-            "shootingPctg": 0.182927,
-            "faceoffWinningPctg": 0.521583,
-            "powerPlayGoals": 3,
-            "blockedShots": 29,
-            "hits": 45
-          },
-          {
-            "playerId": 8481618,
-            "teamId": 8,
-            "sweaterNumber": 15,
-            "name": {
-              "default": "A. Newhook"
-            },
-            "position": "C",
-            "gamesPlayed": 41,
-            "goals": 8,
-            "assists": 9,
-            "points": 17,
-            "plusMinus": -3,
-            "pim": 16,
-            "avgPoints": 0.41,
-            "avgTimeOnIce": "16:28",
-            "gameWinningGoals": 0,
-            "shots": 48,
-            "shootingPctg": 0.166667,
-            "faceoffWinningPctg": 0.505017,
-            "powerPlayGoals": 0,
-            "blockedShots": 29,
-            "hits": 44
-          },
-          {
-            "playerId": 8476981,
-            "teamId": 8,
-            "sweaterNumber": 17,
-            "name": {
-              "default": "J. Anderson"
-            },
-            "position": "R",
-            "gamesPlayed": 32,
-            "goals": 9,
-            "assists": 4,
-            "points": 13,
-            "plusMinus": 1,
-            "pim": 41,
-            "avgPoints": 0.41,
-            "avgTimeOnIce": "13:58",
-            "gameWinningGoals": 1,
-            "shots": 57,
-            "shootingPctg": 0.157895,
-            "faceoffWinningPctg": 0.333333,
-            "powerPlayGoals": 0,
-            "blockedShots": 20,
-            "hits": 64
-          },
-          {
-            "playerId": 8483752,
-            "teamId": 14,
-            "sweaterNumber": 17,
-            "name": {
-              "default": "D. James"
-            },
-            "position": "C",
-            "gamesPlayed": 11,
-            "goals": 0,
-            "assists": 2,
-            "points": 2,
-            "plusMinus": -2,
-            "pim": 4,
-            "avgPoints": 0.18,
-            "avgTimeOnIce": "13:24",
-            "gameWinningGoals": 0,
-            "shots": 17,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 0.4,
-            "powerPlayGoals": 0,
-            "blockedShots": 2,
-            "hits": 24
-          },
-          {
-            "playerId": 8483515,
-            "teamId": 8,
-            "sweaterNumber": 20,
-            "name": {
-              "default": "J. Slafkovský"
-            },
-            "position": "L",
-            "gamesPlayed": 39,
-            "goals": 7,
-            "assists": 19,
-            "points": 26,
-            "plusMinus": -5,
-            "pim": 22,
-            "avgPoints": 0.67,
-            "avgTimeOnIce": "18:04",
-            "gameWinningGoals": 0,
-            "shots": 91,
-            "shootingPctg": 0.076923,
-            "faceoffWinningPctg": 0.307692,
-            "powerPlayGoals": 2,
-            "blockedShots": 40,
-            "hits": 56
-          },
-          {
-            "playerId": 8478010,
-            "teamId": 14,
-            "sweaterNumber": 21,
-            "name": {
-              "default": "B. Point"
-            },
-            "position": "C",
-            "gamesPlayed": 37,
-            "goals": 8,
-            "assists": 19,
-            "points": 27,
-            "plusMinus": 2,
-            "pim": 10,
-            "avgPoints": 0.73,
-            "avgTimeOnIce": "19:13",
-            "gameWinningGoals": 0,
-            "shots": 81,
-            "shootingPctg": 0.098765,
-            "faceoffWinningPctg": 0.506289,
-            "powerPlayGoals": 3,
-            "blockedShots": 16,
-            "hits": 5
-          },
-          {
-            "playerId": 8482087,
-            "teamId": 8,
-            "sweaterNumber": 21,
-            "name": {
-              "default": "K. Guhle"
-            },
-            "position": "D",
-            "gamesPlayed": 24,
-            "goals": 2,
-            "assists": 5,
-            "points": 7,
-            "plusMinus": 4,
-            "pim": 21,
-            "avgPoints": 0.29,
-            "avgTimeOnIce": "21:22",
-            "gameWinningGoals": 1,
-            "shots": 26,
-            "shootingPctg": 0.076923,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 40,
-            "hits": 51
-          },
-          {
-            "playerId": 8475184,
-            "teamId": 8,
-            "sweaterNumber": 22,
-            "name": {
-              "default": "C. Kreider"
-            },
-            "position": "L",
-            "gamesPlayed": 23,
-            "goals": 3,
-            "assists": 8,
-            "points": 11,
-            "plusMinus": 4,
-            "pim": 6,
-            "avgPoints": 0.48,
-            "avgTimeOnIce": "13:34",
-            "gameWinningGoals": 1,
-            "shots": 28,
-            "shootingPctg": 0.107143,
-            "faceoffWinningPctg": 0.428571,
-            "powerPlayGoals": 0,
-            "blockedShots": 8,
-            "hits": 27
-          },
-          {
-            "playerId": 8481592,
-            "teamId": 14,
-            "sweaterNumber": 22,
-            "name": {
-              "default": "J. Pelletier"
-            },
-            "position": "L",
-            "gamesPlayed": 7,
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "plusMinus": -2,
-            "pim": 0,
-            "avgPoints": 0.14,
-            "avgTimeOnIce": "12:11",
-            "gameWinningGoals": 0,
-            "shots": 6,
-            "shootingPctg": 0.166667,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 1,
-            "hits": 13
-          },
-          {
-            "playerId": 8484770,
-            "teamId": 14,
-            "sweaterNumber": 23,
-            "name": {
-              "default": "S. O'Reilly"
-            },
-            "position": "R",
-            "gamesPlayed": 16,
-            "goals": 4,
-            "assists": 1,
-            "points": 5,
-            "plusMinus": 2,
-            "pim": 5,
-            "avgPoints": 0.31,
-            "avgTimeOnIce": "13:45",
-            "gameWinningGoals": 2,
-            "shots": 20,
-            "shootingPctg": 0.2,
-            "faceoffWinningPctg": 0.520231,
-            "powerPlayGoals": 0,
-            "blockedShots": 13,
-            "hits": 45
-          },
-          {
-            "playerId": 8476479,
-            "teamId": 8,
-            "sweaterNumber": 24,
-            "name": {
-              "default": "P. Danault"
-            },
-            "position": "C",
-            "gamesPlayed": 41,
-            "goals": 4,
-            "assists": 8,
-            "points": 12,
-            "plusMinus": -3,
-            "pim": 10,
-            "avgPoints": 0.29,
-            "avgTimeOnIce": "16:18",
-            "gameWinningGoals": 0,
-            "shots": 48,
-            "shootingPctg": 0.083333,
-            "faceoffWinningPctg": 0.577551,
-            "powerPlayGoals": 0,
-            "blockedShots": 24,
-            "hits": 31
-          },
-          {
-            "playerId": 8481719,
-            "teamId": 14,
-            "sweaterNumber": 24,
-            "name": {
-              "default": "M. Crozier"
-            },
-            "position": "D",
-            "gamesPlayed": 29,
-            "goals": 0,
-            "assists": 6,
-            "points": 6,
-            "plusMinus": -3,
-            "pim": 55,
-            "avgPoints": 0.21,
-            "avgTimeOnIce": "19:45",
-            "gameWinningGoals": 0,
-            "shots": 46,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 37,
-            "hits": 42
-          },
-          {
-            "playerId": 8479705,
-            "teamId": 14,
-            "sweaterNumber": 25,
-            "name": {
-              "default": "J. Viel"
-            },
-            "position": "L",
-            "gamesPlayed": 37,
-            "goals": 1,
-            "assists": 7,
-            "points": 8,
-            "plusMinus": -3,
-            "pim": 79,
-            "avgPoints": 0.22,
-            "avgTimeOnIce": "10:18",
-            "gameWinningGoals": 0,
-            "shots": 34,
-            "shootingPctg": 0.029412,
-            "faceoffWinningPctg": 0.166667,
-            "powerPlayGoals": 0,
-            "blockedShots": 14,
-            "hits": 116
-          },
-          {
-            "playerId": 8474151,
-            "teamId": 14,
-            "sweaterNumber": 27,
-            "name": {
-              "default": "R. McDonagh"
-            },
-            "position": "D",
-            "gamesPlayed": 40,
-            "goals": 3,
-            "assists": 6,
-            "points": 9,
-            "plusMinus": 8,
-            "pim": 8,
-            "avgPoints": 0.23,
-            "avgTimeOnIce": "17:51",
-            "gameWinningGoals": 0,
-            "shots": 31,
-            "shootingPctg": 0.096774,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 48,
-            "hits": 13
-          },
-          {
-            "playerId": 8476878,
-            "teamId": 14,
-            "sweaterNumber": 28,
-            "name": {
-              "default": "Z. Girgensons"
-            },
-            "position": "C",
-            "gamesPlayed": 35,
-            "goals": 2,
-            "assists": 6,
-            "points": 8,
-            "plusMinus": -2,
-            "pim": 6,
-            "avgPoints": 0.23,
-            "avgTimeOnIce": "15:28",
-            "gameWinningGoals": 1,
-            "shots": 53,
-            "shootingPctg": 0.037736,
-            "faceoffWinningPctg": 0.506518,
-            "powerPlayGoals": 0,
-            "blockedShots": 31,
-            "hits": 104
-          },
-          {
-            "playerId": 8480995,
-            "teamId": 14,
-            "sweaterNumber": 29,
-            "name": {
-              "default": "P. Holmberg"
-            },
-            "position": "R",
-            "gamesPlayed": 24,
-            "goals": 6,
-            "assists": 7,
-            "points": 13,
-            "plusMinus": 1,
-            "pim": 20,
-            "avgPoints": 0.54,
-            "avgTimeOnIce": "14:30",
-            "gameWinningGoals": 1,
-            "shots": 40,
-            "shootingPctg": 0.15,
-            "faceoffWinningPctg": 0.478261,
-            "powerPlayGoals": 0,
-            "blockedShots": 11,
-            "hits": 22
-          },
-          {
-            "playerId": 8482132,
-            "teamId": 8,
-            "sweaterNumber": 37,
-            "name": {
-              "default": "B. Berard"
-            },
-            "position": "L",
-            "gamesPlayed": 4,
-            "goals": 0,
-            "assists": 1,
-            "points": 1,
-            "plusMinus": 1,
-            "pim": 0,
-            "avgPoints": 0.25,
-            "avgTimeOnIce": "7:05",
-            "gameWinningGoals": 0,
-            "shots": 2,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 1,
-            "hits": 5
-          },
-          {
-            "playerId": 8476826,
-            "teamId": 14,
-            "sweaterNumber": 37,
-            "name": {
-              "default": "Y. Gourde"
-            },
-            "position": "C",
-            "gamesPlayed": 17,
-            "goals": 2,
-            "assists": 2,
-            "points": 4,
-            "plusMinus": -5,
-            "pim": 9,
-            "avgPoints": 0.24,
-            "avgTimeOnIce": "15:06",
-            "gameWinningGoals": 1,
-            "shots": 23,
-            "shootingPctg": 0.086957,
-            "faceoffWinningPctg": 0.5,
-            "powerPlayGoals": 0,
-            "blockedShots": 2,
-            "hits": 32
-          },
-          {
-            "playerId": 8479542,
-            "teamId": 14,
-            "sweaterNumber": 38,
-            "name": {
-              "default": "B. Hagel"
-            },
-            "position": "L",
-            "gamesPlayed": 23,
-            "goals": 13,
-            "assists": 12,
-            "points": 25,
-            "plusMinus": 0,
-            "pim": 6,
-            "avgPoints": 1.09,
-            "avgTimeOnIce": "19:57",
-            "gameWinningGoals": 2,
-            "shots": 84,
-            "shootingPctg": 0.154762,
-            "faceoffWinningPctg": 0.333333,
-            "powerPlayGoals": 1,
-            "blockedShots": 15,
-            "hits": 13
-          },
-          {
-            "playerId": 8483686,
-            "teamId": 8,
-            "sweaterNumber": 42,
-            "name": {
-              "default": "A. Engstrom"
-            },
-            "position": "D",
-            "gamesPlayed": 26,
-            "goals": 1,
-            "assists": 1,
-            "points": 2,
-            "plusMinus": 6,
-            "pim": 6,
-            "avgPoints": 0.08,
-            "avgTimeOnIce": "12:25",
-            "gameWinningGoals": 0,
-            "shots": 19,
-            "shootingPctg": 0.052632,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 12,
-            "hits": 9
-          },
-          {
-            "playerId": 8478851,
-            "teamId": 8,
-            "sweaterNumber": 45,
-            "name": {
-              "default": "A. Carrier"
-            },
-            "position": "D",
-            "gamesPlayed": 41,
-            "goals": 2,
-            "assists": 9,
-            "points": 11,
-            "plusMinus": -1,
-            "pim": 20,
-            "avgPoints": 0.27,
-            "avgTimeOnIce": "20:10",
-            "gameWinningGoals": 1,
-            "shots": 30,
-            "shootingPctg": 0.066667,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 78,
-            "hits": 42
-          },
-          {
-            "playerId": 8483457,
-            "teamId": 8,
-            "sweaterNumber": 48,
-            "name": {
-              "default": "L. Hutson"
-            },
-            "position": "D",
-            "gamesPlayed": 41,
-            "goals": 7,
-            "assists": 33,
-            "points": 40,
-            "plusMinus": 1,
-            "pim": 20,
-            "avgPoints": 0.98,
-            "avgTimeOnIce": "25:32",
-            "gameWinningGoals": 1,
-            "shots": 87,
-            "shootingPctg": 0.08046,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 3,
-            "blockedShots": 58,
-            "hits": 12
-          },
-          {
-            "playerId": 8477149,
-            "teamId": 14,
-            "sweaterNumber": 49,
-            "name": {
-              "default": "S. Sabourin"
-            },
-            "position": "R",
-            "gamesPlayed": 24,
-            "goals": 2,
-            "assists": 3,
-            "points": 5,
-            "plusMinus": 6,
-            "pim": 80,
-            "avgPoints": 0.21,
-            "avgTimeOnIce": "9:31",
-            "gameWinningGoals": 0,
-            "shots": 16,
-            "shootingPctg": 0.125,
-            "faceoffWinningPctg": 0.555556,
-            "powerPlayGoals": 0,
-            "blockedShots": 10,
-            "hits": 68
-          },
-          {
-            "playerId": 8480426,
-            "teamId": 14,
-            "sweaterNumber": 51,
-            "name": {
-              "default": "C. D'Astous"
-            },
-            "position": "D",
-            "gamesPlayed": 38,
-            "goals": 5,
-            "assists": 13,
-            "points": 18,
-            "plusMinus": -4,
-            "pim": 28,
-            "avgPoints": 0.47,
-            "avgTimeOnIce": "17:51",
-            "gameWinningGoals": 0,
-            "shots": 55,
-            "shootingPctg": 0.090909,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 1,
-            "blockedShots": 45,
-            "hits": 54
-          },
-          {
-            "playerId": 8480865,
-            "teamId": 8,
-            "sweaterNumber": 53,
-            "name": {
-              "default": "N. Dobson"
-            },
-            "position": "D",
-            "gamesPlayed": 41,
-            "goals": 2,
-            "assists": 9,
-            "points": 11,
-            "plusMinus": 0,
-            "pim": 26,
-            "avgPoints": 0.27,
-            "avgTimeOnIce": "21:03",
-            "gameWinningGoals": 0,
-            "shots": 87,
-            "shootingPctg": 0.022989,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 58,
-            "hits": 39
-          },
-          {
-            "playerId": 8477404,
-            "teamId": 14,
-            "sweaterNumber": 59,
-            "name": {
-              "default": "J. Guentzel"
-            },
-            "position": "C",
-            "gamesPlayed": 39,
-            "goals": 19,
-            "assists": 21,
-            "points": 40,
-            "plusMinus": 11,
-            "pim": 24,
-            "avgPoints": 1.03,
-            "avgTimeOnIce": "20:52",
-            "gameWinningGoals": 4,
-            "shots": 99,
-            "shootingPctg": 0.191919,
-            "faceoffWinningPctg": 0.390244,
-            "powerPlayGoals": 4,
-            "blockedShots": 15,
-            "hits": 17
-          },
-          {
-            "playerId": 8483424,
-            "teamId": 8,
-            "sweaterNumber": 62,
-            "name": {
-              "default": "O. Beck"
-            },
-            "position": "C",
-            "gamesPlayed": 25,
-            "goals": 2,
-            "assists": 4,
-            "points": 6,
-            "plusMinus": 2,
-            "pim": 13,
-            "avgPoints": 0.24,
-            "avgTimeOnIce": "9:18",
-            "gameWinningGoals": 0,
-            "shots": 23,
-            "shootingPctg": 0.086957,
-            "faceoffWinningPctg": 0.5,
-            "powerPlayGoals": 0,
-            "blockedShots": 17,
-            "hits": 55
-          },
-          {
-            "playerId": 8484403,
-            "teamId": 8,
-            "sweaterNumber": 63,
-            "name": {
-              "default": "F. Xhekaj"
-            },
-            "position": "L",
-            "gamesPlayed": 19,
-            "goals": 2,
-            "assists": 2,
-            "points": 4,
-            "plusMinus": -1,
-            "pim": 51,
-            "avgPoints": 0.21,
-            "avgTimeOnIce": "7:54",
-            "gameWinningGoals": 0,
-            "shots": 24,
-            "shootingPctg": 0.083333,
-            "faceoffWinningPctg": 0.409091,
-            "powerPlayGoals": 0,
-            "blockedShots": 6,
-            "hits": 64
-          },
-          {
-            "playerId": 8484220,
-            "teamId": 8,
-            "sweaterNumber": 64,
-            "name": {
-              "default": "D. Reinbacher"
-            },
-            "position": "D",
-            "gamesPlayed": 13,
-            "goals": 0,
-            "assists": 4,
-            "points": 4,
-            "plusMinus": 3,
-            "pim": 4,
-            "avgPoints": 0.31,
-            "avgTimeOnIce": "14:43",
-            "gameWinningGoals": 0,
-            "shots": 12,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 4,
-            "hits": 15
-          },
-          {
-            "playerId": 8478133,
-            "teamId": 8,
-            "sweaterNumber": 71,
-            "name": {
-              "default": "J. Evans"
-            },
-            "position": "C",
-            "gamesPlayed": 41,
-            "goals": 5,
-            "assists": 7,
-            "points": 12,
-            "plusMinus": 3,
-            "pim": 4,
-            "avgPoints": 0.29,
-            "avgTimeOnIce": "15:59",
-            "gameWinningGoals": 3,
-            "shots": 39,
-            "shootingPctg": 0.128205,
-            "faceoffWinningPctg": 0.524272,
-            "powerPlayGoals": 0,
-            "blockedShots": 19,
-            "hits": 51
-          },
-          {
-            "playerId": 8478519,
-            "teamId": 14,
-            "sweaterNumber": 71,
-            "name": {
-              "default": "A. Cirelli"
-            },
-            "position": "C",
-            "gamesPlayed": 32,
-            "goals": 9,
-            "assists": 11,
-            "points": 20,
-            "plusMinus": -1,
-            "pim": 8,
-            "avgPoints": 0.63,
-            "avgTimeOnIce": "17:11",
-            "gameWinningGoals": 2,
-            "shots": 44,
-            "shootingPctg": 0.204545,
-            "faceoffWinningPctg": 0.521569,
-            "powerPlayGoals": 3,
-            "blockedShots": 20,
-            "hits": 23
-          },
-          {
-            "playerId": 8482964,
-            "teamId": 8,
-            "sweaterNumber": 72,
-            "name": {
-              "default": "A. Xhekaj"
-            },
-            "position": "D",
-            "gamesPlayed": 40,
-            "goals": 1,
-            "assists": 4,
-            "points": 5,
-            "plusMinus": -3,
-            "pim": 63,
-            "avgPoints": 0.13,
-            "avgTimeOnIce": "13:47",
-            "gameWinningGoals": 0,
-            "shots": 39,
-            "shootingPctg": 0.025641,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 29,
-            "hits": 121
-          },
-          {
-            "playerId": 8474590,
-            "teamId": 14,
-            "sweaterNumber": 74,
-            "name": {
-              "default": "J. Carlson"
-            },
-            "position": "D",
-            "gamesPlayed": 40,
-            "goals": 9,
-            "assists": 21,
-            "points": 30,
-            "plusMinus": -6,
-            "pim": 12,
-            "avgPoints": 0.75,
-            "avgTimeOnIce": "19:48",
-            "gameWinningGoals": 2,
-            "shots": 103,
-            "shootingPctg": 0.087379,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 4,
-            "blockedShots": 41,
-            "hits": 31
-          },
-          {
-            "playerId": 8482737,
-            "teamId": 8,
-            "sweaterNumber": 76,
-            "name": {
-              "default": "Z. Bolduc"
-            },
-            "position": "R",
-            "gamesPlayed": 34,
-            "goals": 11,
-            "assists": 5,
-            "points": 16,
-            "plusMinus": 7,
-            "pim": 8,
-            "avgPoints": 0.47,
-            "avgTimeOnIce": "14:23",
-            "gameWinningGoals": 4,
-            "shots": 53,
-            "shootingPctg": 0.207547,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 4,
-            "blockedShots": 10,
-            "hits": 56
-          },
-          {
-            "playerId": 8475167,
-            "teamId": 14,
-            "sweaterNumber": 77,
-            "name": {
-              "default": "V. Hedman"
-            },
-            "position": "D",
-            "gamesPlayed": 35,
-            "goals": 6,
-            "assists": 4,
-            "points": 10,
-            "plusMinus": -1,
-            "pim": 6,
-            "avgPoints": 0.29,
-            "avgTimeOnIce": "15:14",
-            "gameWinningGoals": 1,
-            "shots": 40,
-            "shootingPctg": 0.15,
-            "faceoffWinningPctg": 0.2,
-            "powerPlayGoals": 1,
-            "blockedShots": 27,
-            "hits": 18
-          },
-          {
-            "playerId": 8482929,
-            "teamId": 14,
-            "sweaterNumber": 78,
-            "name": {
-              "default": "E. Lilleberg"
-            },
-            "position": "D",
-            "gamesPlayed": 13,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plusMinus": -4,
-            "pim": 13,
-            "avgPoints": 0.0,
-            "avgTimeOnIce": "13:31",
-            "gameWinningGoals": 0,
-            "shots": 4,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 7,
-            "hits": 21
-          },
-          {
-            "playerId": 8478416,
-            "teamId": 14,
-            "sweaterNumber": 81,
-            "name": {
-              "default": "E. Cernak",
-              "cs": "E. Černák",
-              "sk": "E. Černák"
-            },
-            "position": "D",
-            "gamesPlayed": 31,
-            "goals": 0,
-            "assists": 12,
-            "points": 12,
-            "plusMinus": 12,
-            "pim": 19,
-            "avgPoints": 0.39,
-            "avgTimeOnIce": "18:13",
-            "gameWinningGoals": 0,
-            "shots": 37,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 39,
-            "hits": 52
-          },
-          {
-            "playerId": 8480074,
-            "teamId": 8,
-            "sweaterNumber": 85,
-            "name": {
-              "default": "A. Texier"
-            },
-            "position": "L",
-            "gamesPlayed": 40,
-            "goals": 2,
-            "assists": 5,
-            "points": 7,
-            "plusMinus": -7,
-            "pim": 20,
-            "avgPoints": 0.18,
-            "avgTimeOnIce": "13:40",
-            "gameWinningGoals": 0,
-            "shots": 68,
-            "shootingPctg": 0.029412,
-            "faceoffWinningPctg": 0.5,
-            "powerPlayGoals": 0,
-            "blockedShots": 15,
-            "hits": 46
-          },
-          {
-            "playerId": 8477946,
-            "teamId": 8,
-            "sweaterNumber": 89,
-            "name": {
-              "default": "D. Larkin"
-            },
-            "position": "C",
-            "gamesPlayed": 25,
-            "goals": 8,
-            "assists": 11,
-            "points": 19,
-            "plusMinus": -1,
-            "pim": 10,
-            "avgPoints": 0.76,
-            "avgTimeOnIce": "19:12",
-            "gameWinningGoals": 2,
-            "shots": 75,
-            "shootingPctg": 0.106667,
-            "faceoffWinningPctg": 0.5671,
-            "powerPlayGoals": 3,
-            "blockedShots": 14,
-            "hits": 15
-          },
-          {
-            "playerId": 8482655,
-            "teamId": 14,
-            "sweaterNumber": 90,
-            "name": {
-              "default": "J. Moser"
-            },
-            "position": "D",
-            "gamesPlayed": 40,
-            "goals": 0,
-            "assists": 4,
-            "points": 4,
-            "plusMinus": 6,
-            "pim": 22,
-            "avgPoints": 0.1,
-            "avgTimeOnIce": "19:15",
-            "gameWinningGoals": 0,
-            "shots": 40,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 51,
-            "hits": 30
-          },
-          {
-            "playerId": 8482775,
-            "teamId": 8,
-            "sweaterNumber": 91,
-            "name": {
-              "default": "O. Kapanen"
-            },
-            "position": "C",
-            "gamesPlayed": 34,
-            "goals": 8,
-            "assists": 7,
-            "points": 15,
-            "plusMinus": 9,
-            "pim": 8,
-            "avgPoints": 0.44,
-            "avgTimeOnIce": "11:41",
-            "gameWinningGoals": 0,
-            "shots": 44,
-            "shootingPctg": 0.181818,
-            "faceoffWinningPctg": 0.43609,
-            "powerPlayGoals": 0,
-            "blockedShots": 13,
-            "hits": 18
-          },
-          {
-            "playerId": 8482201,
-            "teamId": 14,
-            "sweaterNumber": 93,
-            "name": {
-              "default": "G. Goncalves"
-            },
-            "position": "C",
-            "gamesPlayed": 37,
-            "goals": 4,
-            "assists": 5,
-            "points": 9,
-            "plusMinus": -9,
-            "pim": 9,
-            "avgPoints": 0.24,
-            "avgTimeOnIce": "15:30",
-            "gameWinningGoals": 0,
-            "shots": 44,
-            "shootingPctg": 0.090909,
-            "faceoffWinningPctg": 0.25,
-            "powerPlayGoals": 1,
-            "blockedShots": 21,
-            "hits": 56
-          },
-          {
-            "playerId": 8484984,
-            "teamId": 8,
-            "sweaterNumber": 93,
-            "name": {
-              "default": "I. Demidov"
-            },
-            "position": "R",
-            "gamesPlayed": 5,
-            "goals": 1,
-            "assists": 1,
-            "points": 2,
-            "plusMinus": 0,
-            "pim": 2,
-            "avgPoints": 0.4,
-            "avgTimeOnIce": "16:57",
-            "gameWinningGoals": 0,
-            "shots": 12,
-            "shootingPctg": 0.083333,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 1,
-            "hits": 7
-          },
-          {
-            "playerId": 8483447,
-            "teamId": 14,
-            "sweaterNumber": 94,
-            "name": {
-              "default": "C. Geekie"
-            },
-            "position": "C",
-            "gamesPlayed": 20,
-            "goals": 4,
-            "assists": 1,
-            "points": 5,
-            "plusMinus": -1,
-            "pim": 2,
-            "avgPoints": 0.25,
-            "avgTimeOnIce": "11:27",
-            "gameWinningGoals": 1,
-            "shots": 27,
-            "shootingPctg": 0.148148,
-            "faceoffWinningPctg": 0.404762,
-            "powerPlayGoals": 0,
-            "blockedShots": 8,
-            "hits": 59
-          },
-          {
-            "playerId": 8481624,
-            "teamId": 14,
-            "sweaterNumber": 95,
-            "name": {
-              "default": "I. Mikheyev",
-              "cs": "I. Michejev",
-              "fi": "I. Mihejev",
-              "sk": "I. Michejev"
-            },
-            "position": "R",
-            "gamesPlayed": 40,
-            "goals": 7,
-            "assists": 8,
-            "points": 15,
-            "plusMinus": -5,
-            "pim": 24,
-            "avgPoints": 0.38,
-            "avgTimeOnIce": "15:57",
-            "gameWinningGoals": 2,
-            "shots": 58,
-            "shootingPctg": 0.12069,
-            "faceoffWinningPctg": 1.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 8,
-            "hits": 29
-          }
-        ]
+      "awayTeam": {
+        "abbrev": "MTL",
+        "strength": 4
       },
-      "goalieSeasonStats": {
-        "contextLabel": "regular_season",
-        "contextSeason": 20262027,
-        "goalies": [
-          {
-            "playerId": 8482487,
-            "teamId": 8,
-            "sweaterNumber": 75,
-            "name": {
-              "default": "J. Dobes"
-            },
-            "gamesPlayed": 17,
-            "wins": 7,
-            "losses": 7,
-            "otLosses": 3,
-            "shotsAgainst": 435,
-            "goalsAgainst": 54,
-            "goalsAgainstAvg": 3.215083,
-            "savePctg": 0.875862,
-            "shutouts": 0,
-            "saves": 381,
-            "toi": "1007:45"
-          },
-          {
-            "playerId": 8476883,
-            "teamId": 14,
-            "sweaterNumber": 88,
-            "name": {
-              "default": "A. Vasilevskiy",
-              "cs": "A. Vasilevskij",
-              "fi": "A. Vasilevski",
-              "sk": "A. Vasilevskij"
-            },
-            "gamesPlayed": 28,
-            "wins": 13,
-            "losses": 10,
-            "otLosses": 4,
-            "shotsAgainst": 667,
-            "goalsAgainst": 69,
-            "goalsAgainstAvg": 2.571083,
-            "savePctg": 0.896552,
-            "shutouts": 0,
-            "saves": 598,
-            "toi": "1610:13"
-          },
-          {
-            "playerId": 8483710,
-            "teamId": 14,
-            "sweaterNumber": 35,
-            "name": {
-              "default": "D. Hildeby"
-            },
-            "gamesPlayed": 13,
-            "wins": 7,
-            "losses": 3,
-            "otLosses": 2,
-            "shotsAgainst": 328,
-            "goalsAgainst": 37,
-            "goalsAgainstAvg": 2.975805,
-            "savePctg": 0.887195,
-            "shutouts": 0,
-            "saves": 291,
-            "toi": "746:01"
-          },
-          {
-            "playerId": 8484170,
-            "teamId": 8,
-            "sweaterNumber": 32,
-            "name": {
-              "default": "J. Fowler"
-            },
-            "gamesPlayed": 24,
-            "wins": 13,
-            "losses": 6,
-            "otLosses": 5,
-            "shotsAgainst": 672,
-            "goalsAgainst": 63,
-            "goalsAgainstAvg": 2.594698,
-            "savePctg": 0.90625,
-            "shutouts": 2,
-            "saves": 609,
-            "toi": "1456:49"
-          }
-        ]
-      }
+      "situationCode": "1441",
+      "timeRemaining": "02:00",
+      "secondsRemaining": 120
     }
   }
 }
