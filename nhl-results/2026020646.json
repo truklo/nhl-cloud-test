@@ -1,6 +1,6 @@
 {
   "gameId": "2026020646",
-  "fetchedAt": "2026-12-31T16:58:10.384769+00:00",
+  "fetchedAt": "2026-12-31T17:53:36.374381+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020646,
@@ -918,34 +918,6 @@
             "hits": 10
           },
           {
-            "playerId": 8480007,
-            "teamId": 54,
-            "sweaterNumber": 46,
-            "name": {
-              "default": "J. Rondbjerg",
-              "cs": "J. Röndbjerg",
-              "fi": "J. Røndbjerg",
-              "sk": "J. Röndbjerg",
-              "sv": "J. Røndbjerg"
-            },
-            "position": "R",
-            "gamesPlayed": 9,
-            "goals": 2,
-            "assists": 1,
-            "points": 3,
-            "plusMinus": 1,
-            "pim": 2,
-            "avgPoints": 0.33,
-            "avgTimeOnIce": "10:05",
-            "gameWinningGoals": 0,
-            "shots": 7,
-            "shootingPctg": 0.285714,
-            "faceoffWinningPctg": 1.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 1,
-            "hits": 1
-          },
-          {
             "playerId": 8476881,
             "teamId": 54,
             "sweaterNumber": 48,
@@ -1187,15 +1159,6 @@
             "powerPlayGoals": 1,
             "blockedShots": 42,
             "hits": 34
-          },
-          {
-            "playerId": 8485138,
-            "teamId": 54,
-            "sweaterNumber": 74,
-            "name": {
-              "default": "V. Kmec"
-            },
-            "position": "D"
           },
           {
             "playerId": 8481006,

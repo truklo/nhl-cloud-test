@@ -1,6 +1,6 @@
 {
   "gameId": "2026020648",
-  "fetchedAt": "2026-12-31T16:58:10.458459+00:00",
+  "fetchedAt": "2026-12-31T17:53:36.553419+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020648,
@@ -1387,6 +1387,14 @@
         "contextLabel": "regular_season",
         "contextSeason": 20262027,
         "goalies": [
+          {
+            "playerId": 8485012,
+            "teamId": 20,
+            "sweaterNumber": 40,
+            "name": {
+              "default": "K. Zarubin"
+            }
+          },
           {
             "playerId": 8482445,
             "teamId": 20,
