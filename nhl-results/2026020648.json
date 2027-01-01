@@ -1,6 +1,6 @@
 {
   "gameId": "2026020648",
-  "fetchedAt": "2027-01-01T01:52:10.179917+00:00",
+  "fetchedAt": "2027-01-01T02:58:47.245392+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020648,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-06:00",
     "venueTimezone": "America/Edmonton",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -55,7 +55,7 @@
         "fr": "de Winnipeg"
       },
       "score": 0,
-      "sog": 10,
+      "sog": 20,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/wpg/20262027/wpg-radio.m3u8"
@@ -73,8 +73,8 @@
         "default": "Calgary",
         "fr": "de Calgary"
       },
-      "score": 2,
-      "sog": 13,
+      "score": 3,
+      "sog": 20,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/cgy/20262027/cgy-radio.m3u8"
@@ -87,149 +87,15 @@
     "summary": {
       "iceSurface": {
         "awayTeam": {
-          "forwards": [
-            {
-              "playerId": 8478398,
-              "name": {
-                "default": "K. Connor"
-              },
-              "sweaterNumber": 81,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8478398.png",
-              "totalSOI": 396
-            },
-            {
-              "playerId": 8486025,
-              "name": {
-                "default": "V. Björck"
-              },
-              "sweaterNumber": 61,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8486025.png",
-              "totalSOI": 371
-            },
-            {
-              "playerId": 8476460,
-              "name": {
-                "default": "M. Scheifele"
-              },
-              "sweaterNumber": 55,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8476460.png",
-              "totalSOI": 496
-            }
-          ],
-          "defensemen": [
-            {
-              "playerId": 8477504,
-              "name": {
-                "default": "J. Morrissey"
-              },
-              "sweaterNumber": 44,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8477504.png",
-              "totalSOI": 467
-            },
-            {
-              "playerId": 8480145,
-              "name": {
-                "default": "N. Pionk",
-                "cs": "N.Pionk",
-                "de": "N.Pionk",
-                "fi": "N.Pionk",
-                "sk": "N.Pionk",
-                "sv": "N.Pionk"
-              },
-              "sweaterNumber": 4,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480145.png",
-              "totalSOI": 372
-            }
-          ],
-          "goalies": [
-            {
-              "playerId": 8479973,
-              "name": {
-                "default": "S. Skinner"
-              },
-              "sweaterNumber": 74,
-              "positionCode": "G",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8479973.png",
-              "totalSOI": 1139
-            }
-          ],
+          "forwards": [],
+          "defensemen": [],
+          "goalies": [],
           "penaltyBox": []
         },
         "homeTeam": {
-          "forwards": [
-            {
-              "playerId": 8482679,
-              "name": {
-                "default": "M. Coronato"
-              },
-              "sweaterNumber": 27,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8482679.png",
-              "totalSOI": 339
-            },
-            {
-              "playerId": 8474150,
-              "name": {
-                "default": "M. Backlund"
-              },
-              "sweaterNumber": 11,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8474150.png",
-              "totalSOI": 347
-            },
-            {
-              "playerId": 8481068,
-              "name": {
-                "default": "Y. Sharangovich",
-                "cs": "J. Šarangovič",
-                "fi": "J. Sharanhovitsh",
-                "sk": "J. Šarangovič"
-              },
-              "sweaterNumber": 17,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481068.png",
-              "totalSOI": 371
-            }
-          ],
-          "defensemen": [
-            {
-              "playerId": 8480727,
-              "name": {
-                "default": "Z. Whitecloud"
-              },
-              "sweaterNumber": 28,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480727.png",
-              "totalSOI": 457
-            },
-            {
-              "playerId": 8477810,
-              "name": {
-                "default": "J. Hanley"
-              },
-              "sweaterNumber": 44,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8477810.png",
-              "totalSOI": 458
-            }
-          ],
-          "goalies": [
-            {
-              "playerId": 8481692,
-              "name": {
-                "default": "D. Wolf"
-              },
-              "sweaterNumber": 32,
-              "positionCode": "G",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481692.png",
-              "totalSOI": 1139
-            }
-          ],
+          "forwards": [],
+          "defensemen": [],
+          "goalies": [],
           "penaltyBox": []
         }
       },
@@ -368,6 +234,57 @@
               ],
               "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020648/ev101.json",
               "homeTeamDefendingSide": "right",
+              "isHome": true
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1551",
+              "eventId": 539,
+              "strength": "ev",
+              "playerId": 8481028,
+              "firstName": {
+                "default": "Martin"
+              },
+              "lastName": {
+                "default": "Pospisil",
+                "cs": "Pospíšil",
+                "sk": "Pospíšil"
+              },
+              "name": {
+                "default": "M. Pospisil",
+                "cs": "M. Pospíšil",
+                "sk": "M. Pospíšil"
+              },
+              "teamAbbrev": {
+                "default": "CGY"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481028.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/wpg-cgy-pospisil-scores-goal-against-stuart-skinner-6410373556112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wpg-cgy-pospisil-marque-un-but-contre-stuart-skinner-6410371017112",
+              "highlightClip": 6410373556112,
+              "highlightClipFr": 6410371017112,
+              "discreteClip": 6410372862112,
+              "discreteClipFr": 6410372482112,
+              "goalsToDate": 8,
+              "awayScore": 0,
+              "homeScore": 3,
+              "leadingTeamAbbrev": {
+                "default": "CGY"
+              },
+              "timeInPeriod": "02:19",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020648/ev539.json",
+              "homeTeamDefendingSide": "left",
               "isHome": true
             }
           ]
@@ -528,16 +445,81 @@
                 "sweaterNumber": 38
               },
               "descKey": "tripping"
+            },
+            {
+              "timeInPeriod": "20:00",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Martin"
+                },
+                "lastName": {
+                  "default": "Pospisil",
+                  "cs": "Pospíšil",
+                  "sk": "Pospíšil"
+                },
+                "sweaterNumber": 76
+              },
+              "teamAbbrev": {
+                "default": "CGY"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Neal"
+                },
+                "lastName": {
+                  "default": "Pionk"
+                },
+                "sweaterNumber": 4
+              },
+              "descKey": "interference"
+            }
+          ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "15:13",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Morgan"
+                },
+                "lastName": {
+                  "default": "Barron"
+                },
+                "sweaterNumber": 36
+              },
+              "teamAbbrev": {
+                "default": "WPG"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Zayne"
+                },
+                "lastName": {
+                  "default": "Parekh"
+                },
+                "sweaterNumber": 19
+              },
+              "descKey": "tripping"
             }
           ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "00:28",
-      "secondsRemaining": 28,
-      "running": true,
-      "inIntermission": false
+      "timeRemaining": "03:20",
+      "secondsRemaining": 200,
+      "running": false,
+      "inIntermission": true
     }
   }
 }
