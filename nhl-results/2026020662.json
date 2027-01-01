@@ -1,6 +1,6 @@
 {
   "gameId": "2026020662",
-  "fetchedAt": "2027-01-01T04:05:07.534806+00:00",
+  "fetchedAt": "2027-01-01T12:50:44.253996+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020662,
@@ -876,7 +876,7 @@
             "goals": 3,
             "assists": 5,
             "points": 8,
-            "plusMinus": -5,
+            "plusMinus": -4,
             "pim": 14,
             "avgPoints": 0.19,
             "avgTimeOnIce": "19:09",
@@ -924,7 +924,7 @@
             "goals": 2,
             "assists": 13,
             "points": 15,
-            "plusMinus": 8,
+            "plusMinus": 7,
             "pim": 10,
             "avgPoints": 0.56,
             "avgTimeOnIce": "23:52",
