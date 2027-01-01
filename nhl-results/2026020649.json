@@ -1,6 +1,6 @@
 {
   "gameId": "2026020649",
-  "fetchedAt": "2027-01-01T02:58:47.275477+00:00",
+  "fetchedAt": "2027-01-01T04:05:06.085293+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020649,
@@ -19,7 +19,7 @@
     "venueUTCOffset": "-06:00",
     "venueTimezone": "US/Central",
     "periodDescriptor": {
-      "number": 1,
+      "number": 2,
       "periodType": "REG",
       "maxRegulationPeriods": 3
     },
@@ -68,8 +68,8 @@
         "default": "New York",
         "fr": "de New York"
       },
-      "score": 2,
-      "sog": 8,
+      "score": 3,
+      "sog": 15,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/nyr/20262027/nyr-radio.m3u8"
@@ -87,8 +87,8 @@
         "default": "Dallas",
         "fr": "de Dallas"
       },
-      "score": 1,
-      "sog": 7,
+      "score": 4,
+      "sog": 23,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/dal/20262027/dal-radio.m3u8"
@@ -320,6 +320,281 @@
               "isHome": false
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "goals": [
+            {
+              "situationCode": "1541",
+              "eventId": 465,
+              "strength": "pp",
+              "playerId": 8484210,
+              "firstName": {
+                "default": "Gabe"
+              },
+              "lastName": {
+                "default": "Perreault"
+              },
+              "name": {
+                "default": "G. Perreault"
+              },
+              "teamAbbrev": {
+                "default": "NYR"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8484210.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/nyr-dal-perreault-scores-ppg-against-casey-desmith-6410373682112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-dal-perreault-marque-un-but-en-a-n-contre-casey-desmith-6410372224112",
+              "highlightClip": 6410373682112,
+              "highlightClipFr": 6410372224112,
+              "discreteClip": 6410373103112,
+              "discreteClipFr": 6410373288112,
+              "goalsToDate": 9,
+              "awayScore": 3,
+              "homeScore": 1,
+              "leadingTeamAbbrev": {
+                "default": "NYR"
+              },
+              "timeInPeriod": "02:18",
+              "shotType": "tip-in",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8476459,
+                  "firstName": {
+                    "default": "Mika"
+                  },
+                  "lastName": {
+                    "default": "Zibanejad"
+                  },
+                  "name": {
+                    "default": "M. Zibanejad"
+                  },
+                  "assistsToDate": 25,
+                  "sweaterNumber": 93
+                },
+                {
+                  "playerId": 8476468,
+                  "firstName": {
+                    "default": "J.T."
+                  },
+                  "lastName": {
+                    "default": "Miller"
+                  },
+                  "name": {
+                    "default": "J. Miller"
+                  },
+                  "assistsToDate": 27,
+                  "sweaterNumber": 10
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020649/ev465.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": false
+            },
+            {
+              "situationCode": "1451",
+              "eventId": 601,
+              "strength": "pp",
+              "playerId": 8482740,
+              "firstName": {
+                "default": "Wyatt"
+              },
+              "lastName": {
+                "default": "Johnston"
+              },
+              "name": {
+                "default": "W. Johnston"
+              },
+              "teamAbbrev": {
+                "default": "DAL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8482740.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/nyr-dal-johnston-scores-ppg-against-joonas-korpisalo-6410374660112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-dal-johnston-marque-un-but-en-a-n-contre-joonas-korpisalo-6410373884112",
+              "highlightClip": 6410374660112,
+              "highlightClipFr": 6410373884112,
+              "discreteClip": 6410372230112,
+              "discreteClipFr": 6410374270112,
+              "goalsToDate": 23,
+              "goalInGame": 2,
+              "awayScore": 3,
+              "homeScore": 2,
+              "leadingTeamAbbrev": {
+                "default": "NYR"
+              },
+              "timeInPeriod": "06:04",
+              "shotType": "snap",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8473994,
+                  "firstName": {
+                    "default": "Jamie"
+                  },
+                  "lastName": {
+                    "default": "Benn"
+                  },
+                  "name": {
+                    "default": "J. Benn"
+                  },
+                  "assistsToDate": 10,
+                  "sweaterNumber": 14
+                },
+                {
+                  "playerId": 8475794,
+                  "firstName": {
+                    "default": "Tyler"
+                  },
+                  "lastName": {
+                    "default": "Seguin"
+                  },
+                  "name": {
+                    "default": "T. Seguin"
+                  },
+                  "assistsToDate": 9,
+                  "sweaterNumber": 91
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020649/ev601.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            },
+            {
+              "situationCode": "1451",
+              "eventId": 733,
+              "strength": "pp",
+              "playerId": 8478449,
+              "firstName": {
+                "default": "Roope"
+              },
+              "lastName": {
+                "default": "Hintz"
+              },
+              "name": {
+                "default": "R. Hintz"
+              },
+              "teamAbbrev": {
+                "default": "DAL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8478449.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/roope-hintz-with-a-powerplay-goal-vs-new-york-rangers-6410373004112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/roope-hintz-with-a-powerplay-goal-vs-les-rangers-de-new-york-6410373628112",
+              "highlightClip": 6410373004112,
+              "highlightClipFr": 6410373628112,
+              "discreteClip": 6410375276112,
+              "discreteClipFr": 6410375089112,
+              "goalsToDate": 11,
+              "awayScore": 3,
+              "homeScore": 3,
+              "timeInPeriod": "15:18",
+              "shotType": "tip-in",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8480036,
+                  "firstName": {
+                    "default": "Miro"
+                  },
+                  "lastName": {
+                    "default": "Heiskanen"
+                  },
+                  "name": {
+                    "default": "M. Heiskanen"
+                  },
+                  "assistsToDate": 17,
+                  "sweaterNumber": 4
+                },
+                {
+                  "playerId": 8482740,
+                  "firstName": {
+                    "default": "Wyatt"
+                  },
+                  "lastName": {
+                    "default": "Johnston"
+                  },
+                  "name": {
+                    "default": "W. Johnston"
+                  },
+                  "assistsToDate": 24,
+                  "sweaterNumber": 53
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020649/ev733.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            },
+            {
+              "situationCode": "1451",
+              "eventId": 779,
+              "strength": "pp",
+              "playerId": 8481581,
+              "firstName": {
+                "default": "Thomas"
+              },
+              "lastName": {
+                "default": "Harley"
+              },
+              "name": {
+                "default": "T. Harley"
+              },
+              "teamAbbrev": {
+                "default": "DAL"
+              },
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8481581.png",
+              "highlightClipSharingUrl": "https://nhl.com/video/nyr-dal-harley-scores-ppg-against-joonas-korpisalo-6410374033112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-dal-harley-marque-un-but-en-a-n-contre-joonas-korpisalo-6410374505112",
+              "highlightClip": 6410374033112,
+              "highlightClipFr": 6410374505112,
+              "discreteClip": 6410374795112,
+              "discreteClipFr": 6410375386112,
+              "goalsToDate": 4,
+              "awayScore": 3,
+              "homeScore": 4,
+              "leadingTeamAbbrev": {
+                "default": "DAL"
+              },
+              "timeInPeriod": "18:47",
+              "shotType": "tip-in",
+              "goalModifier": "none",
+              "assists": [
+                {
+                  "playerId": 8474102,
+                  "firstName": {
+                    "default": "David"
+                  },
+                  "lastName": {
+                    "default": "Perron"
+                  },
+                  "name": {
+                    "default": "D. Perron"
+                  },
+                  "assistsToDate": 2,
+                  "sweaterNumber": 16
+                },
+                {
+                  "playerId": 8484829,
+                  "firstName": {
+                    "default": "Justin"
+                  },
+                  "lastName": {
+                    "default": "Hryckowian"
+                  },
+                  "name": {
+                    "default": "J. Hryckowian"
+                  },
+                  "assistsToDate": 11,
+                  "sweaterNumber": 49
+                }
+              ],
+              "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020649/ev779.json",
+              "homeTeamDefendingSide": "left",
+              "isHome": true
+            }
+          ]
         }
       ],
       "threeStars": [],
@@ -389,12 +664,130 @@
               "descKey": "roughing"
             }
           ]
+        },
+        {
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "penalties": [
+            {
+              "timeInPeriod": "01:11",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Roope"
+                },
+                "lastName": {
+                  "default": "Hintz"
+                },
+                "sweaterNumber": 24
+              },
+              "teamAbbrev": {
+                "default": "DAL"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Gabe"
+                },
+                "lastName": {
+                  "default": "Perreault"
+                },
+                "sweaterNumber": 94
+              },
+              "descKey": "tripping"
+            },
+            {
+              "timeInPeriod": "05:55",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Marcus"
+                },
+                "lastName": {
+                  "default": "Pettersson"
+                },
+                "sweaterNumber": 26
+              },
+              "teamAbbrev": {
+                "default": "NYR"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Colin"
+                },
+                "lastName": {
+                  "default": "Blackwell"
+                },
+                "sweaterNumber": 15
+              },
+              "descKey": "interference"
+            },
+            {
+              "timeInPeriod": "14:35",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Gabe"
+                },
+                "lastName": {
+                  "default": "Perreault"
+                },
+                "sweaterNumber": 94
+              },
+              "teamAbbrev": {
+                "default": "NYR"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Roope"
+                },
+                "lastName": {
+                  "default": "Hintz"
+                },
+                "sweaterNumber": 24
+              },
+              "descKey": "holding"
+            },
+            {
+              "timeInPeriod": "17:03",
+              "type": "MIN",
+              "duration": 2,
+              "committedByPlayer": {
+                "firstName": {
+                  "default": "Joseph",
+                  "fr": "Joe"
+                },
+                "lastName": {
+                  "default": "Veleno"
+                },
+                "sweaterNumber": 90
+              },
+              "teamAbbrev": {
+                "default": "NYR"
+              },
+              "drawnBy": {
+                "firstName": {
+                  "default": "Tyler"
+                },
+                "lastName": {
+                  "default": "Myers"
+                },
+                "sweaterNumber": 57
+              },
+              "descKey": "tripping"
+            }
+          ]
         }
       ]
     },
     "clock": {
-      "timeRemaining": "05:50",
-      "secondsRemaining": 350,
+      "timeRemaining": "01:14",
+      "secondsRemaining": 74,
       "running": false,
       "inIntermission": true
     }
