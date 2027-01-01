@@ -1,6 +1,6 @@
 {
   "format": "NHL_SCHEDULE_CACHE_V1",
-  "fetchedAt": "2027-01-01T06:28:09.444734+00:00",
+  "fetchedAt": "2027-01-01T22:52:40.790317+00:00",
   "rangeStart": "2027-01-01",
   "rangeEnd": "2027-01-14",
   "games": [
@@ -10,9 +10,9 @@
       "startTimeUTC": "2027-01-01T19:00:00Z",
       "home": "NSH",
       "away": "FLA",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
+      "gameState": "OFF",
+      "homeScore": 4,
+      "awayScore": 3
     },
     {
       "gameId": "2026020651",
@@ -20,9 +20,9 @@
       "startTimeUTC": "2027-01-01T20:00:00Z",
       "home": "CHI",
       "away": "BOS",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
+      "gameState": "FINAL",
+      "homeScore": 3,
+      "awayScore": 2
     },
     {
       "gameId": "2026020652",
@@ -30,9 +30,9 @@
       "startTimeUTC": "2027-01-01T21:00:00Z",
       "home": "ANA",
       "away": "NJD",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
+      "gameState": "LIVE",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "gameId": "2026020653",
@@ -40,9 +40,9 @@
       "startTimeUTC": "2027-01-01T21:00:00Z",
       "home": "SJS",
       "away": "PHI",
-      "gameState": "FUT",
-      "homeScore": null,
-      "awayScore": null
+      "gameState": "LIVE",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "gameId": "2026020654",
@@ -50,7 +50,7 @@
       "startTimeUTC": "2027-01-01T23:00:00Z",
       "home": "PIT",
       "away": "MIN",
-      "gameState": "FUT",
+      "gameState": "PRE",
       "homeScore": null,
       "awayScore": null
     },
