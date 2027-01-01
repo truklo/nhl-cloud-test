@@ -1,6 +1,6 @@
 {
   "gameId": "2026020662",
-  "fetchedAt": "2027-01-01T12:50:44.253996+00:00",
+  "fetchedAt": "2027-01-01T20:52:18.470011+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020662,
@@ -492,7 +492,7 @@
             "plusMinus": -1,
             "pim": 0,
             "avgPoints": 0.57,
-            "avgTimeOnIce": "15:46",
+            "avgTimeOnIce": "15:45",
             "gameWinningGoals": 0,
             "shots": 9,
             "shootingPctg": 0.0,
@@ -1349,30 +1349,6 @@
             "powerPlayGoals": 4,
             "blockedShots": 24,
             "hits": 9
-          },
-          {
-            "playerId": 8481167,
-            "teamId": 20,
-            "sweaterNumber": 94,
-            "name": {
-              "default": "B. Pachal"
-            },
-            "position": "D",
-            "gamesPlayed": 4,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plusMinus": -3,
-            "pim": 7,
-            "avgPoints": 0.0,
-            "avgTimeOnIce": "13:11",
-            "gameWinningGoals": 0,
-            "shots": 3,
-            "shootingPctg": 0.0,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 3,
-            "hits": 10
           }
         ]
       },

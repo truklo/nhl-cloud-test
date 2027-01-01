@@ -1,6 +1,6 @@
 {
   "gameId": "2026020657",
-  "fetchedAt": "2027-01-01T12:50:42.640158+00:00",
+  "fetchedAt": "2027-01-01T20:52:17.648804+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020657,
@@ -648,30 +648,6 @@
             "powerPlayGoals": 3,
             "blockedShots": 13,
             "hits": 27
-          },
-          {
-            "playerId": 8481592,
-            "teamId": 14,
-            "sweaterNumber": 22,
-            "name": {
-              "default": "J. Pelletier"
-            },
-            "position": "L",
-            "gamesPlayed": 8,
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "plusMinus": -2,
-            "pim": 0,
-            "avgPoints": 0.13,
-            "avgTimeOnIce": "12:14",
-            "gameWinningGoals": 0,
-            "shots": 6,
-            "shootingPctg": 0.166667,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 1,
-            "hits": 14
           },
           {
             "playerId": 8484770,

@@ -1,6 +1,6 @@
 {
   "gameId": "2026020668",
-  "fetchedAt": "2027-01-01T12:50:46.320590+00:00",
+  "fetchedAt": "2027-01-01T20:52:19.937360+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020668,
@@ -950,6 +950,15 @@
             "hits": 34
           },
           {
+            "playerId": 8483448,
+            "teamId": 2,
+            "sweaterNumber": 36,
+            "name": {
+              "default": "I. George"
+            },
+            "position": "D"
+          },
+          {
             "playerId": 8485388,
             "teamId": 2,
             "sweaterNumber": 38,
@@ -1020,6 +1029,15 @@
             "powerPlayGoals": 0,
             "blockedShots": 5,
             "hits": 11
+          },
+          {
+            "playerId": 8480853,
+            "teamId": 2,
+            "sweaterNumber": 43,
+            "name": {
+              "default": "L. Foudy"
+            },
+            "position": "C"
           },
           {
             "playerId": 8476419,
@@ -1286,30 +1304,6 @@
             "hits": 112
           },
           {
-            "playerId": 8477018,
-            "teamId": 2,
-            "sweaterNumber": 71,
-            "name": {
-              "default": "B. Hutton"
-            },
-            "position": "D",
-            "gamesPlayed": 25,
-            "goals": 2,
-            "assists": 5,
-            "points": 7,
-            "plusMinus": 10,
-            "pim": 2,
-            "avgPoints": 0.28,
-            "avgTimeOnIce": "15:10",
-            "gameWinningGoals": 0,
-            "shots": 31,
-            "shootingPctg": 0.064516,
-            "faceoffWinningPctg": 0.0,
-            "powerPlayGoals": 0,
-            "blockedShots": 29,
-            "hits": 10
-          },
-          {
             "playerId": 8484241,
             "teamId": 55,
             "sweaterNumber": 71,
@@ -1332,6 +1326,30 @@
             "powerPlayGoals": 1,
             "blockedShots": 21,
             "hits": 27
+          },
+          {
+            "playerId": 8477018,
+            "teamId": 2,
+            "sweaterNumber": 71,
+            "name": {
+              "default": "B. Hutton"
+            },
+            "position": "D",
+            "gamesPlayed": 25,
+            "goals": 2,
+            "assists": 5,
+            "points": 7,
+            "plusMinus": 10,
+            "pim": 2,
+            "avgPoints": 0.28,
+            "avgTimeOnIce": "15:10",
+            "gameWinningGoals": 0,
+            "shots": 31,
+            "shootingPctg": 0.064516,
+            "faceoffWinningPctg": 0.0,
+            "powerPlayGoals": 0,
+            "blockedShots": 29,
+            "hits": 10
           },
           {
             "playerId": 8482259,

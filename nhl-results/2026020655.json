@@ -1,6 +1,6 @@
 {
   "gameId": "2026020655",
-  "fetchedAt": "2027-01-01T12:50:41.886505+00:00",
+  "fetchedAt": "2027-01-01T20:52:17.122001+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020655,
@@ -1011,6 +1011,30 @@
             "hits": 34
           },
           {
+            "playerId": 8477384,
+            "teamId": 22,
+            "sweaterNumber": 44,
+            "name": {
+              "default": "J. Brown"
+            },
+            "position": "D",
+            "gamesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -1,
+            "pim": 2,
+            "avgPoints": 0.0,
+            "avgTimeOnIce": "8:42",
+            "gameWinningGoals": 0,
+            "shots": 0,
+            "shootingPctg": 0.0,
+            "faceoffWinningPctg": 0.0,
+            "powerPlayGoals": 0,
+            "blockedShots": 2,
+            "hits": 1
+          },
+          {
             "playerId": 8480834,
             "teamId": 22,
             "sweaterNumber": 49,
@@ -1448,25 +1472,6 @@
             "shutouts": 2,
             "saves": 603,
             "toi": "1506:42"
-          },
-          {
-            "playerId": 8476434,
-            "teamId": 17,
-            "sweaterNumber": 36,
-            "name": {
-              "default": "J. Gibson"
-            },
-            "gamesPlayed": 19,
-            "wins": 5,
-            "losses": 11,
-            "otLosses": 1,
-            "shotsAgainst": 410,
-            "goalsAgainst": 59,
-            "goalsAgainstAvg": 3.493881,
-            "savePctg": 0.856098,
-            "shutouts": 1,
-            "saves": 351,
-            "toi": "1013:12"
           },
           {
             "playerId": 8477465,

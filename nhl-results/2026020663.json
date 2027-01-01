@@ -1,6 +1,6 @@
 {
   "gameId": "2026020663",
-  "fetchedAt": "2027-01-01T12:50:44.570626+00:00",
+  "fetchedAt": "2027-01-01T20:52:18.571575+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020663,
@@ -204,27 +204,6 @@
           },
           "leaders": [
             {
-              "playerId": 8477480,
-              "name": {
-                "default": "E. Comrie"
-              },
-              "firstName": {
-                "default": "Eric"
-              },
-              "lastName": {
-                "default": "Comrie"
-              },
-              "sweaterNumber": 1,
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8477480.png",
-              "positionCode": "G",
-              "gamesPlayed": 1,
-              "seasonPoints": 0,
-              "record": "0-1-0",
-              "gaa": 5.0,
-              "savePctg": 0.8,
-              "shutouts": 0
-            },
-            {
               "playerId": 8477968,
               "name": {
                 "default": "A. Nedeljkovic"
@@ -244,6 +223,27 @@
               "gaa": 3.18,
               "savePctg": 0.893,
               "shutouts": 1
+            },
+            {
+              "playerId": 8482137,
+              "name": {
+                "default": "Y. Askarov"
+              },
+              "firstName": {
+                "default": "Yaroslav"
+              },
+              "lastName": {
+                "default": "Askarov"
+              },
+              "sweaterNumber": 30,
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8482137.png",
+              "positionCode": "G",
+              "gamesPlayed": 27,
+              "seasonPoints": 22,
+              "record": "10-12-2",
+              "gaa": 3.35,
+              "savePctg": 0.887,
+              "shutouts": 0
             }
           ]
         },
@@ -1432,25 +1432,6 @@
             "shutouts": 0,
             "saves": 650,
             "toi": "1486:08"
-          },
-          {
-            "playerId": 8477480,
-            "teamId": 28,
-            "sweaterNumber": 1,
-            "name": {
-              "default": "E. Comrie"
-            },
-            "gamesPlayed": 1,
-            "wins": 0,
-            "losses": 1,
-            "otLosses": 0,
-            "shotsAgainst": 25,
-            "goalsAgainst": 5,
-            "goalsAgainstAvg": 5.0,
-            "savePctg": 0.8,
-            "shutouts": 0,
-            "saves": 20,
-            "toi": "60:00"
           },
           {
             "playerId": 8477968,
