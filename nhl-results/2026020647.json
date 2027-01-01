@@ -1,6 +1,6 @@
 {
   "gameId": "2026020647",
-  "fetchedAt": "2026-12-31T23:45:06.668792+00:00",
+  "fetchedAt": "2027-01-01T00:18:49.725687+00:00",
   "gameState": "LIVE",
   "landing": {
     "id": 2026020647,
@@ -87,7 +87,7 @@
         "fr": "du Colorado"
       },
       "score": 0,
-      "sog": 3,
+      "sog": 8,
       "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/COL_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/col/20262027/col-radio.m3u8"
@@ -106,7 +106,7 @@
         "fr": "de l'Utah"
       },
       "score": 0,
-      "sog": 0,
+      "sog": 6,
       "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
       "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/uta/20262027/uta-radio.m3u8"
@@ -119,139 +119,14 @@
     "summary": {
       "iceSurface": {
         "awayTeam": {
-          "forwards": [
-            {
-              "playerId": 8476455,
-              "name": {
-                "default": "G. Landeskog"
-              },
-              "sweaterNumber": 92,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8476455.png",
-              "totalSOI": 152
-            },
-            {
-              "playerId": 8475754,
-              "name": {
-                "default": "B. Nelson"
-              },
-              "sweaterNumber": 11,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475754.png",
-              "totalSOI": 163
-            },
-            {
-              "playerId": 8486171,
-              "name": {
-                "default": "T. Hughes"
-              },
-              "sweaterNumber": 13,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8486171.png",
-              "totalSOI": 104
-            }
-          ],
-          "defensemen": [
-            {
-              "playerId": 8478038,
-              "name": {
-                "default": "D. Toews"
-              },
-              "sweaterNumber": 7,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8478038.png",
-              "totalSOI": 269
-            },
-            {
-              "playerId": 8484258,
-              "name": {
-                "default": "S. Malinski"
-              },
-              "sweaterNumber": 70,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484258.png",
-              "totalSOI": 186
-            }
-          ],
-          "goalies": [
-            {
-              "playerId": 8475809,
-              "name": {
-                "default": "S. Wedgewood"
-              },
-              "sweaterNumber": 41,
-              "positionCode": "G",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475809.png",
-              "totalSOI": 614
-            }
-          ],
+          "forwards": [],
+          "defensemen": [],
+          "goalies": [],
           "penaltyBox": []
         },
         "homeTeam": {
-          "forwards": [
-            {
-              "playerId": 8479343,
-              "name": {
-                "default": "C. Keller"
-              },
-              "sweaterNumber": 9,
-              "positionCode": "R",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8479343.png",
-              "totalSOI": 147
-            },
-            {
-              "playerId": 8480849,
-              "name": {
-                "default": "B. Hayton"
-              },
-              "sweaterNumber": 27,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8480849.png",
-              "totalSOI": 153
-            },
-            {
-              "playerId": 8480855,
-              "name": {
-                "default": "J. McBain"
-              },
-              "sweaterNumber": 22,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8480855.png",
-              "totalSOI": 115
-            },
-            {
-              "playerId": 8477951,
-              "name": {
-                "default": "N. Schmaltz"
-              },
-              "sweaterNumber": 8,
-              "positionCode": "C",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477951.png",
-              "totalSOI": 147
-            },
-            {
-              "playerId": 8478474,
-              "name": {
-                "default": "L. Crouse"
-              },
-              "sweaterNumber": 67,
-              "positionCode": "L",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8478474.png",
-              "totalSOI": 116
-            }
-          ],
-          "defensemen": [
-            {
-              "playerId": 8477220,
-              "name": {
-                "default": "N. Schmidt"
-              },
-              "sweaterNumber": 88,
-              "positionCode": "D",
-              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477220.png",
-              "totalSOI": 155
-            }
-          ],
+          "forwards": [],
+          "defensemen": [],
           "goalies": [],
           "penaltyBox": []
         }
@@ -307,10 +182,10 @@
       ]
     },
     "clock": {
-      "timeRemaining": "09:46",
-      "secondsRemaining": 586,
+      "timeRemaining": "00:07",
+      "secondsRemaining": 7,
       "running": false,
-      "inIntermission": false
+      "inIntermission": true
     }
   }
 }
