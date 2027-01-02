@@ -1,6 +1,6 @@
 {
   "gameId": "2026020664",
-  "fetchedAt": "2027-01-02T09:10:26.190367+00:00",
+  "fetchedAt": "2027-01-02T16:17:18.344019+00:00",
   "gameState": "FUT",
   "landing": {
     "id": 2026020664,
@@ -1527,6 +1527,13 @@
             "shutouts": 0,
             "saves": 690,
             "toi": "1577:30"
+          },
+          {
+            "playerId": 8477361,
+            "teamId": 25,
+            "name": {
+              "default": "C. Petersen"
+            }
           }
         ]
       }
